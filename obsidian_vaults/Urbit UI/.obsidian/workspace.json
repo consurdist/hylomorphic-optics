@@ -1,0 +1,245 @@
+{
+  "main": {
+    "id": "f5f6fbd2bcbb7deb",
+    "type": "split",
+    "children": [
+      {
+        "id": "02428658b70c3c06",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "812642a5b7d8e5c9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Optics.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Optics"
+            }
+          },
+          {
+            "id": "078972025e10a5d5",
+            "type": "leaf",
+            "state": {
+              "type": "html-view",
+              "state": {
+                "file": "What Comes After Vibe Coding _ Owen Barnes.html"
+              },
+              "icon": "code-glyph",
+              "title": "What Comes After Vibe Coding _ Owen Barnes"
+            }
+          }
+        ],
+        "currentTab": 1
+      },
+      {
+        "id": "a83f4b28b1d1c401",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d63368f7d0395f12",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0ac1afaec8a0ab2e",
+    "type": "split",
+    "children": [
+      {
+        "id": "ed645bb74c4c4b89",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f96163eb44b47185",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "6047c5ed48345228",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "22810ca591ae5552",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "1f837c8ac2f926fb",
+    "type": "split",
+    "children": [
+      {
+        "id": "078a4406edf77392",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "18273d0b9af36d2b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "1bdcb7e58d164e40",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "f238481002c32c83",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "3b45fc422506e5f9",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "ce19a9ff1d9f511a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "What Comes After Vibe Coding _ Owen Barnes_files/what-comes-after-vibe-coding.png",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of what-comes-after-vibe-coding"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-importer:Open Importer": false
+    }
+  },
+  "active": "f96163eb44b47185",
+  "lastOpenFiles": [
+    "What Comes After Vibe Coding _ Owen Barnes.html",
+    "What Comes After Vibe Coding _ Owen Barnes_files/what-comes-after-vibe-coding.png",
+    "Links.md",
+    "Newer thoughts on UI.md",
+    "LLM interaction idea.md",
+    "%lcars.md",
+    "What Comes After Vibe Coding _ Owen Barnes_files/d6d0fd5d4e8cabae.js",
+    "What Comes After Vibe Coding _ Owen Barnes_files/turbopack-7a84ae7e0f0dede9.js",
+    "What Comes After Vibe Coding _ Owen Barnes_files/ff1a16fafef87110.js",
+    "What Comes After Vibe Coding _ Owen Barnes_files/daba3599465a0847.js",
+    "What Comes After Vibe Coding _ Owen Barnes_files/d2be314c3ece3fbe.js",
+    "What Comes After Vibe Coding _ Owen Barnes_files/a6dad97d9634a72d.js",
+    "What Comes After Vibe Coding _ Owen Barnes_files/9bd4375b3b8f960c.js",
+    "What Comes After Vibe Coding _ Owen Barnes_files/9a0d125b632943d5.js",
+    "What Comes After Vibe Coding _ Owen Barnes_files/75db382961acc07c.js",
+    "Optics.md",
+    "Screenshot 2026-04-13 at 09.56.27.png",
+    "Screenshot 2026-04-13 at 09.56.04.png",
+    "Screenshot 2026-04-13 at 09.55.46.png",
+    "Screenshot 2026-04-13 at 09.58.09.png",
+    "Okud_panel_weap.gif",
+    "Okud_panel_voyhelm.gif",
+    "Screenshot 2023-11-09 at 7.51.18 PM.png",
+    "Welcome.md",
+    "Urbit UI/Untitled.md",
+    "Urbit UI/Untitled 1.md",
+    "Urbit UI/Optics.md",
+    "Urbit UI/%lcars 1.md"
+  ]
+}
