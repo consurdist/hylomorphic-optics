@@ -1,6 +1,8 @@
-# Digital Optics Simulations for Urbit UI Research
+# Hylomorphic Optics Simulation Framework
 
-This directory contains simulation tools and notebooks for Phase 0: Foundational Research of the Urbit UI Optical Theory project.
+Digital optics simulations for emergent interface design
+
+This directory contains simulation tools and notebooks for Phase 0: Foundational Research of the Hylomorphic Optics project.
 
 ## Structure
 
