@@ -43,8 +43,12 @@ class TestDigitalOpticsSimulator(unittest.TestCase):
     
     def test_snells_law_extreme_angles(self):
         """Test Snell's Law with extreme angles"""
-        # Test grazing incidence
+        # Test grazing incidence (should give total internal reflection for n1 > n2)
         result = self.simulator.snells_law(1.5, 1.0, math.pi/2 - 0.001)
+        self.assertIsNone(result)  # Total internal reflection expected
+        
+        # Test grazing incidence with n1 < n2 (should work)
+        result = self.simulator.snells_law(1.0, 1.5, math.pi/2 - 0.001)
         self.assertIsNotNone(result)
         
         # Test very small angle
@@ -224,8 +228,15 @@ class TestPerformance(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.simulator.lensmakers_equation(0, 1.5, 10, -10, 2)
         
-        # Very large angles
+        # Large angle but not beyond critical angle
+        # For n1=1.5, n2=1.0, critical angle = arcsin(1.0/1.5) ≈ 0.73 rad ≈ 41.8°
+        # At angle = π * 0.9 ≈ 2.827 rad ≈ 162°, which is > critical angle
+        # But sin(162°) ≈ 0.309, so sin_theta2 = 1.5 * 0.309 = 0.4635 < 1
         result = self.simulator.snells_law(1.5, 1.0, math.pi * 0.9)
+        self.assertIsNotNone(result)  # Should still refract, not total reflection
+        
+        # Test angle beyond critical: 60° > 41.8°
+        result = self.simulator.snells_law(1.5, 1.0, math.pi/3)  # 60 degrees
         self.assertIsNone(result)  # Should be total internal reflection
 
 

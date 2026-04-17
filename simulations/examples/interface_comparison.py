@@ -308,7 +308,13 @@ def plot_metrics_radar(metrics_list, output_dir="output"):
             ax.plot(theta, data, color=colors[idx], label=name)
             ax.fill(theta, data, color=colors[idx], alpha=0.25)
         
-        ax.set_varlabels(categories)
+        # Set variable labels - different matplotlib versions have different APIs
+        try:
+            # Newer matplotlib
+            ax.set_varlabels(categories)
+        except AttributeError:
+            # Older matplotlib
+            ax.set_xticklabels(categories)
         ax.set_title('Interface Design Comparison (Radar Chart)', size=15, pad=20)
         ax.legend(loc='upper right', bbox_to_anchor=(1.3, 1.0))
         
