@@ -180,3 +180,26 @@ To extend the simulator:
 3. *Implementation Roadmap* (vault/Praxis/)
 4. Star Trek LCARS interface principles
 5. Classical optics textbooks (for mathematical foundations)
+## Notebook Creation Best Practices
+
+When creating notebooks programmatically (for Phase 0.2+), use the `nbformat` library:
+
+```python
+import nbformat
+from nbformat.v4 import new_notebook, new_code_cell, new_markdown_cell
+
+# Create notebook
+nb = new_notebook()
+nb.cells = [
+    new_markdown_cell("# Title"),
+    new_code_cell("print('example')"),
+]
+
+# Write with validation
+with open('notebook.ipynb', 'w') as f:
+    nbformat.write(nb, f)
+```
+
+This ensures valid Jupyter notebook format and compatibility. The current `Digital_Optics_Phase0.ipynb` was created with valid JSON structure following nbformat conventions.
+
+See `demonstrate_nbformat.py` for a complete example.
