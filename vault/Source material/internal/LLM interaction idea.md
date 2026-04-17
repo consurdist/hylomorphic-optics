@@ -1,1 +1,0 @@
-Project idea: a UI for LLMs that has ability for user to pre-queue prompts, without needing an external editor. I imagine the ideal would be just a simple overlay or panel that has drag & drop (or are tabbale, when in the tui). They become the building blocks of a new model customization.
