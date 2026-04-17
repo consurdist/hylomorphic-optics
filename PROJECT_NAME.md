@@ -9,7 +9,7 @@
 - **Morphe** (μόρφη): form, shape, structure = interface/representation
 - **Optics:** The study of perception and propagation
 
-**Full meaning:** The optics of how form emerges from information.
+**Full meaning:** The optics of how form emerges from computation.
 
 ## Why This Name Works
 
@@ -33,9 +33,9 @@
 ## Project Identity
 
 **Hylomorphic Optics** frames the project as:
-- A theory of digital substance (hyle as data/code/information)
-- A study of formal emergence (morphe as interface structure)
-- An optical framework for perception and propagation
-- A philosophical-technical hybrid approach to UI/UX
+- A theory of computational substance (hyle as code/intent/data)
+- A study of formal emergence (morphe as dynamic interface)
+- An optical framework for significance inference and propagation
+- An imperative approach to interface generation without markup
 
-The name establishes the project as both theoretically grounded and practically applied, bridging ancient philosophy with modern interface design.
+The name establishes the project as theoretically rigorous foundation for systems where code is interface, significance is inferred, and forms emerge procedurally from computation.

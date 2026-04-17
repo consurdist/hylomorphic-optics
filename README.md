@@ -1,14 +1,16 @@
 # Hylomorphic Optics
 
-*A theory of digital optics for emergent interface design*
+*A theory of digital optics for imperative interface frameworks*
 
 ---
 
 ## What is Hylomorphic Optics?
 
-**Hylomorphic Optics** is a theoretical framework that applies optical principles to user interface design, based on the philosophical concept of hylomorphism (from Aristotle: ὕλη = matter + μορφή = form).
+**Hylomorphic Optics** is a theoretical framework for dynamic interface generation without markup, based on the philosophical concept of hylomorphism (from Aristotle: ὕλη = matter + μορφή = form).
 
-**Core insight:** Interfaces are the *form* (morphe) given to digital *matter* (hyle = data/code/information), and this form-matter relationship follows optical laws.
+**Core insight:** Computational structures (*hyle* = code/data) naturally propagate through attention space, taking on emergent forms (*morphe* = interface) that follow optical laws.
+
+**Grand telos:** A system of maxims where significance is inferred and interfaces are presented procedurally from code structure alone.
 
 ## Project Structure
 
@@ -41,24 +43,36 @@
 
 ## Key Concepts
 
-### 1. Snell's Law of Digital Refraction
+### 1. Wordcells & Shape-Rotators
+Bridging the gap between:
+- **Wordcells**: Semantic/functional representations (Hoon code, intent, meaning)
+- **Shape-Rotators**: Spatial/visual manifestations (pixels, layout, interaction)
+
+### 2. Snell's Law of Digital Refraction
 Information flow bends at interface boundaries:
 ```
 n₁·sin(θ₁) = n₂·sin(θ₂)
 ```
 Where `n` = information density, `θ` = angle relative to attention focus.
 
-### 2. Fermat's Principle of Least Cognitive Time
+### 3. Fermat's Principle of Least Cognitive Time
 Information finds paths minimizing:
 ```
 ∫ n ds
 ```
 Cognitive path integral through attention space.
 
-### 3. Lensmaker's Equation for Interface Design
-Calculates focal properties of interface elements.
+### 4. Significance Inference
+Deriving interface structure from code:
+- Order of arms indicates importance
+- Nesting depth creates visual hierarchy  
+- Type signatures suggest interaction patterns
+- Emergency vs. deliberate significance reversal
 
-### 4. Optical Aberration Analysis
+### 5. Dynamic Rendering
+Real-time interface generation from intent specifications, not markup.
+
+### 6. Optical Aberration Analysis
 Quantifies distortion in information propagation:
 - Chromatic: Different info types focus differently
 - Spherical: Edge distortion  
@@ -100,11 +114,13 @@ python run_all_examples.py
 
 The name **Hylomorphic Optics** reflects the project's theoretical grounding:
 
-- **Hyle** (ὕλη): The digital "matter" - data, code, information
-- **Morphe** (μόρφη): The emergent "form" - interface, representation, structure
-- **Optics**: The study of how this form-matter relationship propagates and is perceived
+- **Hyle** (ὕλη): The computational "matter" - code, data, intention
+- **Morphe** (μόρφη): The emergent "form" - interface, presentation, structure  
+- **Optics**: The study of propagation, perception, and significance inference
 
-This framework bridges ancient philosophical concepts with modern interface design, creating a mathematically rigorous approach to understanding and building interfaces.
+**The programmer-user continuum:** "In the future - all users are programmers... The distinction between user-facing and developer-facing interfaces disappears. The interface is the program."
+
+This framework bridges ancient philosophical concepts with imperative computing, creating a mathematically rigorous approach to dynamic interface generation without markup.
 
 ## Repository Structure
 
