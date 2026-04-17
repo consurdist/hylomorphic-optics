@@ -4,50 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "02428658b70c3c06",
+        "id": "d3792e95ef6da6ae",
         "type": "tabs",
         "children": [
           {
-            "id": "812642a5b7d8e5c9",
+            "id": "9a5726ae23478f80",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Optics.md",
+                "file": "Theory/Toward a New Theory of Digital Optics.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Optics"
-            }
-          },
-          {
-            "id": "078972025e10a5d5",
-            "type": "leaf",
-            "state": {
-              "type": "html-view",
-              "state": {
-                "file": "What Comes After Vibe Coding _ Owen Barnes.html"
-              },
-              "icon": "code-glyph",
-              "title": "What Comes After Vibe Coding _ Owen Barnes"
-            }
-          }
-        ],
-        "currentTab": 1
-      },
-      {
-        "id": "a83f4b28b1d1c401",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "d63368f7d0395f12",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "title": "Toward a New Theory of Digital Optics"
             }
           }
         ]
@@ -69,7 +40,7 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "alphabetical",
+                "sortOrder": "byCreatedTimeReverse",
                 "autoReveal": false
               },
               "icon": "lucide-folder-closed",
@@ -107,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 339.5
   },
   "right": {
     "id": "1f837c8ac2f926fb",
@@ -123,6 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Theory/Toward a New Theory of Digital Optics.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -132,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "Backlinks for Toward a New Theory of Digital Optics"
             }
           },
           {
@@ -141,11 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "Theory/Toward a New Theory of Digital Optics.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links"
+              "title": "Outgoing links from Toward a New Theory of Digital Optics"
             }
           },
           {
@@ -183,16 +156,17 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "What Comes After Vibe Coding _ Owen Barnes_files/what-comes-after-vibe-coding.png",
+                "file": "Theory/Toward a New Theory of Digital Optics.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of what-comes-after-vibe-coding"
+              "title": "Outline of Toward a New Theory of Digital Optics"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -211,31 +185,37 @@
       "obsidian-importer:Open Importer": false
     }
   },
-  "active": "f96163eb44b47185",
+  "active": "9a5726ae23478f80",
   "lastOpenFiles": [
-    "What Comes After Vibe Coding _ Owen Barnes.html",
+    "Theory/Synthesis - Urbit UI Ontology and Future Optics.md",
+    "Source material/internal/Newer thoughts on UI.md",
+    "Source material/internal/LLM interaction idea.md",
+    "Source material/internal/Optics.md",
+    "Praxis/Implementation Roadmap - From Theory to Practice.md",
+    "Theory/Toward a New Theory of Digital Optics.md",
+    "Theory/50-Year Interface Speculation - Beyond Screens.md",
+    "Theory.base",
+    "Theory.canvas",
+    "Praxis.canvas",
+    "Praxis.base",
+    "Source material/external/What Comes After Vibe Coding _ Owen Barnes.html",
+    "Source material/Links.md",
+    "Source material/internal/%lcars.md",
+    "refs/Okud_panel_voyhelm.gif",
+    "refs/Screenshot 2026-04-13 at 09.58.09.png",
+    "refs",
+    "Source material/external",
+    "Source material/internal",
+    "Praxis",
+    "Theory",
+    "External source material",
+    "Source material",
+    "refs/Okud_panel_weap.gif",
     "What Comes After Vibe Coding _ Owen Barnes_files/what-comes-after-vibe-coding.png",
-    "Links.md",
-    "Newer thoughts on UI.md",
-    "LLM interaction idea.md",
-    "%lcars.md",
-    "What Comes After Vibe Coding _ Owen Barnes_files/d6d0fd5d4e8cabae.js",
-    "What Comes After Vibe Coding _ Owen Barnes_files/turbopack-7a84ae7e0f0dede9.js",
-    "What Comes After Vibe Coding _ Owen Barnes_files/ff1a16fafef87110.js",
-    "What Comes After Vibe Coding _ Owen Barnes_files/daba3599465a0847.js",
-    "What Comes After Vibe Coding _ Owen Barnes_files/d2be314c3ece3fbe.js",
-    "What Comes After Vibe Coding _ Owen Barnes_files/a6dad97d9634a72d.js",
-    "What Comes After Vibe Coding _ Owen Barnes_files/9bd4375b3b8f960c.js",
-    "What Comes After Vibe Coding _ Owen Barnes_files/9a0d125b632943d5.js",
-    "What Comes After Vibe Coding _ Owen Barnes_files/75db382961acc07c.js",
-    "Optics.md",
-    "Screenshot 2026-04-13 at 09.56.27.png",
-    "Screenshot 2026-04-13 at 09.56.04.png",
-    "Screenshot 2026-04-13 at 09.55.46.png",
-    "Screenshot 2026-04-13 at 09.58.09.png",
-    "Okud_panel_weap.gif",
-    "Okud_panel_voyhelm.gif",
-    "Screenshot 2023-11-09 at 7.51.18 PM.png",
+    "refs/Screenshot 2026-04-13 at 09.56.27.png",
+    "refs/Screenshot 2026-04-13 at 09.56.04.png",
+    "refs/Screenshot 2026-04-13 at 09.55.46.png",
+    "refs/Screenshot 2023-11-09 at 7.51.18 PM.png",
     "Welcome.md",
     "Urbit UI/Untitled.md",
     "Urbit UI/Untitled 1.md",

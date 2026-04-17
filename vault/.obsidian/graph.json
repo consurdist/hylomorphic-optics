@@ -1,0 +1,58 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": true,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:Praxis  ",
+      "color": {
+        "a": 1,
+        "rgb": 3768256
+      }
+    },
+    {
+      "query": "path:Theory  ",
+      "color": {
+        "a": 1,
+        "rgb": 11615879
+      }
+    },
+    {
+      "query": "path:\"Source material/internal\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 6718506
+      }
+    },
+    {
+      "query": "path:\"Source material/external\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 5431378
+      }
+    },
+    {
+      "query": "",
+      "color": {
+        "a": 1,
+        "rgb": 5431473
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": true,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 3.76069711538462,
+  "lineSizeMultiplier": 3.903515625,
+  "collapse-forces": false,
+  "centerStrength": 0.19582760989011,
+  "repelStrength": 4.31576236263736,
+  "linkStrength": 0.518415178571429,
+  "linkDistance": 209,
+  "scale": 1.6212204889472883,
+  "close": false
+}

@@ -1,0 +1,12 @@
+views:
+  - type: table
+    name: Table
+    filters:
+      and:
+        - file.folder == "Praxis"
+  - type: list
+    name: View
+    order:
+      - file.name
+      - file.backlinks
+    cardSize: 220

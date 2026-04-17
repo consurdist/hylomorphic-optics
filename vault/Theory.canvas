@@ -1,0 +1,8 @@
+{
+	"nodes":[
+		{"id":"92ca9aecf2061d5d","x":-120,"y":-680,"width":400,"height":400,"type":"file","file":"Theory/Toward a New Theory of Digital Optics.md"},
+		{"id":"be5153781daee2e0","x":240,"y":-200,"width":400,"height":400,"type":"file","file":"Theory/Synthesis - Urbit UI Ontology and Future Optics.md"},
+		{"id":"8edcccdc6a5117fb","type":"file","file":"Theory/50-Year Interface Speculation - Beyond Screens.md","x":-480,"y":-200,"width":400,"height":400}
+	],
+	"edges":[]
+}
