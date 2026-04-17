@@ -1,0 +1,519 @@
+# LCARS Pattern Library
+
+**Date:** 2026-04-17  
+**Status:** Pattern Extraction Phase 1  
+**Implementation Status:** Code frameworks defined
+
+## 1. Core Design Patterns
+
+### A. Color System
+
+**Departmental Color Coding:**
+```python
+LCARS_COLORS = {
+    'command': {'primary': '#FF9900', 'secondary': '#CC6600'},  # Orange
+    'operations': {'primary': '#FFCC00', 'secondary': '#CC9900'},  # Gold
+    'science': {'primary': '#0099FF', 'secondary': '#0066CC'},  # Blue
+    'medical': {'primary': '#FF3333', 'secondary': '#CC0000'},  # Red
+    'engineering': {'primary': '#FF6600', 'secondary': '#CC3300'},  # Orange-red
+    'security': {'primary': '#CC3333', 'secondary': '#990000'},  # Dark red
+    'neutral': {'primary': '#999999', 'secondary': '#666666'},  # Gray
+}
+```
+
+**Alert Colors:**
+```python
+ALERT_COLORS = {
+    'normal': '#00CC00',      # Green
+    'caution': '#FFFF00',     # Yellow
+    'warning': '#FF6600',     # Orange
+    'critical': '#FF0000',    # Red
+    'emergency': '#FF0066',   # Magenta (red alert)
+}
+```
+
+### B. Typography
+
+**LCARS Font Characteristics:**
+- **Font Family**: Swiss 911, Microgramma, or similar extended sans-serif
+- **Weight**: Light to medium (never bold)
+- **Case**: UPPERCASE for labels, mixed for data
+- **Spacing**: Tight letter-spacing, generous line-height
+- **Alignment**: Left-aligned labels, right-aligned data values
+
+**Size Hierarchy:**
+```python
+FONT_SIZES = {
+    'title': 24,      # Screen titles
+    'section': 18,    # Section headers
+    'label': 14,      # Control labels
+    'data': 12,       # Data values
+    'status': 10,     # Status text
+    'footnote': 8,    # Footnotes/units
+}
+```
+
+## 2. Layout Patterns
+
+### A. Quadrant System
+
+**Quadrant Definitions:**
+```python
+class LCARSQuadrant:
+    """LCARS four-quadrant layout system"""
+    
+    QUADRANTS = {
+        'top_left': {
+            'bounds': (0, 0, 0.5, 0.5),
+            'priority': 1,
+            'typical_content': ['primary_controls', 'active_operations'],
+        },
+        'top_right': {
+            'bounds': (0.5, 0, 1.0, 0.5),
+            'priority': 2,
+            'typical_content': ['secondary_controls', 'support_functions'],
+        },
+        'bottom_left': {
+            'bounds': (0, 0.5, 0.5, 1.0),
+            'priority': 3,
+            'typical_content': ['status_displays', 'reference_info'],
+        },
+        'bottom_right': {
+            'bounds': (0.5, 0.5, 1.0, 1.0),
+            'priority': 4,
+            'typical_content': ['data_visualization', 'analysis_tools'],
+        },
+    }
+    
+    @classmethod
+    def allocate_element(cls, element_properties):
+        """Allocate element to appropriate quadrant"""
+        # Decision factors:
+        # 1. Frequency of use (high = top quadrants)
+        # 2. Urgency/importance (high = top-left)
+        # 3. Functional relationship (group with related)
+        # 4. Department/color coding
+        
+        frequency = element_properties.get('frequency', 'medium')
+        urgency = element_properties.get('urgency', 'medium')
+        department = element_properties.get('department', 'operations')
+        relationships = element_properties.get('relationships', [])
+        
+        # Simplified allocation logic
+        if urgency == 'critical' or frequency == 'high':
+            return 'top_left'
+        elif urgency == 'high':
+            return 'top_right'
+        elif frequency == 'medium':
+            return 'bottom_left'
+        else:
+            return 'bottom_right'
+```
+
+### B. Element Sizing
+
+**Size Hierarchy Algorithm:**
+```python
+def calculate_element_size(importance, frequency, context_size):
+    """Calculate element size based on importance and context"""
+    
+    # Base size multipliers
+    importance_multiplier = {
+        'critical': 2.5,
+        'high': 2.0,
+        'medium': 1.5,
+        'low': 1.0,
+        'minimal': 0.7,
+    }
+    
+    frequency_multiplier = {
+        'constant': 1.2,
+        'frequent': 1.1,
+        'regular': 1.0,
+        'occasional': 0.9,
+        'rare': 0.8,
+    }
+    
+    # Context adjustment (screen size)
+    context_factor = context_size / 1000  # Normalize
+    
+    base_size = 100  # pixels
+    size = (base_size * 
+            importance_multiplier.get(importance, 1.0) *
+            frequency_multiplier.get(frequency, 1.0) *
+            context_factor)
+    
+    return max(50, min(size, 500))  # Clamp to reasonable range
+```
+
+## 3. Animation Patterns
+
+### A. Timing Library
+
+**Standard Animation Durations:**
+```python
+ANIMATION_TIMING = {
+    'startup_sequence': {
+        'total_duration': 3.0,  # seconds
+        'stagger_delay': 0.1,   # between elements
+        'easing': 'easeOutQuad',
+    },
+    'normal_transition': {
+        'fade_duration': 0.5,
+        'slide_duration': 0.7,
+        'easing': 'easeInOutQuad',
+    },
+    'data_refresh': {
+        'flash_duration': 0.2,
+        'update_delay': 0.1,
+        'easing': 'linear',
+    },
+    'alert_sequence': {
+        'immediate_appearance': 0.1,
+        'pulse_duration': 1.0,  # seconds per pulse
+        'pulse_intensity': 0.7, # opacity variation
+        'easing': 'easeOutSine',
+    },
+    'attention_direction': {
+        'highlight_duration': 0.3,
+        'focus_hold': 1.0,
+        'transition_delay': 0.2,
+        'easing': 'easeOutBack',
+    },
+}
+```
+
+### B. Data Cascade Animations
+
+**Four Pattern Types from LCARS 8:**
+```python
+class DataCascadeAnimations:
+    """Implementations of LCARS data cascade patterns"""
+    
+    @staticmethod
+    def sequential_flow(data, container, direction='right'):
+        """Data flows sequentially in specified direction"""
+        # Implementation: elements appear in sequence with flow animation
+        pass
+    
+    @staticmethod
+    def radial_expansion(data, center_point):
+        """Data expands radially from center point"""
+        # Implementation: elements appear in expanding circles
+        pass
+    
+    @staticmethod  
+    def matrix_fill(data, rows, columns):
+        """Data fills matrix row by row, column by column"""
+        # Implementation: grid fill pattern
+        pass
+    
+    @staticmethod
+    def directional_sweep(data, start_edge):
+        """Data sweeps across from specified edge"""
+        # Implementation: wave-like appearance
+        pass
+```
+
+## 4. State Management Patterns
+
+### A. Normal vs. Emergency Mode
+
+**State Transition Handler:**
+```python
+class LCARSStateManager:
+    """Manage transitions between normal and emergency modes"""
+    
+    def __init__(self):
+        self.current_mode = 'normal'
+        self.alert_level = 0  # 0-10 scale
+        
+    def set_alert_level(self, level):
+        """Set alert level and trigger appropriate transitions"""
+        self.alert_level = max(0, min(10, level))
+        
+        if level >= 8:
+            self._enter_emergency_mode()
+        elif level >= 5:
+            self._enter_alert_mode()
+        else:
+            self._enter_normal_mode()
+    
+    def _enter_normal_mode(self):
+        """Normal operation appearance logic"""
+        self.current_mode = 'normal'
+        # Apply normal color scheme
+        # Use standard animations
+        # Maintain quadrant hierarchy
+        
+    def _enter_alert_mode(self):
+        """Heightened alert appearance logic"""
+        self.current_mode = 'normal':
+            self.current_mode = 'normal'
+            # Apply normal appearance rules
+            self._apply_normal_colors()
+            self._apply_normal_animations()
+            self._restore_normal_layout()
+    
+    def _enter_alert_mode(self):
+        """Yellow/caution alert mode"""
+        self.current_mode = 'alert'
+        # Intensify certain elements
+        self._apply_alert_colors()
+        self._increase_animation_speed(1.5)
+        self._highlight_critical_elements()
+    
+    def _enter_emergency_mode(self):
+        """Red alert/emergency mode"""
+        self.current_mode = 'emergency'
+        # Significance reversal - alerts dominate
+        self._apply_emergency_colors()
+        self._increase_animation_speed(2.0)
+        self._override_layout_for_emergency()
+        self._activate_emergency_protocols()
+    
+    def _apply_normal_colors(self):
+        """Apply normal departmental color coding"""
+        # Implementation
+        pass
+    
+    def _apply_alert_colors(self):
+        """Apply yellow/caution color scheme"""
+        # Override with alert colors for critical elements
+        pass
+    
+    def _apply_emergency_colors(self):
+        """Apply red alert color scheme"""
+        # Dominant red/black scheme, override all normal colors
+        pass
+```
+
+### B. Shared Function Detection
+
+**Interstitial Element Manager:**
+```python
+class SharedFunctionManager:
+    """Detect and manage elements shared across contexts"""
+    
+    def __init__(self):
+        self.shared_elements = {}
+        self.consistency_rules = {}
+    
+    def register_shared_element(self, element_id, contexts, properties):
+        """Register an element that appears in multiple contexts"""
+        self.shared_elements[element_id] = {
+            'contexts': contexts,
+            'base_properties': properties,
+            'appearances': {},
+        }
+        
+        # Define consistency rules
+        self._define_consistency_rules(element_id, properties)
+    
+    def _define_consistency_rules(self, element_id, properties):
+        """Define what must remain consistent across contexts"""
+        rules = {
+            'visual_identity': [
+                'color_coding',
+                'shape',
+                'typography',
+            ],
+            'interaction_pattern': [
+                'activation_method',
+                'feedback_type',
+                'response_time',
+            ],
+            'contextual_adaptation': [
+                'size_adjustment',
+                'position_variation',
+                'additional_features',
+            ],
+        }
+        self.consistency_rules[element_id] = rules
+    
+    def get_contextual_variant(self, element_id, context):
+        """Get appropriately adapted element for specific context"""
+        base = self.shared_elements[element_id]['base_properties']
+        
+        # Apply context-specific adaptations
+        variant = base.copy()
+        
+        if context == 'bridge':
+            variant['size'] *= 1.2  # Larger on bridge
+            variant['prominence'] = 'high'
+        elif context == 'shuttle':
+            variant['size'] *= 0.8  # Smaller in shuttle
+            variant['simplified'] = True
+        elif context == 'engineering':
+            variant['color'] = LCARS_COLORS['engineering']['primary']
+            variant['robustness'] = 'high'
+        
+        return variant
+```
+
+## 5. Optical Integration Patterns
+
+### A. Primordial Attention Factors
+
+**Primordial Trigger Calculator:**
+```python
+class PrimordialAttentionCalculator:
+    """Calculate primordial attention factors for optical equations"""
+    
+    @staticmethod
+    def calculate_primordial_factor(element):
+        """Calculate P_primordial (0-1) for optical equations"""
+        
+        factors = {
+            'contrast_extreme': 0.0,
+            'motion_present': 0.0,
+            'anthropomorphic': 0.0,
+            'emergency_related': 0.0,
+        }
+        
+        # Analyze element properties
+        if element.get('contrast_ratio', 1) > 10:
+            factors['contrast_extreme'] = 0.8
+        
+        if element.get('animation_type') in ['pulse', 'flow', 'sweep']:
+            factors['motion_present'] = 0.6
+        
+        if element.get('shape') in ['circle', 'ellipse'] and element.get('has_center_focus', False):
+            factors['anthropomorphic'] = 0.4
+        
+        if element.get('alert_level', 0) > 5:
+            factors['emergency_related'] = 0.7
+        
+        # Weighted sum
+        weights = {
+            'contrast_extreme': 0.4,
+            'motion_present': 0.3,
+            'anthropomorphic': 0.2,
+            'emergency_related': 0.5,  # Emergency overrides others
+        }
+        
+        total = sum(factors[key] * weights[key] for key in factors)
+        max_possible = sum(weights.values())
+        
+        return min(1.0, total / max_possible)
+```
+
+### B. Appearance Intensity Calculator
+
+**Badiouian Degree of Existence:**
+```python
+class AppearanceIntensityCalculator:
+    """Calculate Badiouian appearance intensity (Id) for elements"""
+    
+    @staticmethod
+    def calculate_intensity(element, context, user_state):
+        """Calculate appearance intensity 0-1"""
+        
+        # Base functional importance
+        functional_importance = {
+            'critical': 0.9,
+            'high': 0.7,
+            'medium': 0.5,
+            'low': 0.3,
+            'minimal': 0.1,
+        }.get(element.get('importance', 'medium'), 0.5)
+        
+        # Contextual modulation
+        context_factor = {
+            'active_task': 1.2,
+            'related_task': 1.0,
+            'background': 0.7,
+            'inactive': 0.3,
+        }.get(context.get('relevance', 'background'), 1.0)
+        
+        # User state consideration
+        user_attention = {
+            'focused': 1.1,
+            'normal': 1.0,
+            'distracted': 0.8,
+            'emergency': 1.3,  # Heightened attention
+        }.get(user_state.get('attention', 'normal'), 1.0)
+        
+        # Temporal factors (recently used, soon needed)
+        recency = element.get('last_used', 0)  # 0-1, 1 = recent
+        urgency = element.get('time_urgency', 0)  # 0-1, 1 = urgent
+        
+        temporal_factor = 1.0 + (0.3 * recency) + (0.4 * urgency)
+        
+        # Calculate final intensity
+        intensity = (functional_importance * 
+                    context_factor * 
+                    user_attention * 
+                    temporal_factor)
+        
+        return min(1.0, max(0.1, intensity))  # Clamp to 0.1-1.0
+```
+
+## 6. Implementation Roadmap
+
+### Phase 1: Core Patterns (Week 1)
+1. **Implement color system** and typography
+2. **Create quadrant allocation** algorithm
+3. **Build basic animation** timing system
+4. **Test with simple layouts**
+
+### Phase 2: State Management (Week 2)
+1. **Implement normal/emergency** transitions
+2. **Add shared function** detection
+3. **Integrate primordial** attention factors
+4. **Test state transitions**
+
+### Phase 3: Optical Integration (Week 3)
+1. **Connect to digital optics** simulator
+2. **Implement appearance intensity** calculations
+3. **Test optical properties** of LCARS patterns
+4. **Validate with simulation** outputs
+
+### Phase 4: Advanced Features (Future)
+1. **Add machine learning** for pattern adaptation
+2. **Implement predictive** layout optimization
+3. **Create generative** LCARS-inspired designs
+4. **Develop validation** test suite
+
+## 7. Testing Framework
+
+**Unit Tests:**
+```python
+def test_quadrant_allocation():
+    """Test quadrant allocation logic"""
+    element = {
+        'frequency': 'high',
+        'urgency': 'critical',
+        'department': 'command',
+    }
+    quadrant = LCARSQuadrant.allocate_element(element)
+    assert quadrant == 'top_left', f"Expected top_left, got {quadrant}"
+
+def test_appearance_intensity():
+    """Test appearance intensity calculation"""
+    element = {'importance': 'critical', 'last_used': 0.8}
+    context = {'relevance': 'active_task'}
+    user_state = {'attention': 'focused'}
+    
+    intensity = AppearanceIntensityCalculator.calculate_intensity(
+        element, context, user_state
+    )
+    assert 0.7 <= intensity <= 1.0, f"Intensity out of range: {intensity}"
+
+def test_emergency_transition():
+    """Test emergency mode transition"""
+    manager = LCARSStateManager()
+    manager.set_alert_level(9)
+    assert manager.current_mode == 'emergency', "Should be in emergency mode"
+```
+
+**Integration Tests:**
+- LCARS layout → Optical simulation conversion
+- Animation timing → User attention measurements
+- Emergency protocols → Significance reversal validation
+- Shared functions → Consistency across contexts
+
+---
+
+**Pattern Library Status**: Framework defined, ready for implementation  
+**Next Action**: Begin coding core patterns in simulations/lcars_patterns.py
