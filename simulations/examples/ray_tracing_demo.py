@@ -516,13 +516,20 @@ def main():
     # Generate report
     report = generate_simulation_report(frames, animation_data, rays)
     
-    # Save results
-    output_dir = Path("output/ray_tracing")
+    # Save results with timestamp to preserve experimental data
+    from datetime import datetime
+    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+    
+    output_dir = Path(f"output/ray_tracing_{timestamp}")
     output_dir.mkdir(parents=True, exist_ok=True)
     
-    # Save animation
-    anim_path = output_dir / "ray_tracing_animation.gif"
-    print(f"Saving animation to: {anim_path}")
+    print(f"Output directory: {output_dir}")
+    print(f"Timestamp: {timestamp}")
+    
+    # Save animation with timestamped filename
+    anim_filename = f"ray_tracing_animation_{timestamp}.gif"
+    anim_path = output_dir / anim_filename
+    print(f"\nSaving animation to: {anim_path}")
     
     try:
         anim.save(anim_path, writer='pillow', fps=10, dpi=100)
@@ -531,10 +538,12 @@ def main():
         print(f"⚠ Could not save animation: {e}")
         print("Saving static visualization instead...")
         # Save final frame as static image
-        fig.savefig(output_dir / "ray_tracing_final.png", dpi=150, bbox_inches='tight')
+        static_filename = f"ray_tracing_final_{timestamp}.png"
+        fig.savefig(output_dir / static_filename, dpi=150, bbox_inches='tight')
     
     # Save report
-    report_path = output_dir / "simulation_report.txt"
+    report_filename = f"simulation_report_{timestamp}.txt"
+    report_path = output_dir / report_filename
     with open(report_path, "w") as f:
         f.write(report)
     
@@ -559,6 +568,8 @@ def main():
             return super().default(obj)
     
     simulation_data = {
+        "timestamp": timestamp,
+        "frames_simulated": len(frames),
         "frames": frames[:10],  # Save first 10 frames for brevity
         "animation_data": {
             "boundary_crossings": animation_data["boundary_crossings"],
@@ -575,10 +586,17 @@ def main():
             }
             for ray in rays
         ],
-        "boundaries": boundaries
+        "boundaries": boundaries,
+        "simulation_parameters": {
+            "max_frames": 150,
+            "blit_setting": "False",
+            "fps": 10,
+            "fix_applied": "blit=False for consistent GIF frame sizes"
+        }
     }
     
-    data_path = output_dir / "simulation_data.json"
+    data_filename = f"simulation_data_{timestamp}.json"
+    data_path = output_dir / data_filename
     with open(data_path, "w") as f:
         json.dump(simulation_data, f, cls=NumpyEncoder, indent=2)
     
@@ -588,10 +606,14 @@ def main():
     print("\n" + "=" * 70)
     print("SIMULATION COMPLETE")
     print("=" * 70)
+    print(f"Timestamp: {timestamp}")
     print(f"Output directory: {output_dir}")
     print(f"Total boundary crossings: {sum(animation_data['boundary_crossings'])}")
     print(f"Total internal reflections: {sum(animation_data['total_internal_reflections'])}")
     print(f"Frames simulated: {len(frames)}")
+    print(f"Animation: {anim_filename}")
+    print(f"Data: {data_filename}")
+    print(f"Report: {report_filename}")
     
     # Show the plot
     plt.tight_layout()
