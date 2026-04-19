@@ -423,8 +423,10 @@ def create_animation(frames, boundaries, rays, animation_data):
                                       stat_boundaries, stat_reflections, stat_active]
     
     # Create animation
+    # Using blit=False for consistent frame sizes in GIF output
+    # blit=True can cause frames with different dimensions
     anim = animation.FuncAnimation(fig, update, frames=len(frames),
-                                 init_func=init, blit=True, interval=100, repeat=False)
+                                 init_func=init, blit=False, interval=100, repeat=False)
     
     return fig, anim
 

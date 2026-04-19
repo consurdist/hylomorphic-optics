@@ -8,20 +8,90 @@
         "type": "tabs",
         "children": [
           {
-            "id": "9a5726ae23478f80",
+            "id": "ca409c211c738c2e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Theory/Toward a New Theory of Digital Optics.md",
+                "file": "Theory/Phase-0/Phase-0.2-Empirical-Analysis-Report.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Toward a New Theory of Digital Optics"
+              "title": "Phase-0.2-Empirical-Analysis-Report"
             }
           }
         ]
+      },
+      {
+        "id": "2ec34e11d53f75bf",
+        "type": "split",
+        "children": [
+          {
+            "id": "0fae8ac7434b569d",
+            "type": "tabs",
+            "dimension": 58.72156013001083,
+            "children": [
+              {
+                "id": "087498565093a5f0",
+                "type": "leaf",
+                "state": {
+                  "type": "image",
+                  "state": {
+                    "file": "Theory/Phase-0/Simulation outputs/ray_tracing/ray_tracing_animation.gif"
+                  },
+                  "icon": "lucide-image",
+                  "title": "ray_tracing_animation"
+                }
+              }
+            ]
+          },
+          {
+            "id": "a2690fb58585d2d3",
+            "type": "split",
+            "dimension": 41.278439869989164,
+            "children": [
+              {
+                "id": "8a9fdb78562794ab",
+                "type": "tabs",
+                "children": [
+                  {
+                    "id": "d2a766a7963a76a5",
+                    "type": "leaf",
+                    "state": {
+                      "type": "image",
+                      "state": {
+                        "file": "Theory/Phase-0/Simulation outputs/interface_comparison.png"
+                      },
+                      "icon": "lucide-image",
+                      "title": "interface_comparison"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "6683ed51b424466c",
+                "type": "tabs",
+                "children": [
+                  {
+                    "id": "9c0d3edf23e4eeb9",
+                    "type": "leaf",
+                    "state": {
+                      "type": "image",
+                      "state": {
+                        "file": "Theory/Phase-0/Simulation outputs/interface_radar_comparison.png"
+                      },
+                      "icon": "lucide-image",
+                      "title": "interface_radar_comparison"
+                    }
+                  }
+                ]
+              }
+            ],
+            "direction": "vertical"
+          }
+        ],
+        "direction": "horizontal"
       }
     ],
     "direction": "vertical"
@@ -78,7 +148,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 339.5
+    "width": 437.5
   },
   "right": {
     "id": "1f837c8ac2f926fb",
@@ -175,46 +245,61 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-import-json:JSON/CSV Importer": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "obsidian-importer:Open Importer": false
     }
   },
-  "active": "9a5726ae23478f80",
+  "active": "ca409c211c738c2e",
   "lastOpenFiles": [
+    "Theory/Toward a New Theory of Digital Optics.md",
+    "Source material/external/sovereign_msd.mp4",
+    "Theory/Phase-0/Simulation outputs/interface_radar_comparison.png",
+    "Theory/Phase-0/LCARS-Research-Plan.md",
+    "Source material/external/lcars_animation_analysis/sample_regular_timing.json",
+    "Source material/external/lcars_animation_analysis/animation_statistics.json",
+    "Source material/external/lcars_animation_analysis/animations_database.json",
+    "Source material/external/lcars_animation_analysis/timing_recommendations.txt",
+    "Source material/external/lcars_animation_analysis",
+    "Source material/external/empirical_color_analysis/empirical_color_report_100.txt",
+    "Source material/external/empirical_color_analysis/top_10_colors.json",
+    "Source material/external/empirical_color_analysis/empirical_color_data_100.json",
+    "Source material/external/empirical_color_analysis",
+    "Source material/external/lcars_curated/screens/upscaled/LCARS_Nemesis_Corridor_Ship_Information_Panel_upscaled.png",
+    "Source material/external/lcars_curated/screens/upscaled/lcars_msd_yellowstone_upscaled.png",
+    "Source material/external/lcars_curated/screens/upscaled/lcars_msd_steamrunner_upscaled.png",
+    "Source material/external/lcars_curated/screens/upscaled/LCARS_MSD_Defiant_Main_Bridge_upscaled.png",
+    "Source material/external/lcars_curated/screens/upscaled/lcars_msd_dauntless_upscaled.png",
+    "Source material/external/lcars_curated/screens/upscaled/lcars_First_Contact-Evacpods_upscaled.png",
+    "Source material/external/lcars_curated/screens/upscaled/lcars_first_contact_warp_coolent_upscaled.png",
+    "Source material/external/lcars_curated/screens/upscaled/lcars_faceofevil_system_failure_upscaled.png",
+    "Source material/external/lcars_curated/screens/upscaled/lcars_emissary_scan_analysis_upscaled.png",
+    "Theory/Phenomenological-Dimensions-of-Digital-Optics.md",
+    "Theory/Phase-0/Simulation-Framework-Summary.md",
+    "Theory/Phase-0/Phase-0.2-Curated-Analysis-Report.md",
+    "Theory/Phase-0/Phase-0.1-Simulation-Analysis-Report.md",
+    "Theory/Phase-0/LCARS-Phenomenological-Analysis.md",
+    "Theory/Phase-0/Phase-0.2-Empirical-Analysis-Report.md",
+    "Theory/Phase-0/LCARS-Pattern-Library.md",
+    "Theory/Phase-0/Phase-0-Progress-Report.md",
+    "Theory/Phase-0/Digital Optics Dictionary.md",
+    "Praxis.canvas",
+    "Theory/50-Year Interface Speculation - Beyond Screens.md",
     "Theory/Synthesis - Urbit UI Ontology and Future Optics.md",
+    "Praxis/Implementation Roadmap - From Theory to Practice.md",
+    "Source material/internal/Anthropological-Observations-Anecdotes.md",
+    "Source material/Links.md",
     "Source material/internal/Newer thoughts on UI.md",
     "Source material/internal/LLM interaction idea.md",
     "Source material/internal/Optics.md",
-    "Praxis/Implementation Roadmap - From Theory to Practice.md",
-    "Theory/Toward a New Theory of Digital Optics.md",
-    "Theory/50-Year Interface Speculation - Beyond Screens.md",
-    "Theory.base",
     "Theory.canvas",
-    "Praxis.canvas",
-    "Praxis.base",
-    "Source material/external/What Comes After Vibe Coding _ Owen Barnes.html",
-    "Source material/Links.md",
     "Source material/internal/%lcars.md",
-    "refs/Okud_panel_voyhelm.gif",
-    "refs/Screenshot 2026-04-13 at 09.58.09.png",
-    "refs",
-    "Source material/external",
-    "Source material/internal",
-    "Praxis",
-    "Theory",
-    "External source material",
-    "Source material",
-    "refs/Okud_panel_weap.gif",
-    "What Comes After Vibe Coding _ Owen Barnes_files/what-comes-after-vibe-coding.png",
-    "refs/Screenshot 2026-04-13 at 09.56.27.png",
-    "refs/Screenshot 2026-04-13 at 09.56.04.png",
-    "refs/Screenshot 2026-04-13 at 09.55.46.png",
-    "refs/Screenshot 2023-11-09 at 7.51.18 PM.png",
     "Welcome.md",
     "Urbit UI/Untitled.md",
     "Urbit UI/Untitled 1.md",

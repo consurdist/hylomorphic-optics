@@ -372,7 +372,6 @@ class LCARSStateManager:
             position=element.position,
             size=element.size,
             content=element.content,
-            content=element.content,
             animation_type=element.animation_type,
             alert_level=element.alert_level,
             shared_across_contexts=element.shared_across_contexts,

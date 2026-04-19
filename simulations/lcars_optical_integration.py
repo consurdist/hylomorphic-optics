@@ -236,12 +236,16 @@ class LCARSOpticalSimulator:
         target_pixel = (int(target_pos[0] * width), int(target_pos[1] * height))
         
         # Use base simulator for ray tracing
-        path = self.base_simulator.trace_ray_through_medium(
-            optical_map, 
-            np.array(start_pixel), 
-            np.array([1, 0]),  # Initial direction
+        # Note: simulate_ray_tracing returns a dictionary with 'paths' key
+        ray_result = self.base_simulator.simulate_ray_tracing(
+            media_map=optical_map,
+            ray_start=np.array(start_pixel),
+            ray_direction=np.array([1, 0]),  # Initial direction
             steps=100
         )
+        
+        # Extract path from result
+        path = ray_result.get('path', []) if isinstance(ray_result, dict) else []
         
         # Calculate LCARS-specific metrics
         metrics = self._calculate_lcars_metrics(path, optical_map, alert_level)
