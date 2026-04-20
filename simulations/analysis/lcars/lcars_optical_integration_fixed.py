@@ -165,7 +165,9 @@ def main():
     print("=" * 60)
     
     # Create output directory
-    os.makedirs("output", exist_ok=True)
+    script_dir = Path(__file__).parent
+    output_dir = script_dir.parent.parent.parent / "output"
+    os.makedirs(output_dir, exist_ok=True)
     
     # Create simulator
     simulator = SimpleLCARSOpticalSimulator(size=(200, 200))
@@ -266,7 +268,7 @@ def main():
     simulator.visualize(
         optical_map, 
         path, 
-        save_path="output/lcars_optical_test.png"
+        save_path=str(output_dir / "lcars_optical_test.png")
     )
     
     print("\n" + "=" * 60)

@@ -1,0 +1,74 @@
+{
+  "Traditional Web Interface": {
+    "name": "Traditional Web Interface",
+    "size": [
+      100,
+      100
+    ],
+    "mean_density": 1.734275533277966,
+    "std_density": 0.3512353494358569,
+    "min_density": 0.7237515075735035,
+    "max_density": 2.810995426559435,
+    "uniformity_score": 0.7400635281022672,
+    "focal_area": 0.1769,
+    "num_focal_regions": 0,
+    "avg_deflection": 0,
+    "rays_completed": 0,
+    "clarity_score": 1.0,
+    "quality_score": 0.8960254112409068
+  },
+  "Mobile-First Interface": {
+    "name": "Mobile-First Interface",
+    "size": [
+      100,
+      100
+    ],
+    "mean_density": 1.637580749307622,
+    "std_density": 0.21729655071072965,
+    "min_density": 1.4000008224125229,
+    "max_density": 2.2965734653757504,
+    "uniformity_score": 0.8214925109383913,
+    "focal_area": 0.1311,
+    "num_focal_regions": 0,
+    "avg_deflection": 0,
+    "rays_completed": 0,
+    "clarity_score": 1.0,
+    "quality_score": 0.9285970043753565
+  },
+  "LCARS-Inspired Interface": {
+    "name": "LCARS-Inspired Interface",
+    "size": [
+      100,
+      100
+    ],
+    "mean_density": 1.8346724416856195,
+    "std_density": 0.2428428042470828,
+    "min_density": 1.1999999999999997,
+    "max_density": 2.4,
+    "uniformity_score": 0.8046069837494876,
+    "focal_area": 0.237,
+    "num_focal_regions": 0,
+    "avg_deflection": 0,
+    "rays_completed": 0,
+    "clarity_score": 1.0,
+    "quality_score": 0.921842793499795
+  },
+  "Minimalist Interface": {
+    "name": "Minimalist Interface",
+    "size": [
+      100,
+      100
+    ],
+    "mean_density": 1.2603989195734149,
+    "std_density": 0.22750313918029347,
+    "min_density": 0.2696764248221879,
+    "max_density": 1.8354036709136785,
+    "uniformity_score": 0.8146618677226224,
+    "focal_area": 0.0137,
+    "num_focal_regions": 0,
+    "avg_deflection": 0,
+    "rays_completed": 0,
+    "clarity_score": 1.0,
+    "quality_score": 0.925864747089049
+  }
+}

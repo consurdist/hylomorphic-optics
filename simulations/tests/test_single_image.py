@@ -4,7 +4,9 @@ from pathlib import Path
 from PIL import Image
 
 # Test one specific image
-img_path = Path("vault/Source material/external/lcars_curated/devices/others/29th_Century_tricorder.jpg")
+script_dir = Path(__file__).parent
+vault_root = script_dir.parent.parent.parent / "vault"
+img_path = vault_root / "materials" / "external" / "lcars_curated" / "devices" / "others" / "29th_Century_tricorder.jpg"
 print(f"Testing: {img_path.name}")
 print(f"Exists: {img_path.exists()}")
 print(f"Size: {img_path.stat().st_size / 1024:.1f} KB" if img_path.exists() else "File not found")

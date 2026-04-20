@@ -2,7 +2,9 @@
 import os
 from pathlib import Path
 
-curated = Path("vault/Source material/external/lcars_curated")
+script_dir = Path(__file__).parent
+vault_root = script_dir.parent.parent.parent / "vault"
+curated = vault_root / "materials" / "external" / "lcars_curated"
 gifs = list(curated.rglob("*.gif"))
 
 print(f"Total GIFs found: {len(gifs)}")

@@ -620,9 +620,10 @@ def main():
     fig = plot_simulation_results(media_map, simulator, results)
     
     # Save results
-    output_dir = "simulations/output"
-    import os
-    os.makedirs(output_dir, exist_ok=True)
+    from pathlib import Path
+    script_dir = Path(__file__).parent
+    output_dir = script_dir.parent / "output"
+    output_dir.mkdir(parents=True, exist_ok=True)
     
     fig.savefig(f"{output_dir}/digital_optics_simulation.png", dpi=150, bbox_inches='tight')
     

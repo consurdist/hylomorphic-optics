@@ -521,7 +521,8 @@ def main():
     from datetime import datetime
     timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
     
-    output_dir = Path(f"output/ray_tracing_{timestamp}")
+    script_dir = Path(__file__).parent
+    output_dir = script_dir.parent / "output" / f"ray_tracing_{timestamp}"
     output_dir.mkdir(parents=True, exist_ok=True)
     
     print(f"Output directory: {output_dir}")

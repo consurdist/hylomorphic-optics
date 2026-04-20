@@ -57,8 +57,12 @@ class LcarsPatternAnalyzer:
     """Consolidated LCARS pattern analysis tool"""
     
     def __init__(self, curated_dir: Path = None, output_base: Path = None):
-        self.curated_dir = curated_dir or Path("../vault/Source material/external/lcars_curated")
-        self.output_base = output_base or Path("../vault/Source material/external/pattern_analysis")
+        # Compute default paths relative to this script
+        script_dir = Path(__file__).parent
+        vault_root = script_dir.parent.parent.parent / "vault"
+        
+        self.curated_dir = curated_dir or vault_root / "materials" / "external" / "lcars_curated"
+        self.output_base = output_base or vault_root / "Research" / "Analysis" / "LCARS" / "pattern_analysis_results"
         self.output_base.mkdir(parents=True, exist_ok=True)
         
         # Precompiled regex patterns for filename parsing

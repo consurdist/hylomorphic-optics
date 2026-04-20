@@ -8,6 +8,7 @@ Extends optical equations with:
 3. LCARS quadrant organization algorithms
 """
 import numpy as np
+from pathlib import Path
 from typing import Dict, List, Tuple, Optional
 import matplotlib.pyplot as plt
 from dataclasses import dataclass
@@ -466,13 +467,18 @@ class LCARSOpticalSimulator:
             alert_level=5
         )
         
-        self.visualize_simulation(final_result, save_path="output/lcars_optical_simulation.png")
+        # Create output directory
+        script_dir = Path(__file__).parent
+        output_dir = script_dir.parent.parent.parent / "output"
+        output_dir.mkdir(parents=True, exist_ok=True)
+        self.visualize_simulation(final_result, save_path=str(output_dir / "lcars_optical_simulation.png"))
 
 
 if __name__ == "__main__":
     # Create output directory
-    import os
-    os.makedirs("output", exist_ok=True)
+    script_dir = Path(__file__).parent
+    output_dir = script_dir.parent.parent.parent / "output"
+    output_dir.mkdir(parents=True, exist_ok=True)
     
     # Run test
     simulator = LCARSOpticalSimulator(size=(200, 200))

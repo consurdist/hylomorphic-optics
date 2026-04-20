@@ -6,7 +6,9 @@ from pathlib import Path
 from PIL import Image, ImageSequence
 import os
 
-CURATED_DIR = Path("../vault/Source material/external/lcars_curated")
+script_dir = Path(__file__).parent
+vault_root = script_dir.parent.parent.parent / "vault"
+CURATED_DIR = vault_root / "materials" / "external" / "lcars_curated"
 
 def check_gif_animation(gif_path: Path):
     """Check if a GIF is animated and return frame count"""

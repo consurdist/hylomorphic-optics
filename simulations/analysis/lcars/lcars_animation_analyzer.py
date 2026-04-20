@@ -26,9 +26,11 @@ except ImportError:
     PIL_AVAILABLE = False
     print("Warning: PIL/Pillow not installed. Install with: pip install Pillow")
 
-# Configuration
-CURATED_DIR = Path("../vault/Source material/external/lcars_curated")
-ANALYSIS_DIR = Path("../vault/Source material/external/lcars_animation_analysis")
+# Configuration - compute paths relative to script location
+script_dir = Path(__file__).parent
+vault_root = script_dir.parent.parent.parent / "vault"
+CURATED_DIR = vault_root / "materials" / "external" / "lcars_curated"
+ANALYSIS_DIR = vault_root / "Research" / "Analysis" / "Animation" / "LCARS"
 ANALYSIS_DIR.mkdir(parents=True, exist_ok=True)
 
 @dataclass

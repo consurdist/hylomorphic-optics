@@ -203,7 +203,10 @@ def plot_design(media_map, name, metrics, ax):
     return im
 
 
-def plot_comparison(metrics_list, output_dir="output"):
+def plot_comparison(metrics_list, output_dir=None):
+    if output_dir is None:
+        script_dir = Path(__file__).parent
+        output_dir = script_dir.parent / "output"
     """Plot comparison of all designs"""
     fig, axes = plt.subplots(2, 2, figsize=(12, 10))
     axes = axes.flatten()
@@ -235,7 +238,10 @@ def plot_comparison(metrics_list, output_dir="output"):
     return True
 
 
-def plot_metrics_radar(metrics_list, output_dir="output"):
+def plot_metrics_radar(metrics_list, output_dir=None):
+    if output_dir is None:
+        script_dir = Path(__file__).parent
+        output_dir = script_dir.parent / "output"
     """Create radar chart comparing metrics"""
     try:
         from matplotlib.patches import Circle, RegularPolygon
@@ -337,7 +343,8 @@ def main():
     print("=" * 80)
     
     # Create output directory
-    output_dir = "output"
+    script_dir = Path(__file__).parent
+    output_dir = script_dir.parent / "output"
     os.makedirs(output_dir, exist_ok=True)
     
     # Initialize simulator
