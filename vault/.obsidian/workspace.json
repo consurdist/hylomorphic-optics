@@ -6,6 +6,7 @@
       {
         "id": "d3792e95ef6da6ae",
         "type": "tabs",
+        "dimension": 46.207497820401045,
         "children": [
           {
             "id": "ca409c211c738c2e",
@@ -13,12 +14,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Theory/Phase-0/Phase-0.2-Empirical-Analysis-Report.md",
+                "file": "Theory/Phase-0/Simulation-Framework-Summary.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Phase-0.2-Empirical-Analysis-Report"
+              "title": "Simulation-Framework-Summary"
             }
           }
         ]
@@ -26,6 +27,7 @@
       {
         "id": "2ec34e11d53f75bf",
         "type": "split",
+        "dimension": 53.792502179598955,
         "children": [
           {
             "id": "0fae8ac7434b569d",
@@ -148,7 +150,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 437.5
+    "width": 278.5
   },
   "right": {
     "id": "1f837c8ac2f926fb",
@@ -245,7 +247,6 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "obsidian-import-json:JSON/CSV Importer": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -253,41 +254,42 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-importer:Open Importer": false
+      "obsidian-importer:Open Importer": false,
+      "obsidian-import-json:JSON/CSV Importer": false
     }
   },
-  "active": "ca409c211c738c2e",
+  "active": "087498565093a5f0",
   "lastOpenFiles": [
+    "Theory/Phase-0/Simulation-Framework-Summary.md",
+    "Theory/Phase-0/Phase-0-Progress-Report.md",
+    "Theory/Phase-0/Phase-0.1-Simulation-Analysis-Report.md",
+    "Source material/external/lcars_curated/devices/consoles/upscaled/LCARS_TNG_Final_Mission_Shuttle_Bay_Cleared_upscaled.png",
+    "Source material/external/lcars_curated/devices/consoles/upscaled/LCARS_DS9_To_The_Death_Defiant_Turbo_Lift_upscaled.png",
+    "Source material/external/lcars_curated/devices/consoles/upscaled/LCARS_DS9_The_Darkness_And_The_Light_Runabout_Tactical_Console_upscaled.png",
+    "Source material/external/lcars_curated/devices/consoles/LCARS_DS9_Defiant_Con_Ops_Interface.jpg",
+    "Theory/Phase-0/Simulation outputs/ray_tracing/ray_tracing_animation.gif",
+    "Source material/external/empirical_color_analysis/top_10_colors.json",
+    "Source material/external/empirical_color_analysis/empirical_color_report_100.txt",
+    "Source material/external/empirical_color_analysis/empirical_color_data_100.json",
+    "Source material/external/lcars_analysis_results/analysis_recommendations.txt",
+    "Source material/external/lcars_analysis_results/curated_patterns.json",
+    "Source material/external/lcars_analysis_results/sample_console_screens.json",
+    "Source material/external/lcars_analysis_results/sample_medical_screens.json",
+    "Source material/external/lcars_analysis_results/sample_tactical_screens.json",
+    "Theory/Phase-0/Phase-0.2-Empirical-Analysis-Report.md",
     "Theory/Toward a New Theory of Digital Optics.md",
     "Source material/external/sovereign_msd.mp4",
     "Theory/Phase-0/Simulation outputs/interface_radar_comparison.png",
     "Theory/Phase-0/LCARS-Research-Plan.md",
     "Source material/external/lcars_animation_analysis/sample_regular_timing.json",
-    "Source material/external/lcars_animation_analysis/animation_statistics.json",
-    "Source material/external/lcars_animation_analysis/animations_database.json",
-    "Source material/external/lcars_animation_analysis/timing_recommendations.txt",
-    "Source material/external/lcars_animation_analysis",
-    "Source material/external/empirical_color_analysis/empirical_color_report_100.txt",
-    "Source material/external/empirical_color_analysis/top_10_colors.json",
-    "Source material/external/empirical_color_analysis/empirical_color_data_100.json",
-    "Source material/external/empirical_color_analysis",
     "Source material/external/lcars_curated/screens/upscaled/LCARS_Nemesis_Corridor_Ship_Information_Panel_upscaled.png",
     "Source material/external/lcars_curated/screens/upscaled/lcars_msd_yellowstone_upscaled.png",
     "Source material/external/lcars_curated/screens/upscaled/lcars_msd_steamrunner_upscaled.png",
     "Source material/external/lcars_curated/screens/upscaled/LCARS_MSD_Defiant_Main_Bridge_upscaled.png",
-    "Source material/external/lcars_curated/screens/upscaled/lcars_msd_dauntless_upscaled.png",
-    "Source material/external/lcars_curated/screens/upscaled/lcars_First_Contact-Evacpods_upscaled.png",
-    "Source material/external/lcars_curated/screens/upscaled/lcars_first_contact_warp_coolent_upscaled.png",
-    "Source material/external/lcars_curated/screens/upscaled/lcars_faceofevil_system_failure_upscaled.png",
-    "Source material/external/lcars_curated/screens/upscaled/lcars_emissary_scan_analysis_upscaled.png",
     "Theory/Phenomenological-Dimensions-of-Digital-Optics.md",
-    "Theory/Phase-0/Simulation-Framework-Summary.md",
     "Theory/Phase-0/Phase-0.2-Curated-Analysis-Report.md",
-    "Theory/Phase-0/Phase-0.1-Simulation-Analysis-Report.md",
     "Theory/Phase-0/LCARS-Phenomenological-Analysis.md",
-    "Theory/Phase-0/Phase-0.2-Empirical-Analysis-Report.md",
     "Theory/Phase-0/LCARS-Pattern-Library.md",
-    "Theory/Phase-0/Phase-0-Progress-Report.md",
     "Theory/Phase-0/Digital Optics Dictionary.md",
     "Praxis.canvas",
     "Theory/50-Year Interface Speculation - Beyond Screens.md",

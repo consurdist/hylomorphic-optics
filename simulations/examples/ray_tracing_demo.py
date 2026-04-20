@@ -221,9 +221,10 @@ def simulate_ray_tracing_animated(simulator, boundaries, rays, max_frames=100):
             
             animation_data['current_positions'][i] = new_pos
             
-            # Check if ray left the area
+            # Check if ray left the area - FIXED: Increased boundary margin
             x, y = new_pos
-            if x < 0 or x > 100 or y < 0 or y > 100:
+            exit_margin = 20  # Allow rays to travel beyond original bounds
+            if x < -exit_margin or x > 100 + exit_margin or y < -exit_margin or y > 100 + exit_margin:
                 animation_data['finished'][i] = True
                 frame_data['events'].append({
                     'type': 'exit',
