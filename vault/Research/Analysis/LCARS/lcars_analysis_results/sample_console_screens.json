@@ -1,0 +1,339 @@
+[
+  {
+    "filename": "LCARS_Voyager_Scientific_Method_DNA_Signal_Modulation.jpg",
+    "filepath": "devices/consoles/LCARS_Voyager_Scientific_Method_DNA_Signal_Modulation.jpg",
+    "device_category": "consoles",
+    "subcategory": "consoles",
+    "series": "VOY",
+    "functions": [
+      "medical",
+      "science"
+    ],
+    "resolution": null,
+    "file_size_kb": 10.6005859375,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_Voyager_Harry_Kims_Operations_Panel.jpg",
+    "filepath": "devices/consoles/LCARS_Voyager_Harry_Kims_Operations_Panel.jpg",
+    "device_category": "consoles",
+    "subcategory": "consoles",
+    "series": "VOY",
+    "functions": [
+      "operations"
+    ],
+    "resolution": null,
+    "file_size_kb": 55.8955078125,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_Voyager_Message_in_a_Bottle_Prometheus_Ops_Console.jpg",
+    "filepath": "devices/consoles/LCARS_Voyager_Message_in_a_Bottle_Prometheus_Ops_Console.jpg",
+    "device_category": "consoles",
+    "subcategory": "consoles",
+    "series": "VOY",
+    "functions": [
+      "communication",
+      "operations"
+    ],
+    "resolution": null,
+    "file_size_kb": 40.0244140625,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_DS9_Valiant_Engineering_Panel.jpg",
+    "filepath": "devices/consoles/LCARS_DS9_Valiant_Engineering_Panel.jpg",
+    "device_category": "consoles",
+    "subcategory": "consoles",
+    "series": "DS9",
+    "functions": [
+      "engineering",
+      "operations"
+    ],
+    "resolution": null,
+    "file_size_kb": 17.8486328125,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_DS9_The_Darkness_And_The_Light_Runabout_Tactical_Console.jpg",
+    "filepath": "devices/consoles/LCARS_DS9_The_Darkness_And_The_Light_Runabout_Tactical_Console.jpg",
+    "device_category": "consoles",
+    "subcategory": "consoles",
+    "series": "DS9",
+    "functions": [
+      "tactical",
+      "operations"
+    ],
+    "resolution": null,
+    "file_size_kb": 13.328125,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_Voyager_Helm_Conn_Station.jpg",
+    "filepath": "devices/consoles/LCARS_Voyager_Helm_Conn_Station.jpg",
+    "device_category": "consoles",
+    "subcategory": "consoles",
+    "series": "VOY",
+    "functions": [
+      "navigation"
+    ],
+    "resolution": null,
+    "file_size_kb": 42.326171875,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_Voyager_Tovok_Security_Tactical_Panel.jpg",
+    "filepath": "devices/consoles/LCARS_Voyager_Tovok_Security_Tactical_Panel.jpg",
+    "device_category": "consoles",
+    "subcategory": "consoles",
+    "series": "VOY",
+    "functions": [
+      "tactical",
+      "operations"
+    ],
+    "resolution": null,
+    "file_size_kb": 58.439453125,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_TNG_Preemptive_Strike_Graviton_Analysis.jpg",
+    "filepath": "devices/consoles/LCARS_TNG_Preemptive_Strike_Graviton_Analysis.jpg",
+    "device_category": "consoles",
+    "subcategory": "consoles",
+    "series": "TNG",
+    "functions": [
+      "science"
+    ],
+    "resolution": null,
+    "file_size_kb": 14.521484375,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_TNG_Final_Mission_Shuttle_Bay_Cleared.jpg",
+    "filepath": "devices/consoles/LCARS_TNG_Final_Mission_Shuttle_Bay_Cleared.jpg",
+    "device_category": "consoles",
+    "subcategory": "consoles",
+    "series": "TNG",
+    "functions": [],
+    "resolution": null,
+    "file_size_kb": 25.8515625,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_Voyager_Renaissance_Man_Twin_Holodeck_Panels.jpg",
+    "filepath": "devices/consoles/LCARS_Voyager_Renaissance_Man_Twin_Holodeck_Panels.jpg",
+    "device_category": "consoles",
+    "subcategory": "consoles",
+    "series": "VOY",
+    "functions": [
+      "operations"
+    ],
+    "resolution": null,
+    "file_size_kb": 36.0361328125,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_DS9_Defiant_Con_Ops_Interface.jpg",
+    "filepath": "devices/consoles/LCARS_DS9_Defiant_Con_Ops_Interface.jpg",
+    "device_category": "consoles",
+    "subcategory": "consoles",
+    "series": "DS9",
+    "functions": [
+      "communication",
+      "operations"
+    ],
+    "resolution": null,
+    "file_size_kb": 20.15234375,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_DS9_To_The_Death_Defiant_Turbo_Lift.jpg",
+    "filepath": "devices/consoles/LCARS_DS9_To_The_Death_Defiant_Turbo_Lift.jpg",
+    "device_category": "consoles",
+    "subcategory": "consoles",
+    "series": "DS9",
+    "functions": [],
+    "resolution": null,
+    "file_size_kb": 27.70703125,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_DS9_Defiant_Helm_Control_ Panel.jpg",
+    "filepath": "devices/consoles/LCARS_DS9_Defiant_Helm_Control_ Panel.jpg",
+    "device_category": "consoles",
+    "subcategory": "consoles",
+    "series": "DS9",
+    "functions": [
+      "navigation",
+      "operations"
+    ],
+    "resolution": null,
+    "file_size_kb": 25.2197265625,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_TNG_Galaxys_Child_Engineering_Warp_Control_Panel.jpg",
+    "filepath": "devices/consoles/LCARS_TNG_Galaxys_Child_Engineering_Warp_Control_Panel.jpg",
+    "device_category": "consoles",
+    "subcategory": "consoles",
+    "series": "TNG",
+    "functions": [
+      "engineering",
+      "operations"
+    ],
+    "resolution": null,
+    "file_size_kb": 22.578125,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_TNG_Clues_Medical_Bio_Bed.jpg",
+    "filepath": "devices/consoles/LCARS_TNG_Clues_Medical_Bio_Bed.jpg",
+    "device_category": "consoles",
+    "subcategory": "consoles",
+    "series": "TNG",
+    "functions": [
+      "medical"
+    ],
+    "resolution": null,
+    "file_size_kb": 10.748046875,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_DS9_Star_Ship_Down_USS_Defiant_Engineering_System_Control_Panel.jpg",
+    "filepath": "devices/consoles/LCARS_DS9_Star_Ship_Down_USS_Defiant_Engineering_System_Control_Panel.jpg",
+    "device_category": "consoles",
+    "subcategory": "consoles",
+    "series": "DS9",
+    "functions": [
+      "engineering",
+      "operations"
+    ],
+    "resolution": null,
+    "file_size_kb": 26.1083984375,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "lcars_engineering_table.jpg",
+    "filepath": "devices/consoles/lcars_engineering_table.jpg",
+    "device_category": "consoles",
+    "subcategory": "consoles",
+    "series": "Unknown",
+    "functions": [
+      "engineering"
+    ],
+    "resolution": null,
+    "file_size_kb": 32.5810546875,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_DS9_Broken_Link_Medical Bio_Monitor.jpg",
+    "filepath": "devices/consoles/LCARS_DS9_Broken_Link_Medical Bio_Monitor.jpg",
+    "device_category": "consoles",
+    "subcategory": "consoles",
+    "series": "DS9",
+    "functions": [
+      "medical"
+    ],
+    "resolution": null,
+    "file_size_kb": 31.5146484375,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_DS9_The_Search_Defiant_Shuttle_Pod_Console.jpg",
+    "filepath": "devices/consoles/LCARS_DS9_The_Search_Defiant_Shuttle_Pod_Console.jpg",
+    "device_category": "consoles",
+    "subcategory": "consoles",
+    "series": "DS9",
+    "functions": [
+      "operations"
+    ],
+    "resolution": null,
+    "file_size_kb": 20.94921875,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_DS9_The_Quickening_Wardroom_Computer_Interface_to_Wall.jpg",
+    "filepath": "devices/consoles/LCARS_DS9_The_Quickening_Wardroom_Computer_Interface_to_Wall.jpg",
+    "device_category": "consoles",
+    "subcategory": "consoles",
+    "series": "DS9",
+    "functions": [],
+    "resolution": null,
+    "file_size_kb": 25.6806640625,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_TNG_The_Battle_USS_Stargazer_NCC-2893_Logs.jpg",
+    "filepath": "devices/consoles/LCARS_TNG_The_Battle_USS_Stargazer_NCC-2893_Logs.jpg",
+    "device_category": "consoles",
+    "subcategory": "consoles",
+    "series": "TNG",
+    "functions": [],
+    "resolution": null,
+    "file_size_kb": 7.7548828125,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  }
+]

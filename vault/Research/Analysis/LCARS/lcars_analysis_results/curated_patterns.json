@@ -1,0 +1,178 @@
+{
+  "device_function_mapping": {
+    "devices": [
+      "communication",
+      "operations",
+      "engineering",
+      "navigation",
+      "tactical",
+      "medical",
+      "science"
+    ],
+    "consoles": [
+      "operations",
+      "communication",
+      "engineering",
+      "navigation",
+      "tactical",
+      "medical",
+      "science"
+    ],
+    "screens": [
+      "operations",
+      "communication",
+      "engineering",
+      "navigation",
+      "science",
+      "medical",
+      "tactical"
+    ]
+  },
+  "series_evolution": {
+    "ENT": {
+      "total": 28,
+      "engineering": 6,
+      "medical": 3,
+      "operations": 2,
+      "science": 3
+    },
+    "VOY": {
+      "medical": 13,
+      "total": 110,
+      "science": 34,
+      "operations": 9,
+      "communication": 1,
+      "navigation": 5,
+      "tactical": 5,
+      "engineering": 6
+    },
+    "DS9": {
+      "total": 144,
+      "engineering": 23,
+      "operations": 16,
+      "tactical": 11,
+      "communication": 4,
+      "navigation": 3,
+      "medical": 7,
+      "science": 16
+    },
+    "Unknown": {
+      "total": 52,
+      "engineering": 10,
+      "science": 6,
+      "medical": 1,
+      "navigation": 1,
+      "operations": 3
+    },
+    "TNG": {
+      "engineering": 10,
+      "total": 126,
+      "science": 23,
+      "operations": 12,
+      "medical": 9,
+      "communication": 5,
+      "tactical": 2,
+      "navigation": 1
+    },
+    "Films": {
+      "engineering": 4,
+      "total": 25,
+      "tactical": 1,
+      "science": 12,
+      "operations": 1,
+      "medical": 2
+    }
+  },
+  "functional_clusters": {
+    "top_clusters": [
+      {
+        "functions": [
+          "medical",
+          "science"
+        ],
+        "count": 14
+      },
+      {
+        "functions": [
+          "engineering",
+          "operations"
+        ],
+        "count": 6
+      },
+      {
+        "functions": [
+          "communication",
+          "operations"
+        ],
+        "count": 5
+      },
+      {
+        "functions": [
+          "engineering",
+          "science"
+        ],
+        "count": 5
+      },
+      {
+        "functions": [
+          "science",
+          "tactical"
+        ],
+        "count": 3
+      },
+      {
+        "functions": [
+          "engineering",
+          "tactical"
+        ],
+        "count": 3
+      },
+      {
+        "functions": [
+          "operations",
+          "science"
+        ],
+        "count": 3
+      },
+      {
+        "functions": [
+          "operations",
+          "tactical"
+        ],
+        "count": 2
+      },
+      {
+        "functions": [
+          "navigation",
+          "operations"
+        ],
+        "count": 2
+      },
+      {
+        "functions": [
+          "communication",
+          "science"
+        ],
+        "count": 1
+      }
+    ],
+    "single_function_screens": 176,
+    "multi_function_screens": 47
+  },
+  "animation_usage": {
+    "animated_by_device": {
+      "devices": 9,
+      "screens": 158
+    },
+    "animated_by_function": {
+      "operations": 17,
+      "medical": 15,
+      "science": 36,
+      "engineering": 18,
+      "tactical": 7,
+      "navigation": 5,
+      "communication": 1
+    },
+    "total_animated": 167
+  }
+}

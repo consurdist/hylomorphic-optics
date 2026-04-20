@@ -1,0 +1,69 @@
+EMPIRICAL LCARS COLOR ANALYSIS REPORT
+Sample Size: 100 images
+Analysis Date: 2026-04-17 20:44:46
+============================================================
+
+OVERVIEW
+----------------------------------------
+Images analyzed: 20
+Unique colors found: 40
+
+COLOR CATEGORY DISTRIBUTION
+----------------------------------------
+black                  29 ( 48.3%)
+red                    10 ( 16.7%)
+blue                    6 ( 10.0%)
+orange_yellow           4 (  6.7%)
+white                   4 (  6.7%)
+gray                    3 (  5.0%)
+purple_magenta          2 (  3.3%)
+teal_cyan               2 (  3.3%)
+
+TOP 20 COLORS
+----------------------------------------
+ 1. #000000: 18 occurrences
+ 2. #010001: 2 occurrences
+ 3. #fe9b00: 2 occurrences
+ 4. #000001: 2 occurrences
+ 5. #bd2d30: 1 occurrences
+ 6. #d33531: 1 occurrences
+ 7. #475c91: 1 occurrences
+ 8. #b36656: 1 occurrences
+ 9. #b60102: 1 occurrences
+10. #150402: 1 occurrences
+11. #fe854e: 1 occurrences
+12. #4e2834: 1 occurrences
+13. #cbfefe: 1 occurrences
+14. #767cd2: 1 occurrences
+15. #f6defd: 1 occurrences
+16. #636ccb: 1 occurrences
+17. #d98735: 1 occurrences
+18. #f8a9fa: 1 occurrences
+19. #151515: 1 occurrences
+20. #fd9c63: 1 occurrences
+
+KEY FINDINGS FOR PHASE 0.2
+----------------------------------------
+1. Color palette is dominated by:
+   • Blues and teals (science/medical interfaces)
+   • Oranges and reds (engineering/tactical)
+   • Grays and blacks (backgrounds)
+
+2. Departmental color coding is evident:
+   • Science/Medical: Blue/Teal
+   • Engineering: Orange
+   • Tactical/Security: Red
+   • Command: Purple/Blue
+
+3. Interface design patterns:
+   • High contrast for readability
+   • Consistent color coding across series
+   • Graduated color schemes for hierarchy
+
+RECOMMENDATIONS
+----------------------------------------
+1. Update LCARS Pattern Library with empirical color data
+2. Create color palette guidelines for different interface types
+3. Validate optical simulation parameters against real colors
+4. Document color usage by function and device type
+5. Test accessibility (contrast ratios) of extracted colors

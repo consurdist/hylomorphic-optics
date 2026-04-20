@@ -1,0 +1,1060 @@
+{
+  "results": [
+    {
+      "filename": "LCARS_TNG_Insurrection_Wrist_Tricorder.gif",
+      "filepath": "devices/others/LCARS_TNG_Insurrection_Wrist_Tricorder.gif",
+      "colors": [
+        {
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000",
+          "percentage": 27.89,
+          "count": 2789,
+          "category": "black"
+        },
+        {
+          "rgb": [
+            189,
+            45,
+            48
+          ],
+          "hex": "#bd2d30",
+          "percentage": 7.37,
+          "count": 737,
+          "category": "red"
+        },
+        {
+          "rgb": [
+            211,
+            53,
+            49
+          ],
+          "hex": "#d33531",
+          "percentage": 5.08,
+          "count": 508,
+          "category": "red"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "percentage": 27.89,
+        "count": 2789,
+        "category": "black"
+      }
+    },
+    {
+      "filename": "LCARS_DS9_Inferno_s_Light_Presidents_Padd_Khitomer_Accord.gif",
+      "filepath": "devices/padds/LCARS_DS9_Inferno_s_Light_Presidents_Padd_Khitomer_Accord.gif",
+      "colors": [
+        {
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000",
+          "percentage": 23.19,
+          "count": 2319,
+          "category": "black"
+        },
+        {
+          "rgb": [
+            71,
+            92,
+            145
+          ],
+          "hex": "#475c91",
+          "percentage": 10.77,
+          "count": 1077,
+          "category": "blue"
+        },
+        {
+          "rgb": [
+            1,
+            0,
+            1
+          ],
+          "hex": "#010001",
+          "percentage": 10.46,
+          "count": 1046,
+          "category": "black"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "percentage": 23.19,
+        "count": 2319,
+        "category": "black"
+      }
+    },
+    {
+      "filename": "LCARS_DS9_Surgical_Patient_Biomedical_Status_Readout.gif",
+      "filepath": "screens/LCARS_DS9_Surgical_Patient_Biomedical_Status_Readout.gif",
+      "colors": [
+        {
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000",
+          "percentage": 57.3,
+          "count": 5730,
+          "category": "black"
+        },
+        {
+          "rgb": [
+            254,
+            155,
+            0
+          ],
+          "hex": "#fe9b00",
+          "percentage": 7.49,
+          "count": 749,
+          "category": "orange_yellow"
+        },
+        {
+          "rgb": [
+            179,
+            102,
+            86
+          ],
+          "hex": "#b36656",
+          "percentage": 4.58,
+          "count": 458,
+          "category": "red"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "percentage": 57.3,
+        "count": 5730,
+        "category": "black"
+      }
+    },
+    {
+      "filename": "LCARS_Star_Trek_IV_The_Voyage_Home_Animal_Analysis.gif",
+      "filepath": "screens/LCARS_Star_Trek_IV_The_Voyage_Home_Animal_Analysis.gif",
+      "colors": [
+        {
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000",
+          "percentage": 59.12,
+          "count": 5912,
+          "category": "black"
+        },
+        {
+          "rgb": [
+            182,
+            1,
+            2
+          ],
+          "hex": "#b60102",
+          "percentage": 2.62,
+          "count": 262,
+          "category": "red"
+        },
+        {
+          "rgb": [
+            21,
+            4,
+            2
+          ],
+          "hex": "#150402",
+          "percentage": 1.8,
+          "count": 180,
+          "category": "black"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "percentage": 59.12,
+        "count": 5912,
+        "category": "black"
+      }
+    },
+    {
+      "filename": "chintoka_a.gif",
+      "filepath": "screens/chintoka_a.gif",
+      "colors": [
+        {
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000",
+          "percentage": 52.52,
+          "count": 5252,
+          "category": "black"
+        },
+        {
+          "rgb": [
+            254,
+            133,
+            78
+          ],
+          "hex": "#fe854e",
+          "percentage": 4.68,
+          "count": 468,
+          "category": "red"
+        },
+        {
+          "rgb": [
+            78,
+            40,
+            52
+          ],
+          "hex": "#4e2834",
+          "percentage": 4.48,
+          "count": 448,
+          "category": "red"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "percentage": 52.52,
+        "count": 5252,
+        "category": "black"
+      }
+    },
+    {
+      "filename": "LCARS_Voyager_The_Void_Sub_Space_Anomaly_Funnels.gif",
+      "filepath": "screens/LCARS_Voyager_The_Void_Sub_Space_Anomaly_Funnels.gif",
+      "colors": [
+        {
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000",
+          "percentage": 69.84,
+          "count": 6984,
+          "category": "black"
+        },
+        {
+          "rgb": [
+            203,
+            254,
+            254
+          ],
+          "hex": "#cbfefe",
+          "percentage": 2.14,
+          "count": 214,
+          "category": "white"
+        },
+        {
+          "rgb": [
+            118,
+            124,
+            210
+          ],
+          "hex": "#767cd2",
+          "percentage": 1.68,
+          "count": 168,
+          "category": "blue"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "percentage": 69.84,
+        "count": 6984,
+        "category": "black"
+      }
+    },
+    {
+      "filename": "Enterprise_NX_01_Chosen_Realm_Warp_Field.gif",
+      "filepath": "screens/Enterprise_NX_01_Chosen_Realm_Warp_Field.gif",
+      "colors": [
+        {
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000",
+          "percentage": 31.41,
+          "count": 3141,
+          "category": "black"
+        },
+        {
+          "rgb": [
+            0,
+            0,
+            1
+          ],
+          "hex": "#000001",
+          "percentage": 7.65,
+          "count": 765,
+          "category": "black"
+        },
+        {
+          "rgb": [
+            246,
+            222,
+            253
+          ],
+          "hex": "#f6defd",
+          "percentage": 6.23,
+          "count": 623,
+          "category": "white"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "percentage": 31.41,
+        "count": 3141,
+        "category": "black"
+      }
+    },
+    {
+      "filename": "LCARS_DS9_Trials_and_Tribble_ations_scan.gif",
+      "filepath": "screens/LCARS_DS9_Trials_and_Tribble_ations_scan.gif",
+      "colors": [
+        {
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000",
+          "percentage": 51.5,
+          "count": 5150,
+          "category": "black"
+        },
+        {
+          "rgb": [
+            99,
+            108,
+            203
+          ],
+          "hex": "#636ccb",
+          "percentage": 6.71,
+          "count": 671,
+          "category": "blue"
+        },
+        {
+          "rgb": [
+            217,
+            135,
+            53
+          ],
+          "hex": "#d98735",
+          "percentage": 5.47,
+          "count": 547,
+          "category": "orange_yellow"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "percentage": 51.5,
+        "count": 5150,
+        "category": "black"
+      }
+    },
+    {
+      "filename": "LCARS_DS9_Valiant_Forward_Navigation.gif",
+      "filepath": "screens/LCARS_DS9_Valiant_Forward_Navigation.gif",
+      "colors": [
+        {
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000",
+          "percentage": 51.25,
+          "count": 5125,
+          "category": "black"
+        },
+        {
+          "rgb": [
+            248,
+            169,
+            250
+          ],
+          "hex": "#f8a9fa",
+          "percentage": 5.88,
+          "count": 588,
+          "category": "purple_magenta"
+        },
+        {
+          "rgb": [
+            21,
+            21,
+            21
+          ],
+          "hex": "#151515",
+          "percentage": 5.54,
+          "count": 554,
+          "category": "black"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "percentage": 51.25,
+        "count": 5125,
+        "category": "black"
+      }
+    },
+    {
+      "filename": "LCARS_DS9_The_Changing_Face_of_Evil_Defiant_RCS_Thruster_Panel.gif",
+      "filepath": "screens/LCARS_DS9_The_Changing_Face_of_Evil_Defiant_RCS_Thruster_Panel.gif",
+      "colors": [
+        {
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000",
+          "percentage": 41.66,
+          "count": 4166,
+          "category": "black"
+        },
+        {
+          "rgb": [
+            254,
+            155,
+            0
+          ],
+          "hex": "#fe9b00",
+          "percentage": 7.41,
+          "count": 741,
+          "category": "orange_yellow"
+        },
+        {
+          "rgb": [
+            253,
+            156,
+            99
+          ],
+          "hex": "#fd9c63",
+          "percentage": 5.57,
+          "count": 557,
+          "category": "red"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "percentage": 41.66,
+        "count": 4166,
+        "category": "black"
+      }
+    },
+    {
+      "filename": "LCARS_DS9_Chrysalis_The_End_is_Near.gif",
+      "filepath": "screens/LCARS_DS9_Chrysalis_The_End_is_Near.gif",
+      "colors": [
+        {
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000",
+          "percentage": 52.99,
+          "count": 5299,
+          "category": "black"
+        },
+        {
+          "rgb": [
+            125,
+            148,
+            242
+          ],
+          "hex": "#7d94f2",
+          "percentage": 9.58,
+          "count": 958,
+          "category": "blue"
+        },
+        {
+          "rgb": [
+            248,
+            37,
+            91
+          ],
+          "hex": "#f8255b",
+          "percentage": 5.5,
+          "count": 550,
+          "category": "red"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "percentage": 52.99,
+        "count": 5299,
+        "category": "black"
+      }
+    },
+    {
+      "filename": "LCARS_Voyager_Prime_Factors_Neutrino_Imaging_Scan.gif",
+      "filepath": "screens/LCARS_Voyager_Prime_Factors_Neutrino_Imaging_Scan.gif",
+      "colors": [
+        {
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000",
+          "percentage": 27.1,
+          "count": 2710,
+          "category": "black"
+        },
+        {
+          "rgb": [
+            1,
+            0,
+            1
+          ],
+          "hex": "#010001",
+          "percentage": 18.55,
+          "count": 1855,
+          "category": "black"
+        },
+        {
+          "rgb": [
+            78,
+            89,
+            96
+          ],
+          "hex": "#4e5960",
+          "percentage": 12.36,
+          "count": 1236,
+          "category": "gray"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "percentage": 27.1,
+        "count": 2710,
+        "category": "black"
+      }
+    },
+    {
+      "filename": "LCARS_Voyager_Equinox_Multiphasic_Field_Generator_Down_Load.gif",
+      "filepath": "screens/LCARS_Voyager_Equinox_Multiphasic_Field_Generator_Down_Load.gif",
+      "colors": [
+        {
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000",
+          "percentage": 38.35,
+          "count": 3835,
+          "category": "black"
+        },
+        {
+          "rgb": [
+            85,
+            88,
+            96
+          ],
+          "hex": "#555860",
+          "percentage": 9.59,
+          "count": 959,
+          "category": "gray"
+        },
+        {
+          "rgb": [
+            225,
+            213,
+            175
+          ],
+          "hex": "#e1d5af",
+          "percentage": 8.46,
+          "count": 846,
+          "category": "white"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "percentage": 38.35,
+        "count": 3835,
+        "category": "black"
+      }
+    },
+    {
+      "filename": "LCARS_TNG_Insurrection_Geo_Screen2.gif",
+      "filepath": "screens/LCARS_TNG_Insurrection_Geo_Screen2.gif",
+      "colors": [
+        {
+          "rgb": [
+            0,
+            0,
+            1
+          ],
+          "hex": "#000001",
+          "percentage": 49.8,
+          "count": 4980,
+          "category": "black"
+        },
+        {
+          "rgb": [
+            152,
+            204,
+            254
+          ],
+          "hex": "#98ccfe",
+          "percentage": 7.02,
+          "count": 702,
+          "category": "teal_cyan"
+        },
+        {
+          "rgb": [
+            253,
+            253,
+            154
+          ],
+          "hex": "#fdfd9a",
+          "percentage": 5.11,
+          "count": 511,
+          "category": "orange_yellow"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          0,
+          0,
+          1
+        ],
+        "hex": "#000001",
+        "percentage": 49.8,
+        "count": 4980,
+        "category": "black"
+      }
+    },
+    {
+      "filename": "LCARS_TNG_The_Ensigns_of_Command_Treaty_of_Armans.gif",
+      "filepath": "screens/LCARS_TNG_The_Ensigns_of_Command_Treaty_of_Armans.gif",
+      "colors": [
+        {
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000",
+          "percentage": 47.96,
+          "count": 4796,
+          "category": "black"
+        },
+        {
+          "rgb": [
+            231,
+            165,
+            169
+          ],
+          "hex": "#e7a5a9",
+          "percentage": 8.41,
+          "count": 841,
+          "category": "white"
+        },
+        {
+          "rgb": [
+            57,
+            58,
+            85
+          ],
+          "hex": "#393a55",
+          "percentage": 1.88,
+          "count": 188,
+          "category": "blue"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "percentage": 47.96,
+        "count": 4796,
+        "category": "black"
+      }
+    },
+    {
+      "filename": "Enterprise_NX_01_Awakening_Vulcan_Satellite_Malfunction.gif",
+      "filepath": "screens/Enterprise_NX_01_Awakening_Vulcan_Satellite_Malfunction.gif",
+      "colors": [
+        {
+          "rgb": [
+            2,
+            1,
+            2
+          ],
+          "hex": "#020102",
+          "percentage": 45.14,
+          "count": 4514,
+          "category": "black"
+        },
+        {
+          "rgb": [
+            12,
+            13,
+            16
+          ],
+          "hex": "#0c0d10",
+          "percentage": 5.83,
+          "count": 583,
+          "category": "black"
+        },
+        {
+          "rgb": [
+            225,
+            2,
+            14
+          ],
+          "hex": "#e1020e",
+          "percentage": 4.09,
+          "count": 409,
+          "category": "red"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          2,
+          1,
+          2
+        ],
+        "hex": "#020102",
+        "percentage": 45.14,
+        "count": 4514,
+        "category": "black"
+      }
+    },
+    {
+      "filename": "LCARS_Voyager_In_the_Flesh_Defence_Settings.gif",
+      "filepath": "screens/LCARS_Voyager_In_the_Flesh_Defence_Settings.gif",
+      "colors": [
+        {
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000",
+          "percentage": 52.8,
+          "count": 5280,
+          "category": "black"
+        },
+        {
+          "rgb": [
+            137,
+            205,
+            252
+          ],
+          "hex": "#89cdfc",
+          "percentage": 4.93,
+          "count": 493,
+          "category": "teal_cyan"
+        },
+        {
+          "rgb": [
+            203,
+            100,
+            101
+          ],
+          "hex": "#cb6465",
+          "percentage": 3.21,
+          "count": 321,
+          "category": "red"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "percentage": 52.8,
+        "count": 5280,
+        "category": "black"
+      }
+    },
+    {
+      "filename": "LCARS_First_Contact_Engineering_Side_Control_Panels.gif",
+      "filepath": "screens/LCARS_First_Contact_Engineering_Side_Control_Panels.gif",
+      "colors": [
+        {
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000",
+          "percentage": 45.2,
+          "count": 4520,
+          "category": "black"
+        },
+        {
+          "rgb": [
+            106,
+            99,
+            81
+          ],
+          "hex": "#6a6351",
+          "percentage": 5.76,
+          "count": 576,
+          "category": "gray"
+        },
+        {
+          "rgb": [
+            169,
+            125,
+            208
+          ],
+          "hex": "#a97dd0",
+          "percentage": 5.15,
+          "count": 515,
+          "category": "purple_magenta"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "percentage": 45.2,
+        "count": 4520,
+        "category": "black"
+      }
+    },
+    {
+      "filename": "lcars_USS_Enterprise_Galaxy_Class_MSD.gif",
+      "filepath": "screens/lcars_USS_Enterprise_Galaxy_Class_MSD.gif",
+      "colors": [
+        {
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000",
+          "percentage": 64.82,
+          "count": 6482,
+          "category": "black"
+        },
+        {
+          "rgb": [
+            5,
+            4,
+            9
+          ],
+          "hex": "#050409",
+          "percentage": 2.1,
+          "count": 210,
+          "category": "black"
+        },
+        {
+          "rgb": [
+            23,
+            19,
+            27
+          ],
+          "hex": "#17131b",
+          "percentage": 2.05,
+          "count": 205,
+          "category": "black"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "percentage": 64.82,
+        "count": 6482,
+        "category": "black"
+      }
+    },
+    {
+      "filename": "LCARS_Nemesis_ DNA_Clone.gif",
+      "filepath": "screens/LCARS_Nemesis_ DNA_Clone.gif",
+      "colors": [
+        {
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000",
+          "percentage": 42.31,
+          "count": 4231,
+          "category": "black"
+        },
+        {
+          "rgb": [
+            0,
+            27,
+            134
+          ],
+          "hex": "#001b86",
+          "percentage": 3.87,
+          "count": 387,
+          "category": "blue"
+        },
+        {
+          "rgb": [
+            23,
+            37,
+            25
+          ],
+          "hex": "#172519",
+          "percentage": 3.43,
+          "count": 343,
+          "category": "black"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "percentage": 42.31,
+        "count": 4231,
+        "category": "black"
+      }
+    }
+  ],
+  "statistics": {
+    "total_analyzed": 20,
+    "color_frequency": {
+      "#000000": 18,
+      "#010001": 2,
+      "#fe9b00": 2,
+      "#000001": 2,
+      "#bd2d30": 1,
+      "#d33531": 1,
+      "#475c91": 1,
+      "#b36656": 1,
+      "#b60102": 1,
+      "#150402": 1,
+      "#fe854e": 1,
+      "#4e2834": 1,
+      "#cbfefe": 1,
+      "#767cd2": 1,
+      "#f6defd": 1,
+      "#636ccb": 1,
+      "#d98735": 1,
+      "#f8a9fa": 1,
+      "#151515": 1,
+      "#fd9c63": 1,
+      "#7d94f2": 1,
+      "#f8255b": 1,
+      "#4e5960": 1,
+      "#555860": 1,
+      "#e1d5af": 1,
+      "#98ccfe": 1,
+      "#fdfd9a": 1,
+      "#e7a5a9": 1,
+      "#393a55": 1,
+      "#020102": 1,
+      "#0c0d10": 1,
+      "#e1020e": 1,
+      "#89cdfc": 1,
+      "#cb6465": 1,
+      "#6a6351": 1,
+      "#a97dd0": 1,
+      "#050409": 1,
+      "#17131b": 1,
+      "#001b86": 1,
+      "#172519": 1
+    },
+    "category_distribution": {
+      "black": 29,
+      "red": 10,
+      "blue": 6,
+      "orange_yellow": 4,
+      "white": 4,
+      "purple_magenta": 2,
+      "gray": 3,
+      "teal_cyan": 2
+    },
+    "unique_colors": 40
+  }
+}

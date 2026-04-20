@@ -1,0 +1,268 @@
+[
+  {
+    "filename": "29th_Century_tricorder.jpg",
+    "size": [
+      67,
+      158
+    ],
+    "mode": "RGB",
+    "unique_colors": 1867,
+    "top_colors": [
+      {
+        "rgb": [
+          152,
+          152,
+          152
+        ],
+        "hex": "#989898",
+        "percentage": 3.1199999999999997
+      },
+      {
+        "rgb": [
+          152,
+          152,
+          152
+        ],
+        "hex": "#989898",
+        "percentage": 2.36
+      },
+      {
+        "rgb": [
+          152,
+          152,
+          152
+        ],
+        "hex": "#989898",
+        "percentage": 1.6400000000000001
+      }
+    ]
+  },
+  {
+    "filename": "LCARS_Voyager_Memorial_Radiation_Detector.jpg",
+    "size": [
+      62,
+      190
+    ],
+    "mode": "RGB",
+    "unique_colors": 1295,
+    "top_colors": [
+      {
+        "rgb": [
+          24,
+          24,
+          24
+        ],
+        "hex": "#181818",
+        "percentage": 20.0
+      },
+      {
+        "rgb": [
+          24,
+          24,
+          24
+        ],
+        "hex": "#181818",
+        "percentage": 2.6
+      },
+      {
+        "rgb": [
+          24,
+          24,
+          24
+        ],
+        "hex": "#181818",
+        "percentage": 1.44
+      }
+    ]
+  },
+  {
+    "filename": "LCARS_DS9_Inside_a_Starfleet_Padd.jpg",
+    "size": [
+      184,
+      190
+    ],
+    "mode": "RGB",
+    "unique_colors": 1970,
+    "top_colors": [
+      {
+        "rgb": [
+          38,
+          41,
+          53
+        ],
+        "hex": "#262935",
+        "percentage": 13.88
+      },
+      {
+        "rgb": [
+          38,
+          41,
+          53
+        ],
+        "hex": "#262935",
+        "percentage": 0.84
+      },
+      {
+        "rgb": [
+          38,
+          41,
+          53
+        ],
+        "hex": "#262935",
+        "percentage": 0.76
+      }
+    ]
+  },
+  {
+    "filename": "Tricorder_VII.jpg",
+    "size": [
+      152,
+      158
+    ],
+    "mode": "RGB",
+    "unique_colors": 1396,
+    "top_colors": [
+      {
+        "rgb": [
+          157,
+          158,
+          163
+        ],
+        "hex": "#9d9ea3",
+        "percentage": 29.880000000000003
+      },
+      {
+        "rgb": [
+          157,
+          158,
+          163
+        ],
+        "hex": "#9d9ea3",
+        "percentage": 1.4000000000000001
+      },
+      {
+        "rgb": [
+          157,
+          158,
+          163
+        ],
+        "hex": "#9d9ea3",
+        "percentage": 0.6
+      }
+    ]
+  },
+  {
+    "filename": "LCARS_TNG_Journeys_End_Plasmadyne_Relay_and_Circuitry.jpg",
+    "size": [
+      181,
+      223
+    ],
+    "mode": "RGB",
+    "unique_colors": 2033,
+    "top_colors": [
+      {
+        "rgb": [
+          0,
+          0,
+          1
+        ],
+        "hex": "#000001",
+        "percentage": 4.32
+      },
+      {
+        "rgb": [
+          0,
+          0,
+          1
+        ],
+        "hex": "#000001",
+        "percentage": 1.92
+      },
+      {
+        "rgb": [
+          0,
+          0,
+          1
+        ],
+        "hex": "#000001",
+        "percentage": 0.72
+      }
+    ]
+  },
+  {
+    "filename": "LCARS_TNG_Nemesis_Argo_Remote_Control.gif",
+    "size": [
+      95,
+      170
+    ],
+    "mode": "RGB",
+    "unique_colors": 1220,
+    "top_colors": [
+      {
+        "rgb": [
+          171,
+          163,
+          174
+        ],
+        "hex": "#aba3ae",
+        "percentage": 13.76
+      },
+      {
+        "rgb": [
+          171,
+          163,
+          174
+        ],
+        "hex": "#aba3ae",
+        "percentage": 4.72
+      },
+      {
+        "rgb": [
+          171,
+          163,
+          174
+        ],
+        "hex": "#aba3ae",
+        "percentage": 2.56
+      }
+    ]
+  },
+  {
+    "filename": "LCARS_Voyager_CRITICAL_CARE_24th_Century_Medical_Computer_Screen_2.gif",
+    "size": [
+      126,
+      221
+    ],
+    "mode": "RGB",
+    "unique_colors": 1116,
+    "top_colors": [
+      {
+        "rgb": [
+          103,
+          103,
+          103
+        ],
+        "hex": "#676767",
+        "percentage": 8.16
+      },
+      {
+        "rgb": [
+          103,
+          103,
+          103
+        ],
+        "hex": "#676767",
+        "percentage": 4.72
+      },
+      {
+        "rgb": [
+          103,
+          103,
+          103
+        ],
+        "hex": "#676767",
+        "percentage": 4.44
+      }
+    ]
+  }
+]

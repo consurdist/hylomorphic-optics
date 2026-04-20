@@ -1,0 +1,802 @@
+[
+  {
+    "filename": "LCARS_TNG_Nemesis_Argo_Remote_Control.gif",
+    "filepath": "devices/others/LCARS_TNG_Nemesis_Argo_Remote_Control.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_Voyager_CRITICAL_CARE_24th_Century_Medical_Computer_Screen_2.gif",
+    "filepath": "devices/others/LCARS_Voyager_CRITICAL_CARE_24th_Century_Medical_Computer_Screen_2.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_TNG_Insurrection_Wrist_Tricorder.gif",
+    "filepath": "devices/others/LCARS_TNG_Insurrection_Wrist_Tricorder.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_DS9_USS_Valliant_Padd.gif",
+    "filepath": "devices/others/LCARS_DS9_USS_Valliant_Padd.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_DS9_Dr_Bashir_I_Presume_Hand_Scanner.gif",
+    "filepath": "devices/others/LCARS_DS9_Dr_Bashir_I_Presume_Hand_Scanner.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_DS9_The_Story_Teller_Glyrhond_River_Map.gif",
+    "filepath": "devices/padds/LCARS_DS9_The_Story_Teller_Glyrhond_River_Map.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_DS9_Inferno_s_Light_Presidents_Padd_Khitomer_Accord.gif",
+    "filepath": "devices/padds/LCARS_DS9_Inferno_s_Light_Presidents_Padd_Khitomer_Accord.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_Insurrection_Enterprise_E_Engineering_Padd.gif",
+    "filepath": "devices/padds/LCARS_Insurrection_Enterprise_E_Engineering_Padd.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_Nemesis_Medical_Pad_Scanning.gif",
+    "filepath": "devices/padds/LCARS_Nemesis_Medical_Pad_Scanning.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_DS9_One_Little_Ship_Master_System_Display_1.gif",
+    "filepath": "screens/LCARS_DS9_One_Little_Ship_Master_System_Display_1.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_DS9_Surgical_Patient_Biomedical_Status_Readout.gif",
+    "filepath": "screens/LCARS_DS9_Surgical_Patient_Biomedical_Status_Readout.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_DS9_Behind_the_Lines_Tactical_Cartography.gif",
+    "filepath": "screens/LCARS_DS9_Behind_the_Lines_Tactical_Cartography.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_MSD_Sovereign_Pool_Table.gif",
+    "filepath": "screens/LCARS_MSD_Sovereign_Pool_Table.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_DS9_Statistical_Probabilities_Fed_Card_Border.gif",
+    "filepath": "screens/LCARS_DS9_Statistical_Probabilities_Fed_Card_Border.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_Star_Trek_IV_The_Voyage_Home_Animal_Analysis.gif",
+    "filepath": "screens/LCARS_Star_Trek_IV_The_Voyage_Home_Animal_Analysis.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_TNG_Lessons_Outpost_Bersallis_Three.gif",
+    "filepath": "screens/LCARS_TNG_Lessons_Outpost_Bersallis_Three.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_Voyager_The_Disease_Silicone_Based_Parasites.gif",
+    "filepath": "screens/LCARS_Voyager_The_Disease_Silicone_Based_Parasites.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_Insurrection_Cockpit_Main_Controls.gif",
+    "filepath": "screens/LCARS_Insurrection_Cockpit_Main_Controls.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_Voyager_Drive_Stellar_Rally_Course_ Map.gif",
+    "filepath": "screens/LCARS_Voyager_Drive_Stellar_Rally_Course_ Map.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "Enterprise_NX_01_Affliction_Klingon_Genetic_Augment_Virus3.gif",
+    "filepath": "screens/Enterprise_NX_01_Affliction_Klingon_Genetic_Augment_Virus3.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_Voyager_Friendship_One_Schematic.gif",
+    "filepath": "screens/LCARS_Voyager_Friendship_One_Schematic.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_Voyager_The_Void_Sub_Space_Anomaly_Funnels.gif",
+    "filepath": "screens/LCARS_Voyager_The_Void_Sub_Space_Anomaly_Funnels.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_Insurrection_Enterprise_E_Shuttle_Port_Side_Engineering.gif",
+    "filepath": "screens/LCARS_Insurrection_Enterprise_E_Shuttle_Port_Side_Engineering.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "lcars_nemesis_neutral_zone.gif",
+    "filepath": "screens/lcars_nemesis_neutral_zone.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_Insurrection_Enterprise_E_Shuttle_Flight_Control_Panel.gif",
+    "filepath": "screens/LCARS_Insurrection_Enterprise_E_Shuttle_Flight_Control_Panel.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "Enterprise_NX_01_Chosen_Realm_Warp_Field.gif",
+    "filepath": "screens/Enterprise_NX_01_Chosen_Realm_Warp_Field.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_Voyager_Endgame_Janeways_Brain_and_DNA_Patterns.gif",
+    "filepath": "screens/LCARS_Voyager_Endgame_Janeways_Brain_and_DNA_Patterns.gif",
+    "total_frames": 1,
+    "total_duration_ms": 100,
+    "frame_rate": 10.0,
+    "frame_durations": [
+      100
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 100.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "Enterprise_NX_01_Stigma_Lack_Of_Developed_Vulcan_Cure.gif",
+    "filepath": "screens/Enterprise_NX_01_Stigma_Lack_Of_Developed_Vulcan_Cure.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_TNG_Enterprise_Generations_Sheild_Status.gif",
+    "filepath": "screens/LCARS_TNG_Enterprise_Generations_Sheild_Status.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_DS9_Trials_and_Tribble_ations_scan.gif",
+    "filepath": "screens/LCARS_DS9_Trials_and_Tribble_ations_scan.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_DS9_Destiny_Rogue_Comet_Trajectory.gif",
+    "filepath": "screens/LCARS_DS9_Destiny_Rogue_Comet_Trajectory.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_DS9_The_Nagus_Alphabetic_Directory.gif",
+    "filepath": "screens/LCARS_DS9_The_Nagus_Alphabetic_Directory.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_DS9_Valiant_Forward_Navigation.gif",
+    "filepath": "screens/LCARS_DS9_Valiant_Forward_Navigation.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_Voyager_Threshold_System_Download_Data.gif",
+    "filepath": "screens/LCARS_Voyager_Threshold_System_Download_Data.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_TNG_Time_Squared_Medical_Scans.gif",
+    "filepath": "screens/LCARS_TNG_Time_Squared_Medical_Scans.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_Voyager_Gravity_Investigations_Ship_Diagnostic.gif",
+    "filepath": "screens/LCARS_Voyager_Gravity_Investigations_Ship_Diagnostic.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_DS9_The_Changing_Face_of_Evil_Defiant_RCS_Thruster_Panel.gif",
+    "filepath": "screens/LCARS_DS9_The_Changing_Face_of_Evil_Defiant_RCS_Thruster_Panel.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_DS9_Apocalypse_Rising_Tactical_Cartography_Dominion_Wars_Fleet_Evaluation.gif",
+    "filepath": "screens/LCARS_DS9_Apocalypse_Rising_Tactical_Cartography_Dominion_Wars_Fleet_Evaluation.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_DS9_Behind_The_Lines_Starbase_375_Directory.gif",
+    "filepath": "screens/LCARS_DS9_Behind_The_Lines_Starbase_375_Directory.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_Voyager_Fury_DNA_Molecular_Scan_Display.gif",
+    "filepath": "screens/LCARS_Voyager_Fury_DNA_Molecular_Scan_Display.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_DS9_Chrysalis_The_End_is_Near.gif",
+    "filepath": "screens/LCARS_DS9_Chrysalis_The_End_is_Near.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_DS9_Federation_Task_Force.gif",
+    "filepath": "screens/LCARS_DS9_Federation_Task_Force.gif",
+    "total_frames": 1,
+    "total_duration_ms": 100,
+    "frame_rate": 10.0,
+    "frame_durations": [
+      100
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 100.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "Enterprise_NX_01_E2_Identity_Of_The_Crew_Genomes.gif",
+    "filepath": "screens/Enterprise_NX_01_E2_Identity_Of_The_Crew_Genomes.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_Voyager_End_Game_Borg_Cube_Analysis_Screen.gif",
+    "filepath": "screens/LCARS_Voyager_End_Game_Borg_Cube_Analysis_Screen.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_Voyager_Prime_Factors_Neutrino_Imaging_Scan.gif",
+    "filepath": "screens/LCARS_Voyager_Prime_Factors_Neutrino_Imaging_Scan.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_Voyager_Mortal_Coil_Neelix_Brain_Scan.gif",
+    "filepath": "screens/LCARS_Voyager_Mortal_Coil_Neelix_Brain_Scan.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_Voyager_Lineage_B_Elanna_Genetic_DNA_Alteration.gif",
+    "filepath": "screens/LCARS_Voyager_Lineage_B_Elanna_Genetic_DNA_Alteration.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_TNG_Home_Soil_Gravity_Tables.gif",
+    "filepath": "screens/LCARS_TNG_Home_Soil_Gravity_Tables.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_Voyager_Equinox_Multiphasic_Field_Generator_Down_Load.gif",
+    "filepath": "screens/LCARS_Voyager_Equinox_Multiphasic_Field_Generator_Down_Load.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  },
+  {
+    "filename": "LCARS_Voyager_Dark_Frontier_Sensor_Priority_Log.gif",
+    "filepath": "screens/LCARS_Voyager_Dark_Frontier_Sensor_Priority_Log.gif",
+    "total_frames": 1,
+    "total_duration_ms": 0,
+    "frame_rate": Infinity,
+    "frame_durations": [
+      0
+    ],
+    "has_regular_timing": true,
+    "animation_types": [],
+    "transition_count": 0,
+    "pulse_rate_hz": null,
+    "average_transition_duration_ms": 0.0,
+    "consistency_score": 1.0
+  }
+]

@@ -1,0 +1,10 @@
+1. Focus on console analysis - most screens are bridge/operations consoles
+2. Prioritize TNG screens - they form the largest dataset
+3. Analyze animated GIFs for timing patterns - we have animated examples
+4. Create device-specific pattern libraries for consoles vs handhelds
+5. Validate quadrant allocation separately for different device types
+6. Extract color schemes from high-quality console screenshots
+7. Document functional co-occurrence patterns (e.g., tactical+security)
+8. Compare TNG vs DS9 vs VOY for interface evolution
+9. Create reference library of console layouts by function
+10. Use animated screens for emergency protocol analysis

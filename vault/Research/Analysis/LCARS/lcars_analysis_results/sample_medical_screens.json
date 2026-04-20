@@ -1,0 +1,577 @@
+[
+  {
+    "filename": "LCARS_Voyager_Memorial_Radiation_Detector.jpg",
+    "filepath": "devices/others/LCARS_Voyager_Memorial_Radiation_Detector.jpg",
+    "device_category": "devices",
+    "subcategory": "others",
+    "series": "VOY",
+    "functions": [
+      "medical"
+    ],
+    "resolution": null,
+    "file_size_kb": 6.423828125,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_Voyager_End_Game_Medical_Tricorder_XSL.jpg",
+    "filepath": "devices/others/LCARS_Voyager_End_Game_Medical_Tricorder_XSL.jpg",
+    "device_category": "devices",
+    "subcategory": "others",
+    "series": "VOY",
+    "functions": [
+      "medical"
+    ],
+    "resolution": null,
+    "file_size_kb": 5.97265625,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_Voyager_Scientific_Method_DNA_Signal_Modulation.jpg",
+    "filepath": "devices/consoles/LCARS_Voyager_Scientific_Method_DNA_Signal_Modulation.jpg",
+    "device_category": "consoles",
+    "subcategory": "consoles",
+    "series": "VOY",
+    "functions": [
+      "medical",
+      "science"
+    ],
+    "resolution": null,
+    "file_size_kb": 10.6005859375,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_TNG_Clues_Medical_Bio_Bed.jpg",
+    "filepath": "devices/consoles/LCARS_TNG_Clues_Medical_Bio_Bed.jpg",
+    "device_category": "consoles",
+    "subcategory": "consoles",
+    "series": "TNG",
+    "functions": [
+      "medical"
+    ],
+    "resolution": null,
+    "file_size_kb": 10.748046875,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_DS9_Broken_Link_Medical Bio_Monitor.jpg",
+    "filepath": "devices/consoles/LCARS_DS9_Broken_Link_Medical Bio_Monitor.jpg",
+    "device_category": "consoles",
+    "subcategory": "consoles",
+    "series": "DS9",
+    "functions": [
+      "medical"
+    ],
+    "resolution": null,
+    "file_size_kb": 31.5146484375,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_Voyager_Heroes_and_Demons_Starfleet_Medical_Padd.jpg",
+    "filepath": "devices/padds/LCARS_Voyager_Heroes_and_Demons_Starfleet_Medical_Padd.jpg",
+    "device_category": "devices",
+    "subcategory": "padds",
+    "series": "VOY",
+    "functions": [
+      "medical"
+    ],
+    "resolution": null,
+    "file_size_kb": 17.796875,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_Ethics_Crushers_Medical_Report_Padd.jpg",
+    "filepath": "devices/padds/LCARS_Ethics_Crushers_Medical_Report_Padd.jpg",
+    "device_category": "devices",
+    "subcategory": "padds",
+    "series": "Unknown",
+    "functions": [
+      "medical"
+    ],
+    "resolution": null,
+    "file_size_kb": 13.6767578125,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_Voyager_Bliss_Medical_Diagnostic_Analysis_Padd.jpg",
+    "filepath": "devices/padds/LCARS_Voyager_Bliss_Medical_Diagnostic_Analysis_Padd.jpg",
+    "device_category": "devices",
+    "subcategory": "padds",
+    "series": "VOY",
+    "functions": [
+      "medical",
+      "science"
+    ],
+    "resolution": null,
+    "file_size_kb": 9.4462890625,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_TNG_Shades_of_Grey_Medical_Padd.jpg",
+    "filepath": "devices/padds/LCARS_TNG_Shades_of_Grey_Medical_Padd.jpg",
+    "device_category": "devices",
+    "subcategory": "padds",
+    "series": "TNG",
+    "functions": [
+      "medical"
+    ],
+    "resolution": null,
+    "file_size_kb": 12.541015625,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_TNG_Suddenly_Human_Medical_Padd.jpg",
+    "filepath": "devices/padds/LCARS_TNG_Suddenly_Human_Medical_Padd.jpg",
+    "device_category": "devices",
+    "subcategory": "padds",
+    "series": "TNG",
+    "functions": [
+      "medical"
+    ],
+    "resolution": null,
+    "file_size_kb": 11.64453125,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_DS9_Chrysalis_DNA_Analysis_Padd.jpg",
+    "filepath": "devices/padds/LCARS_DS9_Chrysalis_DNA_Analysis_Padd.jpg",
+    "device_category": "devices",
+    "subcategory": "padds",
+    "series": "DS9",
+    "functions": [
+      "medical",
+      "science"
+    ],
+    "resolution": null,
+    "file_size_kb": 13.43359375,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_TNG_The_Vengeance_Factor_Medical_Padd.jpg",
+    "filepath": "devices/padds/LCARS_TNG_The_Vengeance_Factor_Medical_Padd.jpg",
+    "device_category": "devices",
+    "subcategory": "padds",
+    "series": "TNG",
+    "functions": [
+      "medical"
+    ],
+    "resolution": null,
+    "file_size_kb": 13.1162109375,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_TNG_The_Vengeance_Factor_Acamarian_Micro_Virus.jpg",
+    "filepath": "devices/padds/LCARS_TNG_The_Vengeance_Factor_Acamarian_Micro_Virus.jpg",
+    "device_category": "devices",
+    "subcategory": "padds",
+    "series": "TNG",
+    "functions": [
+      "medical"
+    ],
+    "resolution": null,
+    "file_size_kb": 15.7021484375,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_DS9_Life_Support_Medical_Scanner_Diagnostic_Padd.jpg",
+    "filepath": "devices/padds/LCARS_DS9_Life_Support_Medical_Scanner_Diagnostic_Padd.jpg",
+    "device_category": "devices",
+    "subcategory": "padds",
+    "series": "DS9",
+    "functions": [
+      "medical",
+      "science"
+    ],
+    "resolution": null,
+    "file_size_kb": 22.4638671875,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_Voyager_SickBay_Sensor_Analysis_Y47.jpg",
+    "filepath": "screens/LCARS_Voyager_SickBay_Sensor_Analysis_Y47.jpg",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "VOY",
+    "functions": [
+      "medical",
+      "science"
+    ],
+    "resolution": null,
+    "file_size_kb": 37.1923828125,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_DS9_Babel_Aphasia_Virus_Cure.jpg",
+    "filepath": "screens/LCARS_DS9_Babel_Aphasia_Virus_Cure.jpg",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "DS9",
+    "functions": [
+      "medical"
+    ],
+    "resolution": null,
+    "file_size_kb": 8.9765625,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_TNG_Home_Soil_Psi_2000_Virus_Polywater.jpg",
+    "filepath": "screens/LCARS_TNG_Home_Soil_Psi_2000_Virus_Polywater.jpg",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "TNG",
+    "functions": [
+      "medical"
+    ],
+    "resolution": null,
+    "file_size_kb": 22.6240234375,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_Voyager_SickBay_Molecular_Analysis_Y47.jpg",
+    "filepath": "screens/LCARS_Voyager_SickBay_Molecular_Analysis_Y47.jpg",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "VOY",
+    "functions": [
+      "medical",
+      "science"
+    ],
+    "resolution": null,
+    "file_size_kb": 32.435546875,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_Voyager_CRITICAL_CARE_24th_Century_Medical_Computer_Screen_3.jpg",
+    "filepath": "screens/LCARS_Voyager_CRITICAL_CARE_24th_Century_Medical_Computer_Screen_3.jpg",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "VOY",
+    "functions": [
+      "medical"
+    ],
+    "resolution": null,
+    "file_size_kb": 17.623046875,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_TNG_Violations_Iresine_Syndrome_Medical_Database.jpg",
+    "filepath": "screens/LCARS_TNG_Violations_Iresine_Syndrome_Medical_Database.jpg",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "TNG",
+    "functions": [
+      "medical"
+    ],
+    "resolution": null,
+    "file_size_kb": 24.197265625,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_Voyager_CRITICAL_CARE_24th_Century_Medical_Computer_Screen_2.gif",
+    "filepath": "devices/others/LCARS_Voyager_CRITICAL_CARE_24th_Century_Medical_Computer_Screen_2.gif",
+    "device_category": "devices",
+    "subcategory": "others",
+    "series": "VOY",
+    "functions": [
+      "medical"
+    ],
+    "resolution": null,
+    "file_size_kb": 9.1767578125,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": true
+  },
+  {
+    "filename": "LCARS_Nemesis_Medical_Pad_Scanning.gif",
+    "filepath": "devices/padds/LCARS_Nemesis_Medical_Pad_Scanning.gif",
+    "device_category": "devices",
+    "subcategory": "padds",
+    "series": "Films",
+    "functions": [
+      "medical",
+      "science"
+    ],
+    "resolution": null,
+    "file_size_kb": 11.05078125,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": true
+  },
+  {
+    "filename": "LCARS_DS9_Surgical_Patient_Biomedical_Status_Readout.gif",
+    "filepath": "screens/LCARS_DS9_Surgical_Patient_Biomedical_Status_Readout.gif",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "DS9",
+    "functions": [
+      "medical"
+    ],
+    "resolution": null,
+    "file_size_kb": 13.265625,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": true
+  },
+  {
+    "filename": "Enterprise_NX_01_Affliction_Klingon_Genetic_Augment_Virus3.gif",
+    "filepath": "screens/Enterprise_NX_01_Affliction_Klingon_Genetic_Augment_Virus3.gif",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "ENT",
+    "functions": [
+      "medical"
+    ],
+    "resolution": null,
+    "file_size_kb": 28.0029296875,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": true
+  },
+  {
+    "filename": "LCARS_Voyager_Endgame_Janeways_Brain_and_DNA_Patterns.gif",
+    "filepath": "screens/LCARS_Voyager_Endgame_Janeways_Brain_and_DNA_Patterns.gif",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "VOY",
+    "functions": [
+      "medical",
+      "science"
+    ],
+    "resolution": null,
+    "file_size_kb": 9.2685546875,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": true
+  },
+  {
+    "filename": "LCARS_TNG_Time_Squared_Medical_Scans.gif",
+    "filepath": "screens/LCARS_TNG_Time_Squared_Medical_Scans.gif",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "TNG",
+    "functions": [
+      "medical",
+      "science"
+    ],
+    "resolution": null,
+    "file_size_kb": 18.8349609375,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": true
+  },
+  {
+    "filename": "LCARS_Voyager_Fury_DNA_Molecular_Scan_Display.gif",
+    "filepath": "screens/LCARS_Voyager_Fury_DNA_Molecular_Scan_Display.gif",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "VOY",
+    "functions": [
+      "medical",
+      "science"
+    ],
+    "resolution": null,
+    "file_size_kb": 8.076171875,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": true
+  },
+  {
+    "filename": "LCARS_Voyager_Lineage_B_Elanna_Genetic_DNA_Alteration.gif",
+    "filepath": "screens/LCARS_Voyager_Lineage_B_Elanna_Genetic_DNA_Alteration.gif",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "VOY",
+    "functions": [
+      "medical",
+      "science"
+    ],
+    "resolution": null,
+    "file_size_kb": 13.787109375,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": true
+  },
+  {
+    "filename": "Enterprise_NX_01_Borderland_Augments_DNA_Sequencing.gif",
+    "filepath": "screens/Enterprise_NX_01_Borderland_Augments_DNA_Sequencing.gif",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "ENT",
+    "functions": [
+      "medical",
+      "science"
+    ],
+    "resolution": null,
+    "file_size_kb": 18.6083984375,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": true
+  },
+  {
+    "filename": "LCARS_Nemesis_ DNA_Clone.gif",
+    "filepath": "screens/LCARS_Nemesis_ DNA_Clone.gif",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "Films",
+    "functions": [
+      "medical",
+      "science"
+    ],
+    "resolution": null,
+    "file_size_kb": 11.1103515625,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": true
+  },
+  {
+    "filename": "LCARS_TNG_The_Child_Entity_Infectious_Virus_and_Plasma_Plague.gif",
+    "filepath": "screens/LCARS_TNG_The_Child_Entity_Infectious_Virus_and_Plasma_Plague.gif",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "TNG",
+    "functions": [
+      "medical"
+    ],
+    "resolution": null,
+    "file_size_kb": 18.2529296875,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": true
+  },
+  {
+    "filename": "LCARS_DS9_Defiant_Medical_Bay_Read_Out_Panel.gif",
+    "filepath": "screens/LCARS_DS9_Defiant_Medical_Bay_Read_Out_Panel.gif",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "DS9",
+    "functions": [
+      "medical",
+      "operations"
+    ],
+    "resolution": null,
+    "file_size_kb": 23.1513671875,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": true
+  },
+  {
+    "filename": "DS9_The_Sound_of_Her_Voice_DNA_Analythical_Screen.gif",
+    "filepath": "screens/DS9_The_Sound_of_Her_Voice_DNA_Analythical_Screen.gif",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "DS9",
+    "functions": [
+      "medical",
+      "science"
+    ],
+    "resolution": null,
+    "file_size_kb": 14.46484375,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": true
+  },
+  {
+    "filename": "Enterprise_NX_01_Affliction_Klingon_Genetic_Augment_Virus.gif",
+    "filepath": "screens/Enterprise_NX_01_Affliction_Klingon_Genetic_Augment_Virus.gif",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "ENT",
+    "functions": [
+      "medical"
+    ],
+    "resolution": null,
+    "file_size_kb": 21.4208984375,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": true
+  },
+  {
+    "filename": "LCARS_Voyager_Renaissance_Man_Medical_Modulation_Screen.gif",
+    "filepath": "screens/LCARS_Voyager_Renaissance_Man_Medical_Modulation_Screen.gif",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "VOY",
+    "functions": [
+      "medical"
+    ],
+    "resolution": null,
+    "file_size_kb": 13.466796875,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": true
+  }
+]

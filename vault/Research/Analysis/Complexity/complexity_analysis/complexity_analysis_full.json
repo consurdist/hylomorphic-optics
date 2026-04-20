@@ -1,0 +1,2507 @@
+{
+  "metadata": {
+    "analysis_date": "2026-04-17 21:11:00",
+    "total_images_found": 316,
+    "sample_analyzed": 100,
+    "successfully_analyzed": 100
+  },
+  "analysis_results": {
+    "results": [
+      {
+        "filename": "29th_Century_tricorder.jpg",
+        "filepath": "devices/others/29th_Century_tricorder.jpg",
+        "image_size": [
+          67,
+          158
+        ],
+        "metrics": {
+          "edge_density": 39.87,
+          "color_variety": 24.61,
+          "entropy": 90.94,
+          "symmetry": 82.75,
+          "fractal_dimension": 37.27
+        },
+        "overall_complexity": 42.61,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Voyager_Memorial_Radiation_Detector.jpg",
+        "filepath": "devices/others/LCARS_Voyager_Memorial_Radiation_Detector.jpg",
+        "image_size": [
+          62,
+          190
+        ],
+        "metrics": {
+          "edge_density": 37.6,
+          "color_variety": 11.91,
+          "entropy": 83.14,
+          "symmetry": 85.46,
+          "fractal_dimension": 66.85
+        },
+        "overall_complexity": 39.75,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_Inside_a_Starfleet_Padd.jpg",
+        "filepath": "devices/others/LCARS_DS9_Inside_a_Starfleet_Padd.jpg",
+        "image_size": [
+          184,
+          190
+        ],
+        "metrics": {
+          "edge_density": 38.54,
+          "color_variety": 17.38,
+          "entropy": 86.25,
+          "symmetry": 74.85,
+          "fractal_dimension": 67.34
+        },
+        "overall_complexity": 43.66,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "Tricorder_VII.jpg",
+        "filepath": "devices/others/Tricorder_VII.jpg",
+        "image_size": [
+          152,
+          158
+        ],
+        "metrics": {
+          "edge_density": 29.5,
+          "color_variety": 19.92,
+          "entropy": 72.94,
+          "symmetry": 71.93,
+          "fractal_dimension": 71.53
+        },
+        "overall_complexity": 39.78,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_TNG_Journeys_End_Plasmadyne_Relay_and_Circuitry.jpg",
+        "filepath": "devices/others/LCARS_TNG_Journeys_End_Plasmadyne_Relay_and_Circuitry.jpg",
+        "image_size": [
+          181,
+          223
+        ],
+        "metrics": {
+          "edge_density": 34.53,
+          "color_variety": 15.04,
+          "entropy": 86.64,
+          "symmetry": 80.04,
+          "fractal_dimension": 59.8
+        },
+        "overall_complexity": 40.42,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_TNG_Clues_Botanical_Research_Terminal.jpg",
+        "filepath": "devices/others/LCARS_TNG_Clues_Botanical_Research_Terminal.jpg",
+        "image_size": [
+          236,
+          162
+        ],
+        "metrics": {
+          "edge_density": 36.78,
+          "color_variety": 16.02,
+          "entropy": 91.03,
+          "symmetry": 82.74,
+          "fractal_dimension": 64.53
+        },
+        "overall_complexity": 42.29,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Star_Trek_The_Search_For_Spock_Unseen_Tricorder.jpg",
+        "filepath": "devices/others/LCARS_Star_Trek_The_Search_For_Spock_Unseen_Tricorder.jpg",
+        "image_size": [
+          107,
+          190
+        ],
+        "metrics": {
+          "edge_density": 44.33,
+          "color_variety": 22.46,
+          "entropy": 90.73,
+          "symmetry": 78.77,
+          "fractal_dimension": 49.14
+        },
+        "overall_complexity": 45.16,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Voyager_End_Game_Medical_Tricorder_XSL.jpg",
+        "filepath": "devices/others/LCARS_Voyager_End_Game_Medical_Tricorder_XSL.jpg",
+        "image_size": [
+          93,
+          198
+        ],
+        "metrics": {
+          "edge_density": 32.79,
+          "color_variety": 18.95,
+          "entropy": 76.78,
+          "symmetry": 75.4,
+          "fractal_dimension": 69.27
+        },
+        "overall_complexity": 40.55,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Voyager_The_Haunting_of_Deck_12_Sevens_Device.jpg",
+        "filepath": "devices/others/LCARS_Voyager_The_Haunting_of_Deck_12_Sevens_Device.jpg",
+        "image_size": [
+          88,
+          190
+        ],
+        "metrics": {
+          "edge_density": 35.87,
+          "color_variety": 16.99,
+          "entropy": 77.38,
+          "symmetry": 84.72,
+          "fractal_dimension": 23.1
+        },
+        "overall_complexity": 35.09,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Voyager_Scientific_Method_DNA_Signal_Modulation.jpg",
+        "filepath": "devices/consoles/LCARS_Voyager_Scientific_Method_DNA_Signal_Modulation.jpg",
+        "image_size": [
+          280,
+          136
+        ],
+        "metrics": {
+          "edge_density": 27.41,
+          "color_variety": 12.5,
+          "entropy": 60.94,
+          "symmetry": 81.35,
+          "fractal_dimension": 65.69
+        },
+        "overall_complexity": 32.9,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Voyager_Harry_Kims_Operations_Panel.jpg",
+        "filepath": "devices/consoles/LCARS_Voyager_Harry_Kims_Operations_Panel.jpg",
+        "image_size": [
+          672,
+          290
+        ],
+        "metrics": {
+          "edge_density": 19.53,
+          "color_variety": 20.12,
+          "entropy": 50.27,
+          "symmetry": 83.53,
+          "fractal_dimension": 58.2
+        },
+        "overall_complexity": 29.23,
+        "complexity_category": "simple",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Voyager_Message_in_a_Bottle_Prometheus_Ops_Console.jpg",
+        "filepath": "devices/consoles/LCARS_Voyager_Message_in_a_Bottle_Prometheus_Ops_Console.jpg",
+        "image_size": [
+          672,
+          160
+        ],
+        "metrics": {
+          "edge_density": 26.27,
+          "color_variety": 14.84,
+          "entropy": 56.42,
+          "symmetry": 86.21,
+          "fractal_dimension": 68.91
+        },
+        "overall_complexity": 31.83,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_Valiant_Engineering_Panel.jpg",
+        "filepath": "devices/consoles/LCARS_DS9_Valiant_Engineering_Panel.jpg",
+        "image_size": [
+          419,
+          110
+        ],
+        "metrics": {
+          "edge_density": 34.01,
+          "color_variety": 18.75,
+          "entropy": 75.87,
+          "symmetry": 77.49,
+          "fractal_dimension": 65.03
+        },
+        "overall_complexity": 39.95,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_The_Darkness_And_The_Light_Runabout_Tactical_Console.jpg",
+        "filepath": "devices/consoles/LCARS_DS9_The_Darkness_And_The_Light_Runabout_Tactical_Console.jpg",
+        "image_size": [
+          235,
+          142
+        ],
+        "metrics": {
+          "edge_density": 33.59,
+          "color_variety": 13.87,
+          "entropy": 71.53,
+          "symmetry": 82.14,
+          "fractal_dimension": 60.41
+        },
+        "overall_complexity": 36.57,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Voyager_Helm_Conn_Station.jpg",
+        "filepath": "devices/consoles/LCARS_Voyager_Helm_Conn_Station.jpg",
+        "image_size": [
+          716,
+          119
+        ],
+        "metrics": {
+          "edge_density": 35.62,
+          "color_variety": 21.09,
+          "entropy": 82.51,
+          "symmetry": 75.15,
+          "fractal_dimension": 69.19
+        },
+        "overall_complexity": 43.11,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Voyager_Tovok_Security_Tactical_Panel.jpg",
+        "filepath": "devices/consoles/LCARS_Voyager_Tovok_Security_Tactical_Panel.jpg",
+        "image_size": [
+          690,
+          290
+        ],
+        "metrics": {
+          "edge_density": 21.43,
+          "color_variety": 19.92,
+          "entropy": 54.44,
+          "symmetry": 82.78,
+          "fractal_dimension": 59.51
+        },
+        "overall_complexity": 30.83,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_TNG_Preemptive_Strike_Graviton_Analysis.jpg",
+        "filepath": "devices/consoles/LCARS_TNG_Preemptive_Strike_Graviton_Analysis.jpg",
+        "image_size": [
+          229,
+          170
+        ],
+        "metrics": {
+          "edge_density": 34.18,
+          "color_variety": 17.97,
+          "entropy": 81.65,
+          "symmetry": 80.85,
+          "fractal_dimension": 64.87
+        },
+        "overall_complexity": 40.44,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_TNG_Final_Mission_Shuttle_Bay_Cleared.jpg",
+        "filepath": "devices/consoles/LCARS_TNG_Final_Mission_Shuttle_Bay_Cleared.jpg",
+        "image_size": [
+          466,
+          155
+        ],
+        "metrics": {
+          "edge_density": 25.71,
+          "color_variety": 20.51,
+          "entropy": 63.49,
+          "symmetry": 80.08,
+          "fractal_dimension": 57.8
+        },
+        "overall_complexity": 34.31,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Voyager_Renaissance_Man_Twin_Holodeck_Panels.jpg",
+        "filepath": "devices/consoles/LCARS_Voyager_Renaissance_Man_Twin_Holodeck_Panels.jpg",
+        "image_size": [
+          328,
+          214
+        ],
+        "metrics": {
+          "edge_density": 31.66,
+          "color_variety": 21.29,
+          "entropy": 69.21,
+          "symmetry": 76.79,
+          "fractal_dimension": 63.54
+        },
+        "overall_complexity": 38.5,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_Defiant_Con_Ops_Interface.jpg",
+        "filepath": "devices/consoles/LCARS_DS9_Defiant_Con_Ops_Interface.jpg",
+        "image_size": [
+          415,
+          165
+        ],
+        "metrics": {
+          "edge_density": 24.28,
+          "color_variety": 11.72,
+          "entropy": 54.89,
+          "symmetry": 85.64,
+          "fractal_dimension": 67.99
+        },
+        "overall_complexity": 30.14,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_To_The_Death_Defiant_Turbo_Lift.jpg",
+        "filepath": "devices/consoles/LCARS_DS9_To_The_Death_Defiant_Turbo_Lift.jpg",
+        "image_size": [
+          399,
+          180
+        ],
+        "metrics": {
+          "edge_density": 26.12,
+          "color_variety": 7.42,
+          "entropy": 56.13,
+          "symmetry": 82.16,
+          "fractal_dimension": 54.05
+        },
+        "overall_complexity": 29.0,
+        "complexity_category": "simple",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_Defiant_Helm_Control_ Panel.jpg",
+        "filepath": "devices/consoles/LCARS_DS9_Defiant_Helm_Control_ Panel.jpg",
+        "image_size": [
+          448,
+          165
+        ],
+        "metrics": {
+          "edge_density": 24.54,
+          "color_variety": 11.13,
+          "entropy": 53.93,
+          "symmetry": 81.98,
+          "fractal_dimension": 67.64
+        },
+        "overall_complexity": 30.4,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_TNG_Galaxys_Child_Engineering_Warp_Control_Panel.jpg",
+        "filepath": "devices/consoles/LCARS_TNG_Galaxys_Child_Engineering_Warp_Control_Panel.jpg",
+        "image_size": [
+          454,
+          165
+        ],
+        "metrics": {
+          "edge_density": 21.8,
+          "color_variety": 20.12,
+          "entropy": 53.59,
+          "symmetry": 86.88,
+          "fractal_dimension": 65.36
+        },
+        "overall_complexity": 30.79,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_TNG_Clues_Medical_Bio_Bed.jpg",
+        "filepath": "devices/consoles/LCARS_TNG_Clues_Medical_Bio_Bed.jpg",
+        "image_size": [
+          248,
+          170
+        ],
+        "metrics": {
+          "edge_density": 26.66,
+          "color_variety": 8.79,
+          "entropy": 60.28,
+          "symmetry": 88.25,
+          "fractal_dimension": 48.06
+        },
+        "overall_complexity": 28.82,
+        "complexity_category": "simple",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_Star_Ship_Down_USS_Defiant_Engineering_System_Control_Panel.jpg",
+        "filepath": "devices/consoles/LCARS_DS9_Star_Ship_Down_USS_Defiant_Engineering_System_Control_Panel.jpg",
+        "image_size": [
+          562,
+          142
+        ],
+        "metrics": {
+          "edge_density": 28.36,
+          "color_variety": 13.28,
+          "entropy": 65.36,
+          "symmetry": 80.19,
+          "fractal_dimension": 66.5
+        },
+        "overall_complexity": 34.52,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "lcars_engineering_table.jpg",
+        "filepath": "devices/consoles/lcars_engineering_table.jpg",
+        "image_size": [
+          456,
+          192
+        ],
+        "metrics": {
+          "edge_density": 29.78,
+          "color_variety": 12.7,
+          "entropy": 67.96,
+          "symmetry": 87.5,
+          "fractal_dimension": 59.22
+        },
+        "overall_complexity": 33.5,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_Broken_Link_Medical Bio_Monitor.jpg",
+        "filepath": "devices/consoles/LCARS_DS9_Broken_Link_Medical Bio_Monitor.jpg",
+        "image_size": [
+          340,
+          332
+        ],
+        "metrics": {
+          "edge_density": 29.78,
+          "color_variety": 13.67,
+          "entropy": 75.78,
+          "symmetry": 80.03,
+          "fractal_dimension": 67.49
+        },
+        "overall_complexity": 37.25,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_The_Search_Defiant_Shuttle_Pod_Console.jpg",
+        "filepath": "devices/consoles/LCARS_DS9_The_Search_Defiant_Shuttle_Pod_Console.jpg",
+        "image_size": [
+          534,
+          165
+        ],
+        "metrics": {
+          "edge_density": 23.76,
+          "color_variety": 5.66,
+          "entropy": 70.95,
+          "symmetry": 89.89,
+          "fractal_dimension": 61.53
+        },
+        "overall_complexity": 30.4,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_The_Quickening_Wardroom_Computer_Interface_to_Wall.jpg",
+        "filepath": "devices/consoles/LCARS_DS9_The_Quickening_Wardroom_Computer_Interface_to_Wall.jpg",
+        "image_size": [
+          399,
+          180
+        ],
+        "metrics": {
+          "edge_density": 29.69,
+          "color_variety": 16.8,
+          "entropy": 74.16,
+          "symmetry": 78.56,
+          "fractal_dimension": 63.5
+        },
+        "overall_complexity": 37.51,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_TNG_The_Battle_USS_Stargazer_NCC-2893_Logs.jpg",
+        "filepath": "devices/consoles/LCARS_TNG_The_Battle_USS_Stargazer_NCC-2893_Logs.jpg",
+        "image_size": [
+          185,
+          170
+        ],
+        "metrics": {
+          "edge_density": 28.91,
+          "color_variety": 4.3,
+          "entropy": 69.82,
+          "symmetry": 92.35,
+          "fractal_dimension": 56.47
+        },
+        "overall_complexity": 30.5,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_Explorers_Cygnian_Respiratory_Diseases_Padd.jpg",
+        "filepath": "devices/padds/LCARS_DS9_Explorers_Cygnian_Respiratory_Diseases_Padd.jpg",
+        "image_size": [
+          147,
+          190
+        ],
+        "metrics": {
+          "edge_density": 36.17,
+          "color_variety": 16.41,
+          "entropy": 85.18,
+          "symmetry": 82.25,
+          "fractal_dimension": 68.8
+        },
+        "overall_complexity": 41.53,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Voyager_Threshold_Planet_Survey_Padd1.jpg",
+        "filepath": "devices/padds/LCARS_Voyager_Threshold_Planet_Survey_Padd1.jpg",
+        "image_size": [
+          259,
+          190
+        ],
+        "metrics": {
+          "edge_density": 25.73,
+          "color_variety": 15.04,
+          "entropy": 76.93,
+          "symmetry": 85.1,
+          "fractal_dimension": 61.95
+        },
+        "overall_complexity": 35.3,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_TNG_Silicon_Avatar_Melona_Colony_Project_Padd.jpg",
+        "filepath": "devices/padds/LCARS_TNG_Silicon_Avatar_Melona_Colony_Project_Padd.jpg",
+        "image_size": [
+          319,
+          200
+        ],
+        "metrics": {
+          "edge_density": 38.12,
+          "color_variety": 6.05,
+          "entropy": 81.16,
+          "symmetry": 85.23,
+          "fractal_dimension": 32.29
+        },
+        "overall_complexity": 34.63,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_What_You_Leave_Behind_Starfleet_Padd.jpg",
+        "filepath": "devices/padds/LCARS_DS9_What_You_Leave_Behind_Starfleet_Padd.jpg",
+        "image_size": [
+          316,
+          210
+        ],
+        "metrics": {
+          "edge_density": 35.32,
+          "color_variety": 8.01,
+          "entropy": 82.49,
+          "symmetry": 85.76,
+          "fractal_dimension": 63.95
+        },
+        "overall_complexity": 37.63,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_Transcribe_Writers_Padd.jpg",
+        "filepath": "devices/padds/LCARS_DS9_Transcribe_Writers_Padd.jpg",
+        "image_size": [
+          201,
+          190
+        ],
+        "metrics": {
+          "edge_density": 32.85,
+          "color_variety": 14.06,
+          "entropy": 80.83,
+          "symmetry": 82.37,
+          "fractal_dimension": 72.98
+        },
+        "overall_complexity": 39.48,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_TNG_Realm_of_Fear_Star_Map_Padd.jpg",
+        "filepath": "devices/padds/LCARS_TNG_Realm_of_Fear_Star_Map_Padd.jpg",
+        "image_size": [
+          153,
+          200
+        ],
+        "metrics": {
+          "edge_density": 38.65,
+          "color_variety": 10.55,
+          "entropy": 84.33,
+          "symmetry": 81.39,
+          "fractal_dimension": 58.34
+        },
+        "overall_complexity": 39.72,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Voyager_Starfleet_Procedures_43_267_Padd.jpg",
+        "filepath": "devices/padds/LCARS_Voyager_Starfleet_Procedures_43_267_Padd.jpg",
+        "image_size": [
+          134,
+          190
+        ],
+        "metrics": {
+          "edge_density": 26.69,
+          "color_variety": 9.96,
+          "entropy": 70.6,
+          "symmetry": 73.5,
+          "fractal_dimension": 70.05
+        },
+        "overall_complexity": 35.6,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Voyager_Prey_Cortical_Activity_Padd.jpg",
+        "filepath": "devices/padds/LCARS_Voyager_Prey_Cortical_Activity_Padd.jpg",
+        "image_size": [
+          258,
+          190
+        ],
+        "metrics": {
+          "edge_density": 27.65,
+          "color_variety": 13.67,
+          "entropy": 82.34,
+          "symmetry": 83.16,
+          "fractal_dimension": 63.61
+        },
+        "overall_complexity": 37.07,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_TNG_The_Chase_Personnel_Database_Padd.jpg",
+        "filepath": "devices/padds/LCARS_TNG_The_Chase_Personnel_Database_Padd.jpg",
+        "image_size": [
+          141,
+          190
+        ],
+        "metrics": {
+          "edge_density": 30.48,
+          "color_variety": 8.01,
+          "entropy": 80.76,
+          "symmetry": 86.65,
+          "fractal_dimension": 49.75
+        },
+        "overall_complexity": 34.28,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Voyager_The_Void_Fantomes_Friend2_Padd.jpg",
+        "filepath": "devices/padds/LCARS_Voyager_The_Void_Fantomes_Friend2_Padd.jpg",
+        "image_size": [
+          133,
+          190
+        ],
+        "metrics": {
+          "edge_density": 31.53,
+          "color_variety": 10.35,
+          "entropy": 77.75,
+          "symmetry": 82.7,
+          "fractal_dimension": 49.73
+        },
+        "overall_complexity": 35.16,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_The_Assignment_Station_Schematic_Padd.jpg",
+        "filepath": "devices/padds/LCARS_DS9_The_Assignment_Station_Schematic_Padd.jpg",
+        "image_size": [
+          129,
+          190
+        ],
+        "metrics": {
+          "edge_density": 39.81,
+          "color_variety": 17.77,
+          "entropy": 86.04,
+          "symmetry": 75.98,
+          "fractal_dimension": 64.18
+        },
+        "overall_complexity": 43.62,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_TNG_The_Chase_Numeric_Padd.jpg",
+        "filepath": "devices/padds/LCARS_TNG_The_Chase_Numeric_Padd.jpg",
+        "image_size": [
+          138,
+          190
+        ],
+        "metrics": {
+          "edge_density": 25.41,
+          "color_variety": 6.84,
+          "entropy": 79.37,
+          "symmetry": 83.74,
+          "fractal_dimension": 42.16
+        },
+        "overall_complexity": 31.86,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_TNG_Coming_of_Age_Engineering_Red_Padd.jpg",
+        "filepath": "devices/padds/LCARS_TNG_Coming_of_Age_Engineering_Red_Padd.jpg",
+        "image_size": [
+          134,
+          200
+        ],
+        "metrics": {
+          "edge_density": 42.02,
+          "color_variety": 14.26,
+          "entropy": 86.67,
+          "symmetry": 84.77,
+          "fractal_dimension": 59.34
+        },
+        "overall_complexity": 41.72,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_TNG_Phantasms_Geordi_Laforge_LCARS_Access_Padd_2.jpg",
+        "filepath": "devices/padds/LCARS_TNG_Phantasms_Geordi_Laforge_LCARS_Access_Padd_2.jpg",
+        "image_size": [
+          150,
+          200
+        ],
+        "metrics": {
+          "edge_density": 40.02,
+          "color_variety": 13.67,
+          "entropy": 78.9,
+          "symmetry": 84.09,
+          "fractal_dimension": 49.21
+        },
+        "overall_complexity": 38.51,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_TNG_Hollow_Pursuits_LCARS_Padd.jpg",
+        "filepath": "devices/padds/LCARS_TNG_Hollow_Pursuits_LCARS_Padd.jpg",
+        "image_size": [
+          152,
+          200
+        ],
+        "metrics": {
+          "edge_density": 38.09,
+          "color_variety": 13.48,
+          "entropy": 86.22,
+          "symmetry": 82.18,
+          "fractal_dimension": 50.69
+        },
+        "overall_complexity": 39.78,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Star_Trek_Insurrection_Systems_Analysis_Conduit_Mapping_Padd.jpg",
+        "filepath": "devices/padds/LCARS_Star_Trek_Insurrection_Systems_Analysis_Conduit_Mapping_Padd.jpg",
+        "image_size": [
+          127,
+          190
+        ],
+        "metrics": {
+          "edge_density": 34.7,
+          "color_variety": 14.26,
+          "entropy": 84.14,
+          "symmetry": 80.78,
+          "fractal_dimension": 61.79
+        },
+        "overall_complexity": 39.87,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Star_Trek_Insurrection_Transcribe_Padd.jpg",
+        "filepath": "devices/padds/LCARS_Star_Trek_Insurrection_Transcribe_Padd.jpg",
+        "image_size": [
+          189,
+          190
+        ],
+        "metrics": {
+          "edge_density": 34.29,
+          "color_variety": 11.13,
+          "entropy": 77.73,
+          "symmetry": 82.67,
+          "fractal_dimension": 65.22
+        },
+        "overall_complexity": 37.74,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Voyager_Cartaker_Federation_Boundry_Padd.jpg",
+        "filepath": "devices/padds/LCARS_Voyager_Cartaker_Federation_Boundry_Padd.jpg",
+        "image_size": [
+          135,
+          190
+        ],
+        "metrics": {
+          "edge_density": 31.64,
+          "color_variety": 9.77,
+          "entropy": 76.69,
+          "symmetry": 79.6,
+          "fractal_dimension": 50.59
+        },
+        "overall_complexity": 35.39,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_Babel_Obrien_Garble_Message_Padd.jpg",
+        "filepath": "devices/padds/LCARS_DS9_Babel_Obrien_Garble_Message_Padd.jpg",
+        "image_size": [
+          127,
+          190
+        ],
+        "metrics": {
+          "edge_density": 33.75,
+          "color_variety": 8.79,
+          "entropy": 78.57,
+          "symmetry": 77.2,
+          "fractal_dimension": 65.3
+        },
+        "overall_complexity": 37.99,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Voyager_Heroes_and_Demons_Starfleet_Medical_Padd.jpg",
+        "filepath": "devices/padds/LCARS_Voyager_Heroes_and_Demons_Starfleet_Medical_Padd.jpg",
+        "image_size": [
+          253,
+          190
+        ],
+        "metrics": {
+          "edge_density": 26.15,
+          "color_variety": 14.45,
+          "entropy": 71.23,
+          "symmetry": 83.74,
+          "fractal_dimension": 32.75
+        },
+        "overall_complexity": 31.42,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_TNG_Future_Imperfect_Fornax_Disaster_Padd.jpg",
+        "filepath": "devices/padds/LCARS_TNG_Future_Imperfect_Fornax_Disaster_Padd.jpg",
+        "image_size": [
+          292,
+          200
+        ],
+        "metrics": {
+          "edge_density": 35.99,
+          "color_variety": 7.81,
+          "entropy": 80.87,
+          "symmetry": 82.37,
+          "fractal_dimension": 71.21
+        },
+        "overall_complexity": 38.69,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_Accession_Red_Cortical_Activity_Scan_Padd.jpg",
+        "filepath": "devices/padds/LCARS_DS9_Accession_Red_Cortical_Activity_Scan_Padd.jpg",
+        "image_size": [
+          127,
+          190
+        ],
+        "metrics": {
+          "edge_density": 39.21,
+          "color_variety": 15.43,
+          "entropy": 86.62,
+          "symmetry": 78.01,
+          "fractal_dimension": 60.79
+        },
+        "overall_complexity": 42.32,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_The_House_of_Quark_OBrien_Arboretum_Plan.jpg",
+        "filepath": "devices/padds/LCARS_DS9_The_House_of_Quark_OBrien_Arboretum_Plan.jpg",
+        "image_size": [
+          246,
+          190
+        ],
+        "metrics": {
+          "edge_density": 35.07,
+          "color_variety": 9.77,
+          "entropy": 83.93,
+          "symmetry": 84.23,
+          "fractal_dimension": 65.68
+        },
+        "overall_complexity": 38.68,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_Writers_Research_Padd.jpg",
+        "filepath": "devices/padds/LCARS_DS9_Writers_Research_Padd.jpg",
+        "image_size": [
+          291,
+          190
+        ],
+        "metrics": {
+          "edge_density": 30.78,
+          "color_variety": 11.91,
+          "entropy": 72.51,
+          "symmetry": 86.38,
+          "fractal_dimension": 64.1
+        },
+        "overall_complexity": 35.17,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Voyager_Repentance_Star_List_Padd.jpg",
+        "filepath": "devices/padds/LCARS_Voyager_Repentance_Star_List_Padd.jpg",
+        "image_size": [
+          133,
+          190
+        ],
+        "metrics": {
+          "edge_density": 33.35,
+          "color_variety": 8.79,
+          "entropy": 70.26,
+          "symmetry": 82.78,
+          "fractal_dimension": 58.95
+        },
+        "overall_complexity": 34.73,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Voyager_Imperfection_Nano_Padd.jpg",
+        "filepath": "devices/padds/LCARS_Voyager_Imperfection_Nano_Padd.jpg",
+        "image_size": [
+          257,
+          190
+        ],
+        "metrics": {
+          "edge_density": 26.54,
+          "color_variety": 8.79,
+          "entropy": 76.76,
+          "symmetry": 87.35,
+          "fractal_dimension": 60.06
+        },
+        "overall_complexity": 33.42,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Voyager_Pathfinder_Starfleet_Padd_Spatial_Vortex.jpg",
+        "filepath": "devices/padds/LCARS_Voyager_Pathfinder_Starfleet_Padd_Spatial_Vortex.jpg",
+        "image_size": [
+          125,
+          190
+        ],
+        "metrics": {
+          "edge_density": 27.83,
+          "color_variety": 12.89,
+          "entropy": 73.11,
+          "symmetry": 84.82,
+          "fractal_dimension": 32.39
+        },
+        "overall_complexity": 31.71,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_Science_Terrain_Analysis_4747_Padd.jpg",
+        "filepath": "devices/padds/LCARS_DS9_Science_Terrain_Analysis_4747_Padd.jpg",
+        "image_size": [
+          238,
+          190
+        ],
+        "metrics": {
+          "edge_density": 35.97,
+          "color_variety": 10.16,
+          "entropy": 76.62,
+          "symmetry": 86.09,
+          "fractal_dimension": 68.0
+        },
+        "overall_complexity": 37.54,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Voyager_Inside_Man_Ferengi_D_Kora_Class.jpg",
+        "filepath": "devices/padds/LCARS_Voyager_Inside_Man_Ferengi_D_Kora_Class.jpg",
+        "image_size": [
+          126,
+          190
+        ],
+        "metrics": {
+          "edge_density": 27.52,
+          "color_variety": 10.16,
+          "entropy": 71.96,
+          "symmetry": 86.56,
+          "fractal_dimension": 58.83
+        },
+        "overall_complexity": 33.09,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_Extreme_Measures_Planetary_Geology.jpg",
+        "filepath": "devices/padds/LCARS_DS9_Extreme_Measures_Planetary_Geology.jpg",
+        "image_size": [
+          288,
+          190
+        ],
+        "metrics": {
+          "edge_density": 30.67,
+          "color_variety": 18.55,
+          "entropy": 78.4,
+          "symmetry": 82.28,
+          "fractal_dimension": 68.41
+        },
+        "overall_complexity": 39.02,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Star_Trek_Nemesis_Systems_Check_Padd.jpg",
+        "filepath": "devices/padds/LCARS_Star_Trek_Nemesis_Systems_Check_Padd.jpg",
+        "image_size": [
+          127,
+          190
+        ],
+        "metrics": {
+          "edge_density": 41.15,
+          "color_variety": 16.02,
+          "entropy": 89.57,
+          "symmetry": 78.75,
+          "fractal_dimension": 45.71
+        },
+        "overall_complexity": 42.02,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_TNG_Who_Watches_The_Watchers_Med_Padd.jpg",
+        "filepath": "devices/padds/LCARS_TNG_Who_Watches_The_Watchers_Med_Padd.jpg",
+        "image_size": [
+          153,
+          200
+        ],
+        "metrics": {
+          "edge_density": 37.15,
+          "color_variety": 9.96,
+          "entropy": 82.53,
+          "symmetry": 81.63,
+          "fractal_dimension": 61.19
+        },
+        "overall_complexity": 39.02,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Ethics_Crushers_Medical_Report_Padd.jpg",
+        "filepath": "devices/padds/LCARS_Ethics_Crushers_Medical_Report_Padd.jpg",
+        "image_size": [
+          128,
+          190
+        ],
+        "metrics": {
+          "edge_density": 32.65,
+          "color_variety": 13.87,
+          "entropy": 77.82,
+          "symmetry": 83.01,
+          "fractal_dimension": 52.07
+        },
+        "overall_complexity": 36.58,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Voyager_Life_Line_Starfleet_Padd_Sensor_Scan.jpg",
+        "filepath": "devices/padds/LCARS_Voyager_Life_Line_Starfleet_Padd_Sensor_Scan.jpg",
+        "image_size": [
+          253,
+          185
+        ],
+        "metrics": {
+          "edge_density": 28.07,
+          "color_variety": 10.94,
+          "entropy": 80.3,
+          "symmetry": 80.31,
+          "fractal_dimension": 70.43
+        },
+        "overall_complexity": 37.21,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Voyager_Live_Fast_and_Prosper_Omega_Analysis_Red_Padd.jpg",
+        "filepath": "devices/padds/LCARS_Voyager_Live_Fast_and_Prosper_Omega_Analysis_Red_Padd.jpg",
+        "image_size": [
+          128,
+          190
+        ],
+        "metrics": {
+          "edge_density": 27.56,
+          "color_variety": 10.35,
+          "entropy": 72.05,
+          "symmetry": 86.48,
+          "fractal_dimension": 42.2
+        },
+        "overall_complexity": 31.51,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_Behind_The_Lines_Secret_For_Eyes_Only.jpg",
+        "filepath": "devices/padds/LCARS_DS9_Behind_The_Lines_Secret_For_Eyes_Only.jpg",
+        "image_size": [
+          138,
+          210
+        ],
+        "metrics": {
+          "edge_density": 35.23,
+          "color_variety": 15.23,
+          "entropy": 80.1,
+          "symmetry": 81.22,
+          "fractal_dimension": 63.77
+        },
+        "overall_complexity": 39.59,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Voyager_The_Raven_Neelix_Diagnosic_Analysis_Padd.jpg",
+        "filepath": "devices/padds/LCARS_Voyager_The_Raven_Neelix_Diagnosic_Analysis_Padd.jpg",
+        "image_size": [
+          134,
+          190
+        ],
+        "metrics": {
+          "edge_density": 30.29,
+          "color_variety": 9.77,
+          "entropy": 73.61,
+          "symmetry": 83.36,
+          "fractal_dimension": 60.81
+        },
+        "overall_complexity": 34.83,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Insurrection_Picards_Terrain_Chart_Padd.jpg",
+        "filepath": "devices/padds/LCARS_Insurrection_Picards_Terrain_Chart_Padd.jpg",
+        "image_size": [
+          261,
+          190
+        ],
+        "metrics": {
+          "edge_density": 39.92,
+          "color_variety": 17.19,
+          "entropy": 92.01,
+          "symmetry": 87.74,
+          "fractal_dimension": 53.1
+        },
+        "overall_complexity": 41.82,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Voyager_Good_Shepherd_Com_Analysis.jpg",
+        "filepath": "devices/padds/LCARS_Voyager_Good_Shepherd_Com_Analysis.jpg",
+        "image_size": [
+          132,
+          190
+        ],
+        "metrics": {
+          "edge_density": 32.84,
+          "color_variety": 6.05,
+          "entropy": 64.56,
+          "symmetry": 84.13,
+          "fractal_dimension": 75.46
+        },
+        "overall_complexity": 34.21,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_Field_of_Fire_Musa_Musaceae_Padd.jpg",
+        "filepath": "devices/padds/LCARS_DS9_Field_of_Fire_Musa_Musaceae_Padd.jpg",
+        "image_size": [
+          126,
+          190
+        ],
+        "metrics": {
+          "edge_density": 38.02,
+          "color_variety": 13.09,
+          "entropy": 82.96,
+          "symmetry": 75.86,
+          "fractal_dimension": 61.06
+        },
+        "overall_complexity": 41.0,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Voyager_Hunters_Kathryn_Janeway_Padd.jpg",
+        "filepath": "devices/padds/LCARS_Voyager_Hunters_Kathryn_Janeway_Padd.jpg",
+        "image_size": [
+          133,
+          190
+        ],
+        "metrics": {
+          "edge_density": 29.52,
+          "color_variety": 6.05,
+          "entropy": 73.4,
+          "symmetry": 83.14,
+          "fractal_dimension": 75.46
+        },
+        "overall_complexity": 35.13,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_If_Wishes_Were_Horses_Padd.jpg",
+        "filepath": "devices/padds/LCARS_DS9_If_Wishes_Were_Horses_Padd.jpg",
+        "image_size": [
+          127,
+          190
+        ],
+        "metrics": {
+          "edge_density": 33.76,
+          "color_variety": 16.8,
+          "entropy": 86.17,
+          "symmetry": 77.34,
+          "fractal_dimension": 63.08
+        },
+        "overall_complexity": 41.27,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Voyager_Pathfinder_Starfleet_Padd_Ship_Diagnostics.jpg",
+        "filepath": "devices/padds/LCARS_Voyager_Pathfinder_Starfleet_Padd_Ship_Diagnostics.jpg",
+        "image_size": [
+          133,
+          190
+        ],
+        "metrics": {
+          "edge_density": 29.96,
+          "color_variety": 13.48,
+          "entropy": 76.85,
+          "symmetry": 75.85,
+          "fractal_dimension": 64.71
+        },
+        "overall_complexity": 37.82,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Voyager_Bliss_Medical_Diagnostic_Analysis_Padd.jpg",
+        "filepath": "devices/padds/LCARS_Voyager_Bliss_Medical_Diagnostic_Analysis_Padd.jpg",
+        "image_size": [
+          126,
+          190
+        ],
+        "metrics": {
+          "edge_density": 32.03,
+          "color_variety": 8.79,
+          "entropy": 79.04,
+          "symmetry": 89.87,
+          "fractal_dimension": 12.1
+        },
+        "overall_complexity": 30.34,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_Starfleet_Operations_Starship_Mission_Status_Padd.jpg",
+        "filepath": "devices/padds/LCARS_DS9_Starfleet_Operations_Starship_Mission_Status_Padd.jpg",
+        "image_size": [
+          125,
+          190
+        ],
+        "metrics": {
+          "edge_density": 37.97,
+          "color_variety": 12.89,
+          "entropy": 80.61,
+          "symmetry": 78.43,
+          "fractal_dimension": 64.06
+        },
+        "overall_complexity": 40.38,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Voyager_The_Void_Fantome_Using_a_Padd.jpg",
+        "filepath": "devices/padds/LCARS_Voyager_The_Void_Fantome_Using_a_Padd.jpg",
+        "image_size": [
+          133,
+          190
+        ],
+        "metrics": {
+          "edge_density": 30.9,
+          "color_variety": 10.55,
+          "entropy": 75.58,
+          "symmetry": 82.65,
+          "fractal_dimension": 56.65
+        },
+        "overall_complexity": 35.29,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_Whispers_Vessel_Arrival_Stardate.jpg",
+        "filepath": "devices/padds/LCARS_DS9_Whispers_Vessel_Arrival_Stardate.jpg",
+        "image_size": [
+          209,
+          214
+        ],
+        "metrics": {
+          "edge_density": 24.47,
+          "color_variety": 7.81,
+          "entropy": 59.15,
+          "symmetry": 79.14,
+          "fractal_dimension": 73.11
+        },
+        "overall_complexity": 31.57,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS-Star_Trek_Insurrection_Large_324324_Padd.jpg",
+        "filepath": "devices/padds/LCARS-Star_Trek_Insurrection_Large_324324_Padd.jpg",
+        "image_size": [
+          143,
+          190
+        ],
+        "metrics": {
+          "edge_density": 37.66,
+          "color_variety": 16.8,
+          "entropy": 82.77,
+          "symmetry": 79.24,
+          "fractal_dimension": 65.6
+        },
+        "overall_complexity": 41.73,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_TNG_Phantasms_Geordi_Laforge_LCARS_Access_Padd.jpg",
+        "filepath": "devices/padds/LCARS_TNG_Phantasms_Geordi_Laforge_LCARS_Access_Padd.jpg",
+        "image_size": [
+          141,
+          200
+        ],
+        "metrics": {
+          "edge_density": 36.5,
+          "color_variety": 14.65,
+          "entropy": 82.42,
+          "symmetry": 81.03,
+          "fractal_dimension": 55.59
+        },
+        "overall_complexity": 39.5,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_TNG_Shades_of_Grey_Medical_Padd.jpg",
+        "filepath": "devices/padds/LCARS_TNG_Shades_of_Grey_Medical_Padd.jpg",
+        "image_size": [
+          151,
+          200
+        ],
+        "metrics": {
+          "edge_density": 37.58,
+          "color_variety": 9.18,
+          "entropy": 85.01,
+          "symmetry": 83.03,
+          "fractal_dimension": 53.37
+        },
+        "overall_complexity": 38.45,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Insurrection_Captain_Picards_Table_Circuitry_Bay_47_Padd.jpg",
+        "filepath": "devices/padds/LCARS_Insurrection_Captain_Picards_Table_Circuitry_Bay_47_Padd.jpg",
+        "image_size": [
+          280,
+          190
+        ],
+        "metrics": {
+          "edge_density": 35.01,
+          "color_variety": 12.11,
+          "entropy": 82.45,
+          "symmetry": 87.95,
+          "fractal_dimension": 58.95
+        },
+        "overall_complexity": 37.72,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_TNG_Clues_Engineering_Red_Padd.jpg",
+        "filepath": "devices/padds/LCARS_TNG_Clues_Engineering_Red_Padd.jpg",
+        "image_size": [
+          135,
+          200
+        ],
+        "metrics": {
+          "edge_density": 41.08,
+          "color_variety": 12.11,
+          "entropy": 87.45,
+          "symmetry": 86.54,
+          "fractal_dimension": 54.06
+        },
+        "overall_complexity": 40.27,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_TNG_I_Borg_Light_130_Padd.jpg",
+        "filepath": "devices/padds/LCARS_TNG_I_Borg_Light_130_Padd.jpg",
+        "image_size": [
+          150,
+          190
+        ],
+        "metrics": {
+          "edge_density": 39.78,
+          "color_variety": 11.72,
+          "entropy": 85.46,
+          "symmetry": 81.83,
+          "fractal_dimension": 60.78
+        },
+        "overall_complexity": 40.76,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Star_Trek_Insurrection_second_Briar_patch_Padd.jpg",
+        "filepath": "devices/padds/LCARS_Star_Trek_Insurrection_second_Briar_patch_Padd.jpg",
+        "image_size": [
+          144,
+          190
+        ],
+        "metrics": {
+          "edge_density": 39.65,
+          "color_variety": 20.12,
+          "entropy": 82.8,
+          "symmetry": 79.79,
+          "fractal_dimension": 62.1
+        },
+        "overall_complexity": 42.73,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_TNG_Nemesis_Planetary_Seismology_Analysis_Padd.jpg",
+        "filepath": "devices/padds/LCARS_TNG_Nemesis_Planetary_Seismology_Analysis_Padd.jpg",
+        "image_size": [
+          259,
+          190
+        ],
+        "metrics": {
+          "edge_density": 37.6,
+          "color_variety": 16.02,
+          "entropy": 80.95,
+          "symmetry": 86.29,
+          "fractal_dimension": 55.44
+        },
+        "overall_complexity": 39.07,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_If_Wishes_Were_Horses_Rumpelstiltskin_Padd.jpg",
+        "filepath": "devices/padds/LCARS_DS9_If_Wishes_Were_Horses_Rumpelstiltskin_Padd.jpg",
+        "image_size": [
+          120,
+          190
+        ],
+        "metrics": {
+          "edge_density": 38.82,
+          "color_variety": 9.96,
+          "entropy": 85.03,
+          "symmetry": 87.17,
+          "fractal_dimension": 44.48
+        },
+        "overall_complexity": 37.51,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_Writers_Large_Research_Padd.jpg",
+        "filepath": "devices/padds/LCARS_DS9_Writers_Large_Research_Padd.jpg",
+        "image_size": [
+          296,
+          190
+        ],
+        "metrics": {
+          "edge_density": 32.68,
+          "color_variety": 16.8,
+          "entropy": 77.52,
+          "symmetry": 82.82,
+          "fractal_dimension": 66.63
+        },
+        "overall_complexity": 38.75,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Voyager_Imperfection_47_64_Padd.jpg",
+        "filepath": "devices/padds/LCARS_Voyager_Imperfection_47_64_Padd.jpg",
+        "image_size": [
+          134,
+          190
+        ],
+        "metrics": {
+          "edge_density": 32.26,
+          "color_variety": 8.4,
+          "entropy": 76.63,
+          "symmetry": 84.37,
+          "fractal_dimension": 54.79
+        },
+        "overall_complexity": 34.93,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_Statistical_Probabilities_Analysis_Mode_Padd.jpg",
+        "filepath": "devices/padds/LCARS_DS9_Statistical_Probabilities_Analysis_Mode_Padd.jpg",
+        "image_size": [
+          126,
+          190
+        ],
+        "metrics": {
+          "edge_density": 37.66,
+          "color_variety": 14.26,
+          "entropy": 84.49,
+          "symmetry": 78.54,
+          "fractal_dimension": 67.12
+        },
+        "overall_complexity": 41.69,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_TNG_Galaxys_Child_Enterprise_Padd.jpg",
+        "filepath": "devices/padds/LCARS_TNG_Galaxys_Child_Enterprise_Padd.jpg",
+        "image_size": [
+          292,
+          200
+        ],
+        "metrics": {
+          "edge_density": 34.07,
+          "color_variety": 10.94,
+          "entropy": 79.19,
+          "symmetry": 83.81,
+          "fractal_dimension": 62.1
+        },
+        "overall_complexity": 37.43,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_Accession_Keikos_Bio_Molecular_Scan_Padd.jpg",
+        "filepath": "devices/padds/LCARS_DS9_Accession_Keikos_Bio_Molecular_Scan_Padd.jpg",
+        "image_size": [
+          124,
+          190
+        ],
+        "metrics": {
+          "edge_density": 38.29,
+          "color_variety": 16.99,
+          "entropy": 85.0,
+          "symmetry": 80.67,
+          "fractal_dimension": 62.25
+        },
+        "overall_complexity": 41.86,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_Change_of_Heart_Rules_of_Tongo_Padd.jpg",
+        "filepath": "devices/padds/LCARS_DS9_Change_of_Heart_Rules_of_Tongo_Padd.jpg",
+        "image_size": [
+          127,
+          190
+        ],
+        "metrics": {
+          "edge_density": 37.9,
+          "color_variety": 14.45,
+          "entropy": 83.02,
+          "symmetry": 78.37,
+          "fractal_dimension": 61.7
+        },
+        "overall_complexity": 41.0,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_Crew_Assignments_Padd.jpg",
+        "filepath": "devices/padds/LCARS_DS9_Crew_Assignments_Padd.jpg",
+        "image_size": [
+          124,
+          190
+        ],
+        "metrics": {
+          "edge_density": 37.25,
+          "color_variety": 13.48,
+          "entropy": 81.94,
+          "symmetry": 79.58,
+          "fractal_dimension": 60.17
+        },
+        "overall_complexity": 40.01,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Insurection_Picards_Table_Red_Padd.jpg",
+        "filepath": "devices/padds/LCARS_Insurection_Picards_Table_Red_Padd.jpg",
+        "image_size": [
+          122,
+          190
+        ],
+        "metrics": {
+          "edge_density": 34.92,
+          "color_variety": 12.3,
+          "entropy": 83.82,
+          "symmetry": 80.15,
+          "fractal_dimension": 56.27
+        },
+        "overall_complexity": 38.92,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_Voyager_Caretaker_Planetary_Surface_Scan.jpg",
+        "filepath": "devices/padds/LCARS_Voyager_Caretaker_Planetary_Surface_Scan.jpg",
+        "image_size": [
+          221,
+          211
+        ],
+        "metrics": {
+          "edge_density": 29.47,
+          "color_variety": 13.87,
+          "entropy": 72.18,
+          "symmetry": 85.68,
+          "fractal_dimension": 50.64
+        },
+        "overall_complexity": 33.96,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_Call_To_Arms_Jake_Sisko_UFP_Press_Padd.jpg",
+        "filepath": "devices/padds/LCARS_DS9_Call_To_Arms_Jake_Sisko_UFP_Press_Padd.jpg",
+        "image_size": [
+          126,
+          190
+        ],
+        "metrics": {
+          "edge_density": 37.39,
+          "color_variety": 13.87,
+          "entropy": 84.86,
+          "symmetry": 78.23,
+          "fractal_dimension": 60.71
+        },
+        "overall_complexity": 40.99,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_Logic_Ops_475.jpg",
+        "filepath": "devices/padds/LCARS_DS9_Logic_Ops_475.jpg",
+        "image_size": [
+          133,
+          190
+        ],
+        "metrics": {
+          "edge_density": 31.88,
+          "color_variety": 12.11,
+          "entropy": 81.46,
+          "symmetry": 83.28,
+          "fractal_dimension": 63.12
+        },
+        "overall_complexity": 37.7,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_Level_One_Diagnostic_1247_0_Padd.jpg",
+        "filepath": "devices/padds/LCARS_DS9_Level_One_Diagnostic_1247_0_Padd.jpg",
+        "image_size": [
+          127,
+          190
+        ],
+        "metrics": {
+          "edge_density": 37.88,
+          "color_variety": 10.35,
+          "entropy": 81.77,
+          "symmetry": 78.6,
+          "fractal_dimension": 63.99
+        },
+        "overall_complexity": 39.91,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_DS9_System_957_Small_Padd.jpg",
+        "filepath": "devices/padds/LCARS_DS9_System_957_Small_Padd.jpg",
+        "image_size": [
+          126,
+          190
+        ],
+        "metrics": {
+          "edge_density": 36.75,
+          "color_variety": 11.13,
+          "entropy": 80.89,
+          "symmetry": 76.62,
+          "fractal_dimension": 62.16
+        },
+        "overall_complexity": 39.71,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      },
+      {
+        "filename": "LCARS_TNG_Molecular_Analysis_Padd.jpg",
+        "filepath": "devices/padds/LCARS_TNG_Molecular_Analysis_Padd.jpg",
+        "image_size": [
+          129,
+          190
+        ],
+        "metrics": {
+          "edge_density": 32.02,
+          "color_variety": 10.74,
+          "entropy": 82.51,
+          "symmetry": 88.38,
+          "fractal_dimension": 32.72
+        },
+        "overall_complexity": 33.81,
+        "complexity_category": "moderate",
+        "weights_used": {
+          "edge_density": 0.3,
+          "color_variety": 0.25,
+          "entropy": 0.2,
+          "symmetry": 0.15,
+          "fractal": 0.1
+        }
+      }
+    ],
+    "statistics": {
+      "total_analyzed": 100,
+      "overall_complexity": {
+        "count": 100,
+        "average": 37.2,
+        "std_dev": 3.93,
+        "min": 28.82,
+        "max": 45.16
+      },
+      "device_complexity": {
+        "handheld": {
+          "count": 75,
+          "average": 38.03,
+          "std_dev": 3.35,
+          "min": 30.34,
+          "max": 45.16
+        },
+        "other": {
+          "count": 4,
+          "average": 39.39,
+          "std_dev": 2.65,
+          "min": 35.09,
+          "max": 42.29
+        },
+        "console": {
+          "count": 21,
+          "average": 33.83,
+          "std_dev": 4.16,
+          "min": 28.82,
+          "max": 43.11
+        }
+      },
+      "category_distribution": {
+        "moderate": 97,
+        "simple": 3
+      }
+    },
+    "performance": {
+      "total_time_seconds": 3.7,
+      "images_per_second": 27.05
+    }
+  },
+  "insights": {
+    "overview": {
+      "images_analyzed": 100,
+      "overall_average_complexity": 37.2,
+      "complexity_distribution": {
+        "simple": 3.0,
+        "moderate": 97.0,
+        "complex": 0.0
+      },
+      "complexity_range": "28.8-45.2"
+    },
+    "device_analysis": {
+      "handheld": {
+        "average_complexity": 38.03,
+        "category": "moderate",
+        "sample_size": 75,
+        "consistency": "\u00b13.4"
+      },
+      "other": {
+        "average_complexity": 39.39,
+        "category": "moderate",
+        "sample_size": 4,
+        "consistency": "\u00b12.6"
+      },
+      "console": {
+        "average_complexity": 33.83,
+        "category": "moderate",
+        "sample_size": 21,
+        "consistency": "\u00b14.2"
+      }
+    },
+    "metric_analysis": {
+      "average_metrics": {
+        "edge_density": 33.0,
+        "color_variety": 13.22,
+        "entropy": 77.2,
+        "symmetry": 82.21,
+        "fractal_dimension": 58.91
+      },
+      "highest_contributing_metric": "symmetry"
+    },
+    "design_implications": {
+      "simple_interfaces": "Clear, focused, minimal distraction",
+      "moderate_interfaces": "Balanced information density",
+      "complex_interfaces": "Information-rich, requires user expertise"
+    },
+    "recommendations": [
+      "1. Match complexity level to user expertise and task criticality",
+      "2. Use complexity metrics to optimize information density",
+      "3. Balance visual richness with cognitive load",
+      "4. Consider device-specific complexity constraints",
+      "5. Validate complexity scores with user testing when possible"
+    ]
+  }
+}

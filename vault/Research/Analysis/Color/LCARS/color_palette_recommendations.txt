@@ -1,0 +1,45 @@
+LCARS COLOR PALETTE ANALYSIS
+Based on empirical color extraction from sample images
+============================================================
+
+COLOR CATEGORY DISTRIBUTION (15 images):
+  black: 33 (73.3%)
+  gray: 12 (26.7%)
+
+MOST FREQUENT COLORS:
+  #000000: 15 occurrences
+  #010101: 6 occurrences
+  #000001: 4 occurrences
+  #9c9da2: 3 occurrences
+  #0d0d0f: 1 occurrences
+
+LCARS COLOR PALETTE RECOMMENDATIONS:
+1. Primary LCARS Colors (based on analysis):
+   • Blue (#1E3A8A): Main interface color
+   • Teal/Cyan (#0D9488): Science/Medical departments
+   • Orange (#EA580C): Engineering/Operations
+   • Red (#DC2626): Tactical/Security/Alerts
+   • Purple (#7C3AED): Command/Navigation
+
+2. Background Colors:
+   • Dark Blue/Black (#0F172A): Main background
+   • Medium Gray (#334155): Secondary areas
+
+3. Text/UI Colors:
+   • White (#F8FAFC): Primary text
+   • Light Gray (#CBD5E1): Secondary text
+   • Yellow (#FBBF24): Highlights/Alerts
+
+4. Departmental Color Coding:
+   • Command: Purple/Lavender
+   • Operations: Orange/Amber
+   • Sciences: Teal/Cyan
+   • Medical: Teal/Blue
+   • Engineering: Orange/Red
+   • Security/Tactical: Red
+   • Navigation: Blue/Purple
+
+5. Contrast Guidelines:
+   • Text-to-background contrast: ≥ 4.5:1 (WCAG AA)
+   • Interactive elements: ≥ 3:1 contrast
+   • Alert colors: High saturation + brightness

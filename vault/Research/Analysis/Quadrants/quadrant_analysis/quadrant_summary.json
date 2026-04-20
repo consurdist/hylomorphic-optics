@@ -1,0 +1,64 @@
+{
+  "key_findings": {
+    "images_analyzed": 100,
+    "most_common_primary_quadrant": "tl",
+    "primary_quadrant_distribution": {
+      "tr": 18.0,
+      "tl": 42.0,
+      "br": 27.0,
+      "bl": 13.0
+    },
+    "overall_balance_score": 98.2
+  },
+  "quadrant_patterns": {
+    "averages": {
+      "tl": 27.73,
+      "tr": 25.87,
+      "bl": 22.07,
+      "br": 24.34
+    },
+    "variability": {
+      "tl": 5.43,
+      "tr": 4.64,
+      "bl": 5.32,
+      "br": 6.17
+    }
+  },
+  "device_patterns": {
+    "handheld": {
+      "dominant_quadrant": "tl",
+      "percentages": {
+        "tr": 17.33,
+        "br": 29.33,
+        "tl": 41.33,
+        "bl": 12.0
+      },
+      "total_samples": 75
+    },
+    "other": {
+      "dominant_quadrant": "bl",
+      "percentages": {
+        "tl": 25.0,
+        "bl": 50.0,
+        "br": 25.0
+      },
+      "total_samples": 4
+    },
+    "console": {
+      "dominant_quadrant": "tl",
+      "percentages": {
+        "tr": 23.81,
+        "tl": 47.62,
+        "br": 19.05,
+        "bl": 9.52
+      },
+      "total_samples": 21
+    }
+  },
+  "design_principles": {
+    "tl": "Top-left: Status, alerts, primary system controls",
+    "tr": "Top-right: Secondary controls, information displays, monitoring",
+    "bl": "Bottom-left: Data input, forms, configuration, navigation",
+    "br": "Bottom-right: Action buttons, confirmation, execution controls"
+  }
+}

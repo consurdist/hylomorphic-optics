@@ -1,0 +1,511 @@
+{
+  "total_images_analyzed": 15,
+  "color_category_distribution": {
+    "black": 33,
+    "gray": 12
+  },
+  "top_colors": [
+    [
+      "#000000",
+      15
+    ],
+    [
+      "#010101",
+      6
+    ],
+    [
+      "#000001",
+      4
+    ],
+    [
+      "#9c9da2",
+      3
+    ],
+    [
+      "#0d0d0f",
+      1
+    ],
+    [
+      "#151515",
+      1
+    ],
+    [
+      "#000002",
+      1
+    ],
+    [
+      "#010001",
+      1
+    ],
+    [
+      "#111111",
+      1
+    ],
+    [
+      "#4e4a40",
+      1
+    ]
+  ],
+  "sample_results": [
+    {
+      "filename": "29th_Century_tricorder.jpg",
+      "filepath": "devices/others/29th_Century_tricorder.jpg",
+      "dominant_colors": [
+        {
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000",
+          "category": "black"
+        },
+        {
+          "rgb": [
+            156,
+            157,
+            162
+          ],
+          "hex": "#9c9da2",
+          "category": "gray"
+        },
+        {
+          "rgb": [
+            13,
+            13,
+            15
+          ],
+          "hex": "#0d0d0f",
+          "category": "black"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "category": "black"
+      },
+      "color_category_distribution": {
+        "black": 2,
+        "gray": 1
+      }
+    },
+    {
+      "filename": "LCARS_Voyager_Memorial_Radiation_Detector.jpg",
+      "filepath": "devices/others/LCARS_Voyager_Memorial_Radiation_Detector.jpg",
+      "dominant_colors": [
+        {
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000",
+          "category": "black"
+        },
+        {
+          "rgb": [
+            1,
+            1,
+            1
+          ],
+          "hex": "#010101",
+          "category": "black"
+        },
+        {
+          "rgb": [
+            21,
+            21,
+            21
+          ],
+          "hex": "#151515",
+          "category": "black"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "category": "black"
+      },
+      "color_category_distribution": {
+        "black": 5,
+        "gray": 1
+      }
+    },
+    {
+      "filename": "LCARS_DS9_Inside_a_Starfleet_Padd.jpg",
+      "filepath": "devices/others/LCARS_DS9_Inside_a_Starfleet_Padd.jpg",
+      "dominant_colors": [
+        {
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000",
+          "category": "black"
+        },
+        {
+          "rgb": [
+            0,
+            0,
+            2
+          ],
+          "hex": "#000002",
+          "category": "black"
+        },
+        {
+          "rgb": [
+            1,
+            0,
+            1
+          ],
+          "hex": "#010001",
+          "category": "black"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "category": "black"
+      },
+      "color_category_distribution": {
+        "black": 8,
+        "gray": 1
+      }
+    },
+    {
+      "filename": "Tricorder_VII.jpg",
+      "filepath": "devices/others/Tricorder_VII.jpg",
+      "dominant_colors": [
+        {
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000",
+          "category": "black"
+        },
+        {
+          "rgb": [
+            156,
+            157,
+            162
+          ],
+          "hex": "#9c9da2",
+          "category": "gray"
+        },
+        {
+          "rgb": [
+            1,
+            1,
+            1
+          ],
+          "hex": "#010101",
+          "category": "black"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "category": "black"
+      },
+      "color_category_distribution": {
+        "black": 10,
+        "gray": 2
+      }
+    },
+    {
+      "filename": "LCARS_TNG_Journeys_End_Plasmadyne_Relay_and_Circuitry.jpg",
+      "filepath": "devices/others/LCARS_TNG_Journeys_End_Plasmadyne_Relay_and_Circuitry.jpg",
+      "dominant_colors": [
+        {
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000",
+          "category": "black"
+        },
+        {
+          "rgb": [
+            17,
+            17,
+            17
+          ],
+          "hex": "#111111",
+          "category": "black"
+        },
+        {
+          "rgb": [
+            1,
+            1,
+            1
+          ],
+          "hex": "#010101",
+          "category": "black"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "category": "black"
+      },
+      "color_category_distribution": {
+        "black": 13,
+        "gray": 2
+      }
+    },
+    {
+      "filename": "LCARS_TNG_Clues_Botanical_Research_Terminal.jpg",
+      "filepath": "devices/others/LCARS_TNG_Clues_Botanical_Research_Terminal.jpg",
+      "dominant_colors": [
+        {
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000",
+          "category": "black"
+        },
+        {
+          "rgb": [
+            78,
+            74,
+            64
+          ],
+          "hex": "#4e4a40",
+          "category": "gray"
+        },
+        {
+          "rgb": [
+            157,
+            151,
+            133
+          ],
+          "hex": "#9d9785",
+          "category": "gray"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "category": "black"
+      },
+      "color_category_distribution": {
+        "black": 14,
+        "gray": 4
+      }
+    },
+    {
+      "filename": "LCARS_Star_Trek_The_Search_For_Spock_Unseen_Tricorder.jpg",
+      "filepath": "devices/others/LCARS_Star_Trek_The_Search_For_Spock_Unseen_Tricorder.jpg",
+      "dominant_colors": [
+        {
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000",
+          "category": "black"
+        },
+        {
+          "rgb": [
+            187,
+            187,
+            187
+          ],
+          "hex": "#bbbbbb",
+          "category": "gray"
+        },
+        {
+          "rgb": [
+            187,
+            187,
+            189
+          ],
+          "hex": "#bbbbbd",
+          "category": "gray"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "category": "black"
+      },
+      "color_category_distribution": {
+        "black": 15,
+        "gray": 6
+      }
+    },
+    {
+      "filename": "LCARS_Voyager_End_Game_Medical_Tricorder_XSL.jpg",
+      "filepath": "devices/others/LCARS_Voyager_End_Game_Medical_Tricorder_XSL.jpg",
+      "dominant_colors": [
+        {
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000",
+          "category": "black"
+        },
+        {
+          "rgb": [
+            156,
+            157,
+            162
+          ],
+          "hex": "#9c9da2",
+          "category": "gray"
+        },
+        {
+          "rgb": [
+            0,
+            0,
+            1
+          ],
+          "hex": "#000001",
+          "category": "black"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "category": "black"
+      },
+      "color_category_distribution": {
+        "black": 17,
+        "gray": 7
+      }
+    },
+    {
+      "filename": "LCARS_Voyager_The_Haunting_of_Deck_12_Sevens_Device.jpg",
+      "filepath": "devices/others/LCARS_Voyager_The_Haunting_of_Deck_12_Sevens_Device.jpg",
+      "dominant_colors": [
+        {
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000",
+          "category": "black"
+        },
+        {
+          "rgb": [
+            117,
+            117,
+            127
+          ],
+          "hex": "#75757f",
+          "category": "gray"
+        },
+        {
+          "rgb": [
+            118,
+            118,
+            128
+          ],
+          "hex": "#767680",
+          "category": "gray"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "category": "black"
+      },
+      "color_category_distribution": {
+        "black": 18,
+        "gray": 9
+      }
+    },
+    {
+      "filename": "LCARS_Voyager_Scientific_Method_DNA_Signal_Modulation.jpg",
+      "filepath": "devices/consoles/LCARS_Voyager_Scientific_Method_DNA_Signal_Modulation.jpg",
+      "dominant_colors": [
+        {
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000",
+          "category": "black"
+        },
+        {
+          "rgb": [
+            1,
+            1,
+            1
+          ],
+          "hex": "#010101",
+          "category": "black"
+        },
+        {
+          "rgb": [
+            0,
+            0,
+            1
+          ],
+          "hex": "#000001",
+          "category": "black"
+        }
+      ],
+      "primary_color": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "category": "black"
+      },
+      "color_category_distribution": {
+        "black": 21,
+        "gray": 9
+      }
+    }
+  ]
+}

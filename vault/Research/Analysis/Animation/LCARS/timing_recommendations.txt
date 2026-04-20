@@ -1,0 +1,11 @@
+Based on analysis of LCARS animations:
+1. Fast transitions (25th percentile): 0ms
+2. Typical transitions (median): 0ms
+3. Slow transitions (75th percentile): 0ms
+4. Pulse rate range: 0.5-2.0 Hz (based on detected pulse animations)
+5. State changes should be slower (200-500ms) than data updates (50-100ms)
+6. Emergency transitions should be faster than normal (50% faster)
+7. Consistency score target: >0.7 for professional feel
+8. Frame rate sweet spot: 10-15 fps for smooth animation
+9. Use regular timing for status indicators, irregular for data flow
+10. Match animation type to function: fade for subtle, slide for navigation

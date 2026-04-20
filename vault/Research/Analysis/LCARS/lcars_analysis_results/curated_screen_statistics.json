@@ -1,0 +1,42 @@
+{
+  "total_screens": 485,
+  "by_series": {
+    "ENT": 28,
+    "VOY": 110,
+    "DS9": 144,
+    "Unknown": 52,
+    "TNG": 126,
+    "Films": 25
+  },
+  "by_device_category": {
+    "devices": 148,
+    "consoles": 21,
+    "screens": 316
+  },
+  "by_subcategory": {
+    "others": 14,
+    "consoles": 21,
+    "padds": 134,
+    "screens": 316
+  },
+  "by_function": {
+    "medical": 35,
+    "engineering": 59,
+    "science": 94,
+    "operations": 43,
+    "communication": 10,
+    "tactical": 19,
+    "navigation": 10
+  },
+  "animation_stats": {
+    "total_animated": 167,
+    "animated_percentage": 34.43298969072165
+  },
+  "file_size_stats": {
+    "total_size_kb": 9029.4140625,
+    "average_size_kb": 18.617348582474225,
+    "size_distribution": {
+      "<100KB": 485
+    }
+  }
+}

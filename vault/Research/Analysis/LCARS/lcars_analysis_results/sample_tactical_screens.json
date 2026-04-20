@@ -1,0 +1,315 @@
+[
+  {
+    "filename": "LCARS_DS9_The_Darkness_And_The_Light_Runabout_Tactical_Console.jpg",
+    "filepath": "devices/consoles/LCARS_DS9_The_Darkness_And_The_Light_Runabout_Tactical_Console.jpg",
+    "device_category": "consoles",
+    "subcategory": "consoles",
+    "series": "DS9",
+    "functions": [
+      "tactical",
+      "operations"
+    ],
+    "resolution": null,
+    "file_size_kb": 13.328125,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_Voyager_Tovok_Security_Tactical_Panel.jpg",
+    "filepath": "devices/consoles/LCARS_Voyager_Tovok_Security_Tactical_Panel.jpg",
+    "device_category": "consoles",
+    "subcategory": "consoles",
+    "series": "VOY",
+    "functions": [
+      "tactical",
+      "operations"
+    ],
+    "resolution": null,
+    "file_size_kb": 58.439453125,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_DS9_Image_in_the_Sand_Tactical_Cartography_Padd.jpg",
+    "filepath": "devices/padds/LCARS_DS9_Image_in_the_Sand_Tactical_Cartography_Padd.jpg",
+    "device_category": "devices",
+    "subcategory": "padds",
+    "series": "DS9",
+    "functions": [
+      "tactical"
+    ],
+    "resolution": null,
+    "file_size_kb": 13.9248046875,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "lcars_nemesis_tactical_scan06026.jpg",
+    "filepath": "screens/lcars_nemesis_tactical_scan06026.jpg",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "Films",
+    "functions": [
+      "tactical",
+      "science"
+    ],
+    "resolution": null,
+    "file_size_kb": 13.634765625,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_DS9_The_Adversary_Main_Weapon_Invertory_System.jpg",
+    "filepath": "screens/LCARS_DS9_The_Adversary_Main_Weapon_Invertory_System.jpg",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "DS9",
+    "functions": [
+      "tactical",
+      "engineering"
+    ],
+    "resolution": null,
+    "file_size_kb": 20.474609375,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_Voyager_Counterpoint_Tactical_Scan.jpg",
+    "filepath": "screens/LCARS_Voyager_Counterpoint_Tactical_Scan.jpg",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "VOY",
+    "functions": [
+      "tactical",
+      "science"
+    ],
+    "resolution": null,
+    "file_size_kb": 44.439453125,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_Voyager_Body_and_Soul_Over_Ride_Shield_Grid_Settings.jpg",
+    "filepath": "screens/LCARS_Voyager_Body_and_Soul_Over_Ride_Shield_Grid_Settings.jpg",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "VOY",
+    "functions": [
+      "tactical"
+    ],
+    "resolution": null,
+    "file_size_kb": 15.2783203125,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_DS9_Hippocratic_Oath_Tactical_Cartography_Bajor_Sector.jpg",
+    "filepath": "screens/LCARS_DS9_Hippocratic_Oath_Tactical_Cartography_Bajor_Sector.jpg",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "DS9",
+    "functions": [
+      "tactical"
+    ],
+    "resolution": null,
+    "file_size_kb": 27.923828125,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_TNG_Descent_Part_2_Metaphasic_Shielding_Activated.jpg",
+    "filepath": "screens/LCARS_TNG_Descent_Part_2_Metaphasic_Shielding_Activated.jpg",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "TNG",
+    "functions": [
+      "tactical"
+    ],
+    "resolution": null,
+    "file_size_kb": 10.39453125,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_TNG_Brothers_Commander_Data_s_Security_Lock_Out_Code.jpg",
+    "filepath": "screens/LCARS_TNG_Brothers_Commander_Data_s_Security_Lock_Out_Code.jpg",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "TNG",
+    "functions": [
+      "tactical",
+      "communication"
+    ],
+    "resolution": null,
+    "file_size_kb": 10.4443359375,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "lcars_ds9_paradise_security.jpg",
+    "filepath": "screens/lcars_ds9_paradise_security.jpg",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "DS9",
+    "functions": [
+      "tactical"
+    ],
+    "resolution": null,
+    "file_size_kb": 33.947265625,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_DS9_Penumbra_Tactical_Simulation.jpg",
+    "filepath": "screens/LCARS_DS9_Penumbra_Tactical_Simulation.jpg",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "DS9",
+    "functions": [
+      "tactical"
+    ],
+    "resolution": null,
+    "file_size_kb": 11.0498046875,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": false
+  },
+  {
+    "filename": "LCARS_DS9_Behind_the_Lines_Tactical_Cartography.gif",
+    "filepath": "screens/LCARS_DS9_Behind_the_Lines_Tactical_Cartography.gif",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "DS9",
+    "functions": [
+      "tactical"
+    ],
+    "resolution": null,
+    "file_size_kb": 38.013671875,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": true
+  },
+  {
+    "filename": "LCARS_DS9_Apocalypse_Rising_Tactical_Cartography_Dominion_Wars_Fleet_Evaluation.gif",
+    "filepath": "screens/LCARS_DS9_Apocalypse_Rising_Tactical_Cartography_Dominion_Wars_Fleet_Evaluation.gif",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "DS9",
+    "functions": [
+      "tactical"
+    ],
+    "resolution": null,
+    "file_size_kb": 31.9814453125,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": true
+  },
+  {
+    "filename": "LCARS_DS9_Tears_of_the_Prophets_Orbital_Weapon_Systems.gif",
+    "filepath": "screens/LCARS_DS9_Tears_of_the_Prophets_Orbital_Weapon_Systems.gif",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "DS9",
+    "functions": [
+      "tactical",
+      "engineering"
+    ],
+    "resolution": null,
+    "file_size_kb": 24.61328125,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": true
+  },
+  {
+    "filename": "LCARS_DS9_When_it_Rains_Tactical_Map.gif",
+    "filepath": "screens/LCARS_DS9_When_it_Rains_Tactical_Map.gif",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "DS9",
+    "functions": [
+      "tactical"
+    ],
+    "resolution": null,
+    "file_size_kb": 32.513671875,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": true
+  },
+  {
+    "filename": "LCARS_Voyager_Bliss_Weapons_Systems_Display.gif",
+    "filepath": "screens/LCARS_Voyager_Bliss_Weapons_Systems_Display.gif",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "VOY",
+    "functions": [
+      "tactical",
+      "engineering"
+    ],
+    "resolution": null,
+    "file_size_kb": 11.01171875,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": true
+  },
+  {
+    "filename": "LCARS_Voyager_Caretaker_Tactical_Analysis.gif",
+    "filepath": "screens/LCARS_Voyager_Caretaker_Tactical_Analysis.gif",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "VOY",
+    "functions": [
+      "tactical",
+      "science"
+    ],
+    "resolution": null,
+    "file_size_kb": 21.4326171875,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": true
+  },
+  {
+    "filename": "LCARS_DS9_When_it_Rains_Tactical_Map_Battle_of_Tyra.gif",
+    "filepath": "screens/LCARS_DS9_When_it_Rains_Tactical_Map_Battle_of_Tyra.gif",
+    "device_category": "screens",
+    "subcategory": "screens",
+    "series": "DS9",
+    "functions": [
+      "tactical"
+    ],
+    "resolution": null,
+    "file_size_kb": 30.208984375,
+    "color_dominant": null,
+    "quadrant_usage": null,
+    "complexity_score": null,
+    "has_animation": true
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "key_findings": {
+    "images_analyzed": 100,
+    "overall_average_complexity": 37.2,
+    "complexity_distribution": {
+      "simple": 3.0,
+      "moderate": 97.0,
+      "complex": 0.0
+    },
+    "complexity_range": "28.8-45.2"
+  },
+  "device_patterns": {
+    "handheld": {
+      "average_complexity": 38.03,
+      "category": "moderate",
+      "sample_size": 75,
+      "consistency": "\u00b13.4"
+    },
+    "other": {
+      "average_complexity": 39.39,
+      "category": "moderate",
+      "sample_size": 4,
+      "consistency": "\u00b12.6"
+    },
+    "console": {
+      "average_complexity": 33.83,
+      "category": "moderate",
+      "sample_size": 21,
+      "consistency": "\u00b14.2"
+    }
+  },
+  "metric_analysis": {
+    "average_metrics": {
+      "edge_density": 33.0,
+      "color_variety": 13.22,
+      "entropy": 77.2,
+      "symmetry": 82.21,
+      "fractal_dimension": 58.91
+    },
+    "highest_contributing_metric": "symmetry"
+  },
+  "design_implications": {
+    "simple_interfaces": "Clear, focused, minimal distraction",
+    "moderate_interfaces": "Balanced information density",
+    "complex_interfaces": "Information-rich, requires user expertise"
+  }
+}
