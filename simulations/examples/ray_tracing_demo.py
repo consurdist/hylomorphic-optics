@@ -88,7 +88,11 @@ def create_information_sources():
 
 
 def simulate_ray_tracing_animated(simulator, boundaries, rays, max_frames=100):
-    """Simulate ray tracing with animation frames"""
+    """Simulate ray tracing with animation frames.
+    
+    Fixed version: tracks which specific boundary each ray is inside
+    to prevent spurious crossings from toggling at boundary edges.
+    """
     
     color_map = {
         InformationType.FUNCTIONAL: 'blue',
@@ -103,11 +107,20 @@ def simulate_ray_tracing_animated(simulator, boundaries, rays, max_frames=100):
         'paths': [],
         'current_positions': [],
         'current_directions': [],
-        'current_media': ['text'] * len(rays),  # Start in 'text' medium
+        'current_media': ['text'] * len(rays),
+        'inside_boundaries': [set() for _ in range(len(rays))],  # Track which boundaries ray is inside
         'finished': [False] * len(rays),
         'boundary_crossings': [0] * len(rays),
         'total_internal_reflections': [0] * len(rays)
     }
+    
+    # Determine which boundaries each ray starts inside
+    for i, ray in enumerate(rays):
+        pos = np.array(ray.origin, dtype=float)
+        for b_idx, (bx, by, radius, m1, m2) in enumerate(boundaries):
+            if np.linalg.norm(pos - np.array([bx, by])) < radius:
+                animation_data['inside_boundaries'][i].add(b_idx)
+                animation_data['current_media'][i] = m2  # Inside = second medium
     
     # Copy initial ray states
     for ray in rays:
@@ -130,7 +143,6 @@ def simulate_ray_tracing_animated(simulator, boundaries, rays, max_frames=100):
         
         for i in range(len(rays)):
             if animation_data['finished'][i]:
-                # Continue showing finished ray
                 frame_data['ray_positions'].append(tuple(animation_data['current_positions'][i]))
                 frame_data['ray_paths'].append(animation_data['paths'][i].copy())
                 continue
@@ -145,85 +157,182 @@ def simulate_ray_tracing_animated(simulator, boundaries, rays, max_frames=100):
                 step_size * np.sin(current_dir)
             ])
             
-            # Check boundary intersections
+            # Check boundary crossings using proper inside/outside tracking
             hit_boundary = False
-            for bx, by, radius, m1, m2 in boundaries:
-                # Determine current medium
-                current_medium = animation_data['current_media'][i]
-                if current_medium == m1:
-                    next_medium = m2
-                    n1 = simulator.media[m1].base_refractive_index
-                    n2 = simulator.media[m2].base_refractive_index
-                elif current_medium == m2:
-                    next_medium = m1
-                    n1 = simulator.media[m2].base_refractive_index
-                    n2 = simulator.media[m1].base_refractive_index
-                else:
-                    continue  # Not relevant for this ray
+            currently_inside = animation_data['inside_boundaries'][i]
+            
+            for b_idx, (bx, by, radius, m1, m2) in enumerate(boundaries):
+                center = np.array([bx, by])
+                was_inside = b_idx in currently_inside
+                is_inside = np.linalg.norm(new_pos - center) < radius
                 
-                # Check if crossing boundary
-                dist_to_center = np.linalg.norm(new_pos - np.array([bx, by]))
-                was_inside = np.linalg.norm(current_pos - np.array([bx, by])) < radius
-                is_inside = dist_to_center < radius
-                
-                if was_inside != is_inside:
-                    # Boundary crossing!
+                if was_inside and not is_inside:
+                    # EXITING boundary: was inside, now outside
                     hit_boundary = True
-                    animation_data['boundary_crossings'][i] += 1
+                    currently_inside.discard(b_idx)
                     
-                    # Calculate intersection point (simplified)
-                    intersection = tuple(current_pos)  # Approximate
+                    # We were in m2, now going to m1
+                    n2 = simulator.media[m2].base_refractive_index
+                    n1 = simulator.media[m1].base_refractive_index
                     
-                    # Calculate surface normal
-                    normal = np.array([bx, by]) - current_pos
-                    normal = normal / np.linalg.norm(normal)
+                    # Calculate intersection point
+                    # Ray from current_pos to new_pos crosses circle at radius r
+                    d = new_pos - current_pos
+                    f = current_pos - center
+                    a = np.dot(d, d)
+                    b = 2 * np.dot(f, d)
+                    c = np.dot(f, f) - radius * radius
+                    discriminant = b * b - 4 * a * c
                     
-                    # Calculate incidence angle
-                    incidence_angle = current_dir - np.arctan2(normal[1], normal[0])
+                    if discriminant >= 0:
+                        # Find the exit point (the t value closer to 1.0)
+                        t = (-b + np.sqrt(discriminant)) / (2 * a)
+                        t = min(max(t, 0), 1)
+                        intersection = tuple(current_pos + t * d)
+                    else:
+                        intersection = tuple(current_pos)
                     
-                    # Apply Snell's Law
-                    refraction_angle = simulator.snells_law(n1, n2, incidence_angle)
+                    # Surface normal at exit (pointing inward toward center)
+                    normal = center - np.array(intersection)
+                    normal_norm = np.linalg.norm(normal)
+                    if normal_norm > 0:
+                        normal = normal / normal_norm
+                    
+                    # Incidence angle (angle between ray direction and normal)
+                    ray_dir_unit = d / np.linalg.norm(d) if np.linalg.norm(d) > 0 else np.array([np.cos(current_dir), np.sin(current_dir)])
+                    # The ray is exiting, so we flip the normal for incidence calculation
+                    normal_outward = -normal
+                    cos_incidence = -np.dot(ray_dir_unit, normal_outward)
+                    cos_incidence = np.clip(cos_incidence, -1, 1)
+                    incidence_angle = np.arccos(abs(cos_incidence))
+                    
+                    # Apply Snell's Law (m2 -> m1)
+                    refraction_angle = simulator.snells_law(n2, n1, incidence_angle)
                     
                     if refraction_angle is None:
-                        # Total internal reflection
+                        # Total internal reflection - bounce back
                         animation_data['total_internal_reflections'][i] += 1
-                        new_dir = current_dir + np.pi - 2 * incidence_angle
+                        # Reflect: d' = d - 2(d.n)n
+                        reflect_dir = ray_dir_unit - 2 * np.dot(ray_dir_unit, normal) * normal
+                        new_dir = np.arctan2(reflect_dir[1], reflect_dir[0])
+                        currently_inside.add(b_idx)  # Stay inside since reflected
                         frame_data['events'].append({
                             'type': 'reflection',
                             'ray_idx': i,
                             'position': intersection,
-                            'boundary': (bx, by, radius, current_medium, next_medium)
+                            'boundary': (bx, by, radius, m1, m2)
                         })
                     else:
-                        # Refraction
-                        new_dir = np.arctan2(normal[1], normal[0]) + refraction_angle
-                        animation_data['current_media'][i] = next_medium
+                        # Refraction - exit the boundary
+                        # New direction using Snell's law in vector form
+                        sin_refraction = np.sin(refraction_angle)
+                        cos_refraction = np.cos(refraction_angle)
+                        # Refracted direction component along normal + along surface
+                        refract_dir = sin_refraction * normal + cos_refraction * (ray_dir_unit - np.dot(ray_dir_unit, normal) * normal) / max(abs(np.linalg.norm(ray_dir_unit - np.dot(ray_dir_unit, normal) * normal)), 1e-10)
+                        # Normalize - but actually we need to be more careful
+                        # Let's use the simpler approach: new_dir = normal_angle + refraction_angle
+                        normal_angle = np.arctan2(normal[1], normal[0])
+                        # The refracted ray bends AWAY from normal when exiting (n2 > n1 means toward)
+                        new_dir = normal_angle + np.pi + refraction_angle * np.sign(np.dot(ray_dir_unit, normal))
+                        animation_data['current_media'][i] = m1
                         frame_data['events'].append({
                             'type': 'refraction',
                             'ray_idx': i,
                             'position': intersection,
-                            'from_medium': current_medium,
-                            'to_medium': next_medium,
+                            'from_medium': m2,
+                            'to_medium': m1,
                             'incidence_angle': incidence_angle,
                             'refraction_angle': refraction_angle
                         })
                     
                     animation_data['current_directions'][i] = new_dir
                     animation_data['paths'][i].append(intersection)
+                    animation_data['boundary_crossings'][i] += 1
+                    hit_boundary = True
+                    new_pos = np.array(intersection) + np.array([step_size * 0.5 * np.cos(new_dir), step_size * 0.5 * np.sin(new_dir)])
+                    break
                     
-                    # Don't move this step, just change direction
-                    new_pos = current_pos.copy()
+                elif not was_inside and is_inside:
+                    # ENTERING boundary: was outside, now inside
+                    hit_boundary = True
+                    currently_inside.add(b_idx)
+                    
+                    # We were in m1, now going to m2
+                    n1 = simulator.media[m1].base_refractive_index
+                    n2 = simulator.media[m2].base_refractive_index
+                    
+                    # Calculate intersection point
+                    d = new_pos - current_pos
+                    f = current_pos - center
+                    a = np.dot(d, d)
+                    b = 2 * np.dot(f, d)
+                    c = np.dot(f, f) - radius * radius
+                    discriminant = b * b - 4 * a * c
+                    
+                    if discriminant >= 0:
+                        t = (-b - np.sqrt(discriminant)) / (2 * a)
+                        t = min(max(t, 0), 1)
+                        intersection = tuple(current_pos + t * d)
+                    else:
+                        intersection = tuple(current_pos)
+                    
+                    # Surface normal at entry (pointing inward toward center)
+                    normal = center - np.array(intersection)
+                    normal_norm = np.linalg.norm(normal)
+                    if normal_norm > 0:
+                        normal = normal / normal_norm
+                    
+                    # Incidence angle
+                    ray_dir_unit = d / np.linalg.norm(d) if np.linalg.norm(d) > 0 else np.array([np.cos(current_dir), np.sin(current_dir)])
+                    cos_incidence = np.dot(ray_dir_unit, normal)
+                    cos_incidence = np.clip(cos_incidence, -1, 1)
+                    incidence_angle = np.arccos(abs(cos_incidence))
+                    
+                    # Apply Snell's Law (m1 -> m2)
+                    refraction_angle = simulator.snells_law(n1, n2, incidence_angle)
+                    
+                    if refraction_angle is None:
+                        # Total internal reflection at entry (unusual but handle it)
+                        animation_data['total_internal_reflections'][i] += 1
+                        reflect_dir = ray_dir_unit - 2 * np.dot(ray_dir_unit, normal) * normal
+                        new_dir = np.arctan2(reflect_dir[1], reflect_dir[0])
+                        currently_inside.discard(b_idx)  # Stay outside
+                        frame_data['events'].append({
+                            'type': 'reflection',
+                            'ray_idx': i,
+                            'position': intersection,
+                            'boundary': (bx, by, radius, m1, m2)
+                        })
+                    else:
+                        # Refraction - enter the boundary
+                        normal_angle = np.arctan2(normal[1], normal[0])
+                        new_dir = normal_angle + refraction_angle * np.sign(np.dot(ray_dir_unit, np.array([-normal[1], normal[0]])))
+                        animation_data['current_media'][i] = m2
+                        frame_data['events'].append({
+                            'type': 'refraction',
+                            'ray_idx': i,
+                            'position': intersection,
+                            'from_medium': m1,
+                            'to_medium': m2,
+                            'incidence_angle': incidence_angle,
+                            'refraction_angle': refraction_angle
+                        })
+                    
+                    animation_data['current_directions'][i] = new_dir
+                    animation_data['paths'][i].append(intersection)
+                    animation_data['boundary_crossings'][i] += 1
+                    hit_boundary = True
+                    new_pos = np.array(intersection) + np.array([step_size * 0.5 * np.cos(new_dir), step_size * 0.5 * np.sin(new_dir)])
                     break
             
             if not hit_boundary:
-                # Normal propagation
                 animation_data['paths'][i].append(tuple(new_pos))
             
             animation_data['current_positions'][i] = new_pos
             
-            # Check if ray left the area - FIXED: Increased boundary margin
+            # Check if ray left the area
             x, y = new_pos
-            exit_margin = 20  # Allow rays to travel beyond original bounds
+            exit_margin = 20
             if x < -exit_margin or x > 100 + exit_margin or y < -exit_margin or y > 100 + exit_margin:
                 animation_data['finished'][i] = True
                 frame_data['events'].append({
