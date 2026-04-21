@@ -118,3 +118,6 @@ debug.log
 # Experimental/debugging outputs go to workspace-uui/outputs/
 # Source materials go to vault/materials/external/
 # Analysis results go to vault/Research/Analysis/
+memory/
+vault/.obsidian/
+.gitignore.backup
