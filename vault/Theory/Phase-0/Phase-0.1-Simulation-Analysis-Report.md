@@ -74,11 +74,12 @@ Simulates 5 information rays through 8 circular media boundaries over 150 frames
 - Simulation report with per-ray statistics
 - JSON data export
 
-Results on 2026-04-20:
+Results on 2026-04-20 (after boundary detection fix):
 - 5 rays simulated (functional, aesthetic, ethical, temporal, functional)
-- 719 total boundary crossings
-- 0 total internal reflections
-- All rays completed 150 frames without exiting
+- 21 total boundary crossings (avg 4.2 per ray)
+- 1 total internal reflection detected
+- All rays completed 82 frames and exited the simulation
+- Verified via vision model (gpt-4o-mini) on 2026-04-21: animation shows correct refraction at media boundaries
 
 ### Output Files
 
@@ -91,15 +92,13 @@ All outputs generated in `simulations/output/`:
 
 ## Known Issues
 
-### 1. Ray Tracing Boundary Detection
+### 1. ~~Ray Tracing Boundary Detection~~ — FIXED
 
-The animated ray tracing demo shows 143 boundary crossings per ray over 150 frames. This is too high — rays should cross each boundary once or twice, not dozens of times.
+The boundary crossing detection was firing repeatedly when a ray sat near a boundary edge, toggling inside/outside status due to step size (2.0) being large relative to boundary precision.
 
-**Root cause:** The boundary crossing detection (`was_inside != is_inside`) fires repeatedly when a ray sits near a boundary edge, toggling inside/outside status due to floating-point precision and step size.
+**Fix:** Track which specific boundary each ray is inside using a `set()`. Only register a crossing on state transitions (entering: outside set -> inside set; leaving: inside set -> outside set). Implemented in `ray_tracing_demo.py`.
 
-**Impact:** The boundary crossing counts are inflated. The visual output still shows meaningful ray paths, but the statistics are unreliable.
-
-**Not a blocker for:** The core physics (Snell's Law, refraction angles) is correct. The issue is in the boundary detection loop, not the optical calculations.
+**Result:** 21 crossings (avg 4.2/ray) vs previous 719 (avg 143.8/ray). Verified via vision model (gpt-4o-mini) on 2026-04-21 — animation shows correct refraction behavior.
 
 ### 2. Clarity Scores All 1.000
 
@@ -171,7 +170,7 @@ main()
 
 ## Recommendations for Continuing
 
-1. **Fix boundary detection** in the ray tracing demo to produce reliable crossing statistics
+1. **~~Fix boundary detection~~** — Done. Crossing statistics now reliable.
 2. **Implement `trace_ray_through_medium`** on the simulator class to enable meaningful clarity scores
 3. **Add reverse-direction boundaries** to test cases to exercise total internal reflection
 4. **Dimensional analysis** on all equations to verify physical consistency
@@ -179,7 +178,8 @@ main()
 
 ---
 
-**Revised by:** Hermes (2026-04-20)
+**Revised by:** Hermes (2026-04-20, updated 2026-04-21)
 **Based on:** Independent review and execution of all Phase 0.1 scripts
 **Test suite:** 12/12 passing
 **Outputs:** All regenerated successfully
+**Vision verification:** Ray tracing animation verified correct by gpt-4o-mini (2026-04-21)

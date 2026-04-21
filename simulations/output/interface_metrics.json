@@ -5,17 +5,17 @@
       100,
       100
     ],
-    "mean_density": 1.7327491567565554,
-    "std_density": 0.3511989808365545,
-    "min_density": 0.9380426251732833,
-    "max_density": 3.1118969374331433,
-    "uniformity_score": 0.7400834475029576,
-    "focal_area": 0.178,
+    "mean_density": 1.731788511644178,
+    "std_density": 0.35155206982306403,
+    "min_density": 0.834458076347842,
+    "max_density": 2.790050906412094,
+    "uniformity_score": 0.7398901028880915,
+    "focal_area": 0.1773,
     "num_focal_regions": 0,
     "avg_deflection": 0,
     "rays_completed": 0,
     "clarity_score": 1.0,
-    "quality_score": 0.896033379001183
+    "quality_score": 0.8959560411552365
   },
   "Mobile-First Interface": {
     "name": "Mobile-First Interface",

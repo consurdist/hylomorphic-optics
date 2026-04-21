@@ -4,7 +4,7 @@ Digital Optics Framework
 ======================================================================
 
 Simulation Summary:
-- Total frames: 150
+- Total frames: 82
 - Number of rays: 5
 - Boundary regions: 8
 
@@ -15,57 +15,57 @@ Ray 1 (functional):
   • Direction: 10.0°
   • Intensity: 0.90
   • Wavelength: 0.45
-  • Boundary crossings: 143
+  • Boundary crossings: 2
   • Total internal reflections: 0
-  • Final position: (23.8, 52.4)
-  • Status: In progress
+  • Final position: (120.8, 58.7)
+  • Status: Finished
 
 Ray 2 (aesthetic):
   • Start: (90, 50)
   • Direction: 170.0°
   • Intensity: 0.70
   • Wavelength: 0.65
-  • Boundary crossings: 143
+  • Boundary crossings: 4
   • Total internal reflections: 0
-  • Final position: (76.2, 52.4)
-  • Status: In progress
+  • Final position: (77.1, 120.2)
+  • Status: Finished
 
 Ray 3 (ethical):
   • Start: (50, 10)
   • Direction: 80.0°
   • Intensity: 0.80
   • Wavelength: 0.55
-  • Boundary crossings: 143
+  • Boundary crossings: 6
   • Total internal reflections: 0
-  • Final position: (52.4, 23.8)
-  • Status: In progress
+  • Final position: (61.6, -20.2)
+  • Status: Finished
 
 Ray 4 (temporal):
   • Start: (50, 90)
   • Direction: 280.0°
   • Intensity: 0.60
   • Wavelength: 0.75
-  • Boundary crossings: 143
-  • Total internal reflections: 0
-  • Final position: (52.4, 76.2)
-  • Status: In progress
+  • Boundary crossings: 3
+  • Total internal reflections: 1
+  • Final position: (66.8, -21.2)
+  • Status: Finished
 
 Ray 5 (functional):
   • Start: (5, 5)
   • Direction: 45.0°
   • Intensity: 0.85
   • Wavelength: 0.50
-  • Boundary crossings: 147
+  • Boundary crossings: 6
   • Total internal reflections: 0
-  • Final position: (9.2, 9.2)
-  • Status: In progress
+  • Final position: (120.3, 120.3)
+  • Status: Finished
 
 Simulation Statistics:
 --------------------------------------------------
-Total boundary crossings: 719
-Total internal reflections: 0
-Average crossings per ray: 143.8
-Reflection rate: 0.0%
+Total boundary crossings: 21
+Total internal reflections: 1
+Average crossings per ray: 4.2
+Reflection rate: 4.8%
 
 Optical Insights:
 --------------------------------------------------
