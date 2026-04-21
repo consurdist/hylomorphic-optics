@@ -1,0 +1,144 @@
+{
+  "timestamp": "20260420_202854",
+  "frames_simulated": 150,
+  "total_boundary_crossings": 719,
+  "total_internal_reflections": 0,
+  "animation_data": {
+    "boundary_crossings": [
+      143,
+      143,
+      143,
+      143,
+      147
+    ],
+    "total_internal_reflections": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "finished": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "rays": [
+    {
+      "origin": [
+        10,
+        50
+      ],
+      "direction": 0.17453292519943295,
+      "intensity": 0.9,
+      "information_type": "functional",
+      "wavelength": 0.45
+    },
+    {
+      "origin": [
+        90,
+        50
+      ],
+      "direction": 2.9670597283903604,
+      "intensity": 0.7,
+      "information_type": "aesthetic",
+      "wavelength": 0.65
+    },
+    {
+      "origin": [
+        50,
+        10
+      ],
+      "direction": 1.3962634015954636,
+      "intensity": 0.8,
+      "information_type": "ethical",
+      "wavelength": 0.55
+    },
+    {
+      "origin": [
+        50,
+        90
+      ],
+      "direction": 4.886921905584122,
+      "intensity": 0.6,
+      "information_type": "temporal",
+      "wavelength": 0.75
+    },
+    {
+      "origin": [
+        5,
+        5
+      ],
+      "direction": 0.7853981633974483,
+      "intensity": 0.85,
+      "information_type": "functional",
+      "wavelength": 0.5
+    }
+  ],
+  "boundaries": [
+    [
+      50,
+      50,
+      25,
+      "text",
+      "multimedia"
+    ],
+    [
+      20,
+      20,
+      15,
+      "text",
+      "text_icons"
+    ],
+    [
+      80,
+      20,
+      12,
+      "text",
+      "ar_vr"
+    ],
+    [
+      20,
+      80,
+      10,
+      "text",
+      "expert"
+    ],
+    [
+      80,
+      80,
+      10,
+      "text",
+      "novice"
+    ],
+    [
+      50,
+      30,
+      8,
+      "multimedia",
+      "text_icons"
+    ],
+    [
+      65,
+      50,
+      6,
+      "multimedia",
+      "ar_vr"
+    ],
+    [
+      35,
+      65,
+      5,
+      "multimedia",
+      "expert"
+    ]
+  ],
+  "simulation_parameters": {
+    "max_frames": 150,
+    "blit_setting": "False",
+    "exit_margin": 20
+  }
+}

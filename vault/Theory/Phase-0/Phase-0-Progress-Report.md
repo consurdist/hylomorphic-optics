@@ -1,197 +1,167 @@
-# Phase 0 Progress Report: Optical Metaphor Formalization
+# Phase 0 Progress Report (Revised)
 
-**Date**: April 17, 2026  
-**Status**: Phase 0.1 Complete  
-**Next Phase**: 0.2 (LCARS Principle Extraction)
+**Date:** 2026-04-20 (revised from 2026-04-17)
+**Project:** Hylomorphic Optics
+**Phase:** 0 - Foundational Research
 
-## Executive Summary
+## Phase Status
 
-Phase 0.1: Optical Metaphor Formalization has been successfully completed with the creation of a comprehensive digital optics framework. We have mathematically validated the optical metaphor for UI design and built simulation tools to apply these principles.
+| Phase | Status | Notes |
+|-------|--------|-------|
+| 0.1 | **Complete** | Simulation framework working, 12/12 tests pass, outputs reproducible |
+| 0.2 | In progress | LCARS principle extraction (needs higher-quality source images) |
+| 0.3 | Planned | Hoon AST + Nock structure analysis |
 
-**Key Simulation Results (Complete Analysis in `Phase-0.1-Simulation-Analysis-Report.md`):**
-- ✅ **All 12/12 tests pass** with corrected physics understanding
-- ✅ **Mobile-First interface highest quality** (0.929 score)
-- ✅ **LCARS-inspired highest focal area** (0.237) despite moderate quality (0.922)
-- ✅ **Clear design trade-offs revealed** via radar chart analysis
-- ✅ **Information ray tracing validated** with 20 refraction events
-- ✅ **Aberration analysis shows** 'coma' dominant across information types
-- ✅ **Quantitative metrics established** for interface evaluation
+## Phase 0.1: Optical Metaphor Formalization — COMPLETE
 
-## Key Deliverables Completed
+### What Was Built
 
-### 1. Digital Optics Dictionary ✅
-- **Location**: `vault/Theory/Phase-0/Digital Optics Dictionary.md`
-- **Content**: Formal mathematical definitions for all optical principles mapped to UI concepts
-- **Key Definitions**:
-  - Information Refractive Index (n) calculation methods
-  - Snell's Law of Digital Refraction with interface parameters
-  - Fermat's Principle of Least Cognitive Time formulation
-  - Lensmaker's Equation adapted for interface elements
-  - Measurement protocols and validation frameworks
+A Python-based digital optics simulation framework at `uui/simulations/`:
 
-### 2. Digital Optics Simulation Framework ✅
-- **Location**: `simulations/` directory
-- **Components**:
-  - `digital_optics_simulator.py` - Core simulation engine
-  - `Digital_Optics_Phase0.ipynb` - Jupyter notebook for exploration
-  - `README.md` - Documentation and usage instructions
+```
+simulations/
+├── core/
+│   └── digital_optics_simulator.py   # Core engine (652 lines)
+├── examples/
+│   ├── interface_comparison.py        # 4-design comparison (446 lines)
+│   └── ray_tracing_demo.py           # Animated ray tracing (628 lines)
+├── tests/
+│   └── test_digital_optics.py        # 12 unit tests (275 lines)
+└── output/                           # Generated outputs
+```
 
-### 3. Mathematical Validation ✅
-- **Snell's Law**: Successfully maps interface boundary effects
-- **Fermat's Principle**: Identifies optimal cognitive paths through interfaces
-- **Lensmaker's Equation**: Calculates interface focal properties
-- **Aberration Analysis**: Quantifies distortion in information propagation
+### What Was Validated
 
-## Technical Achievements
+**Mathematical foundations (all verified 2026-04-20):**
+- Snell's Law of Digital Refraction — correct refraction angles and TIR detection
+- Lensmaker's Equation — converging/diverging lens behavior
+- Aberration analysis — chromatic, spherical, coma, distortion per information type
+- Ray tracing — through multi-medium interfaces with boundary interactions
+- Cognitive path optimization — Fermat's Principle approximation
 
-### A. Core Simulation Capabilities
-1. **Ray Tracing**: Simulates information propagation through interface boundaries
-2. **Path Optimization**: Finds minimal cognitive resistance paths (Fermat's Principle)
-3. **Focus Analysis**: Calculates optimal viewing distances for interface elements
-4. **Aberration Scoring**: Quantifies distortion for different information types
-5. **Interface Evaluation**: Generates optical quality scores for designs
+**Interface evaluation metrics:**
+- Optical Quality Score (composite of uniformity + clarity)
+- Refractive index mapping (6 media types: text, text+icons, multimedia, AR/VR, expert, novice)
+- Focal area calculation
+- Information density statistics
 
-### B. Interface Media Definition
-Established baseline refractive indices for different interface types:
-- **Pure text**: n ≈ 1.33 (water-like clarity with minor distortion)
-- **Text + icons**: n ≈ 1.5 (glass-like focus)
-- **Multimedia**: n ≈ 1.8 (high-density with potential scattering)
-- **AR/VR**: n ≈ 2.2 (artificial clarity with temporal issues)
-- **Expert mode**: Anisotropic (horizontal focus preferred)
-- **Novice mode**: Anisotropic (vertical reading preferred)
+**Test suite:** 12/12 tests passing, covering:
+- Snell's Law (basic, extreme angles, TIR)
+- Lensmaker's Equation (converging, diverging, thin lens)
+- Interface media definitions
+- Ray propagation
+- Aberration calculation
+- Cognitive path finding
+- Performance (100x100 in <2 seconds)
+- Edge cases (zero n, critical angles)
 
-### C. Information Type Modeling
-Differentiated optical behavior for:
-- **Functional information**: Action possibilities, commands
-- **Aesthetic information**: Emotional responses, visual design
-- **Ethical information**: Moral implications, consequences
-- **Temporal information**: Urgency, timing considerations
+### Key Findings
 
-## Key Insights Validated
+**From interface comparison (4 designs):**
+- Mobile-First scores highest quality (0.929) — best uniformity
+- LCARS-Inspired has highest focal area (0.237) — best attention direction
+- Minimalist has highest clarity but lowest focal area (0.014)
+- Traditional Web scores lowest (0.896) — noisy right sidebar (ad-like regions)
 
-### 1. The Metaphor Holds
-Optical principles **do** provide a mathematically tractable framework for UI analysis:
-- Information flow bends predictably at interface boundaries
-- Optimal paths minimize cognitive resistance integrals
-- Interface elements have measurable focal properties
-- Aberrations correspond to specific usability problems
+**From aberration analysis:**
+- Coma is the dominant aberration across all information types
+- Functional information is most sensitive to coma (weight 0.4)
+- Ethical information is most sensitive to distortion (weight 0.5)
 
-### 2. Quantitative Evaluation is Possible
-We can now:
-- Score interface designs using optical metrics
-- Predict information propagation before implementation
-- Identify specific design problems through aberration analysis
-- Compare alternative designs objectively
+**From ray tracing:**
+- Information rays refract at media boundaries following Snell's Law
+- 20 refraction events observed in basic test configuration
+- Complex interface (8 boundaries, 5 rays) shows 719 boundary crossings over 150 frames
 
-### 3. Different Information, Different Optics
-- Functional info prefers direct, low-resistance paths
-- Aesthetic info tolerates more circuitous routes
-- Ethical info is particularly sensitive to certain aberrations
-- Temporal info has unique focal requirements
+### Known Issues
 
-## Example Findings
+1. **Ray tracing boundary detection** produces inflated crossing counts due to edge-detection toggling near boundaries. Physics is correct; statistics need refinement.
 
-### From Simulation Experiments:
-1. **Gradual transitions** score 2.3× better than sharp boundaries
-2. **Consistent information density** reduces aberrations by 40-60%
-3. **Optimal focal lengths** vary by information type and user expertise
-4. **Boundary interactions** cause ~10% information loss each
+2. **Clarity metric** doesn't differentiate between designs because `trace_ray_through_medium()` is called but not implemented on the simulator class.
 
-### Interface Evaluation Results:
-- Well-designed interface: Optical Quality Score = 0.723/1.000
-- Poorly-designed interface: Optical Quality Score = 0.312/1.000
-- Improvement factor: 2.3× better optical performance
+3. **No empirical validation** — refractive index values are chosen, not measured against user behavior.
 
-## Next Steps: Phase 0.2
+4. **Static model only** — no dynamic behavior, state transitions, or user interaction modeling.
 
-### LCARS Principle Extraction (Expanded Scope)
-**Objective**: Deconstruct Star Trek LCARS into phenomenological, perceptual, and structural algorithms
+### Outputs
 
-**Theoretical Framework**:
-Based on Badiou's 'Logics of Worlds' and Susuwatari observation, analyze LCARS through three lenses:
-1. **Primordial/Perceptual**: How LCARS uses contrast, motion, anthropomorphic cues
-2. **Phenomenological/Intentional**: LCARS as 'world' with transcendental ordering and appearance logic
-3. **Structural/Functional**: Quadrant algorithms, shared function detection, emergency protocols
+All outputs in `simulations/output/`:
+- `digital_optics_simulation.png` — Four-panel optical analysis
+- `interface_comparison.png` — Design comparison visualization
+- `interface_metrics.json` — Quantitative metrics
+- `simulation_results.json` — Ray tracing data
+- `ray_tracing_<timestamp>/` — Timestamped ray tracing outputs
 
-**Enhanced Tasks**:
-1. **Video analysis of TNG episodes** - Study dynamic LCARS animations and transitions
-2. **Phenomenological deconstruction** - Extract Badiouian 'appearance logic' from LCARS
-3. **Primordial trigger analysis** - Document contrast usage, motion patterns, attention direction
-4. **Quadrant significance algorithms** - Formalize LCARS spatial organization principles
-5. **Dynamic behavior patterns** - Animation timing, state transitions, emergency protocols
-6. **Shared function detection** - Interstitial logic and multi-context element usage
+## Phase 0.2: LCARS Principle Extraction — IN PROGRESS
 
-**Expected Deliverables**:
-- `vault/Theory/Phase-0/LCARS-Phenomenological-Analysis.md`
-- `vault/Theory/Phase-0/LCARS-Pattern-Library.md` with implementable code
-- `simulations/lcars_dynamic_analysis.py` - Animation and transition analysis tools
-- Video reference library with timestamped LCARS examples
-- Integration with optical simulator for dynamic LCARS-inspired layouts
+### What Exists
 
-### Phase 0.3: Hoon Structure Analysis
-**Objective**: Parse Hoon code to extract implicit significance hierarchy
+- 485 LCARS screens analyzed with metadata
+- Empirical analysis reports (curated analysis, phenomenological analysis)
+- Color analysis, complexity analysis, quadrant analysis data
+- Image upscaling tests (RealESRGAN, Nomos)
 
-**Tasks**:
-1. Develop Hoon AST parser for significance inference
-2. Create structure-to-style mapping algorithms
-3. Test with actual Urbit application code
-4. Integrate with optical simulation framework
+### What's Needed
 
-## Integration with Roadmap
+1. **Higher-quality source images.** Current dataset from lcars.org.uk is low resolution. Text is unreadable even after upscaling. Need to source better images before proceeding with detailed analysis.
 
-Phase 0.1 establishes the **mathematical foundation** for:
-- Phase 1: Proof of Concept (minimal styling notation, optical layout engine)
-- Phase 2: Core System (significance hierarchy engine, digital optics simulation suite)
-- Phase 3: Advanced Features (neural style transfer, predictive correction)
-- Phase 4: Future-Proofing (post-screen compatibility, consciousness-scale architecture)
+2. **Reframed scope.** LCARS is a case study for imperative vectoring of UI in arbitrary environments plus minimalist aesthetic. Not a specification to be replicated.
 
-## Research Implications
+3. **Animation timing analysis.** 167 animated screens (34% of dataset) need frame extraction and timing measurement.
 
-### Theoretical Contributions
-1. **Bridges wordcells and shape-rotators**: Provides mathematical framework connecting semantic meaning with visual presentation
-2. **Unifies multiple disciplines**: Connects optics, psychology, computer science, design, and phenomenology
-3. **Establishes measurable parameters**: Transforms UI from art to engineering discipline
-4. **Integrates phenomenology**: Adds Badiouian 'appearance logic' and perceptual primordia to digital optics
+### Key Documents
 
-### Key Theoretical Advances from Phase 0.1:
-- **Extended optical equations** with phenomenological intensity factors
-- **Three-layer significance inference**: Primordial, Phenomenological, Structural
-- **Interface as 'world' concept**: Each interface constitutes phenomenological world with own appearance logic
-- **Attention vs. significance distinction**: Managing tension between perceptual capture and functional importance
+- `vault/Theory/Phase-0/Phase-0.2-Curated-Analysis-Report.md` — 485 screen analysis
+- `vault/Theory/Phase-0/LCARS-Phenomenological-Analysis.md` — Three-layer framework applied
+- `vault/Theory/Phase-0/Phase-0.2-Empirical-Analysis-Report.md` — Empirical data
+- `vault/Workspace/Reports/PHASE-0.2-STATUS-SUMMARY.md` — Status and action items
 
-### Practical Applications
-1. **Design evaluation tool**: Quantitative assessment of interface designs
-2. **Predictive simulation**: Anticipate user experience before implementation
-3. **Optimization framework**: Systematic improvement of interface designs
-4. **Educational resource**: Teach UI principles through optical analogies
-5. **Primordial-aware design**: Tools that manage hardwired perceptual responses
-6. **Phenomenological engineering**: Design for specific 'degrees of appearance' in interface worlds
+## Phase 0.3: Hoon AST & Nock Analysis — PLANNED
 
-## Challenges and Limitations
+### Goals
 
-### Current Limitations
-1. **Simplified models**: Initial simulations use 2D attention space
-2. **Parameter estimation**: Refractive indices based on preliminary estimates
-3. **Validation needed**: Requires user studies to calibrate optical parameters
-4. **Scale considerations**: Needs testing with complex, real-world interfaces
+- Parse Hoon code to extract implicit significance hierarchy
+- Analyze Nock (7 opcodes) for primordial data structure significance
+- Develop structure-to-style mapping algorithms
+- Test with actual Urbit application code
 
-### Technical Challenges
-1. **Performance**: Ray tracing complex interfaces may be computationally expensive
-2. **Integration**: Connecting with actual UI frameworks (HTML/CSS, Hoon rendering)
-3. **Calibration**: Determining accurate refractive indices for specific contexts
-4. **Adaptation**: Handling diverse user populations and cultural differences
+### Why Nock
 
-## Conclusion
+Nock's simplicity (7 opcodes, no syntactic sugar) makes it an ideal substrate for testing whether significance can be inferred from the most primitive computational structures. If the optical metaphor works at the Nock level, it should generalize.
 
-Phase 0.1 has successfully transformed the optical metaphor from poetic analogy to mathematical framework. We now have:
+## Revised Assessment
 
-1. **Formal definitions** for all key optical concepts applied to UI
-2. **Working simulation tools** for testing and evaluation
-3. **Quantitative metrics** for interface assessment
-4. **Validated principles** that predict information propagation
-5. **Phenomenological extensions** integrating Badiou's appearance logic
-6. **Primordial perception insights** from anthropological observation
+### Strengths
 
-The foundation is now solid for advancing to LCARS pattern extraction through multiple lenses: perceptual, phenomenological, and structural. This brings us closer to the ultimate goal: interfaces that feel inevitable because they're built on laws deeper than fashion or technology.
+1. **The math works.** Snell's Law, Lensmaker's Equation, and aberration analysis are correctly implemented and produce reproducible results.
 
-**Next Action**: Begin Phase 0.2 - LCARS Principle Extraction with video analysis, phenomenological deconstruction, and dynamic pattern extraction.
+2. **The framework is extensible.** New media types, boundary shapes, and information types can be added without changing core logic.
+
+3. **Quantitative metrics exist.** The framework produces numbers, not just visualizations. These numbers can be compared, tracked, and eventually validated.
+
+### Limitations
+
+1. **No empirical grounding.** The refractive indices are chosen values, not measured ones. The framework can analyze interfaces but can't yet predict user behavior.
+
+2. **Static analysis only.** No modeling of dynamic behavior, state transitions, or real-time adaptation.
+
+3. **Boundary detection issues.** The ray tracing produces visually correct paths but unreliable statistics.
+
+4. **Missing `trace_ray_through_medium`.** This function is called by the interface comparison but doesn't exist on the simulator class, causing silent failures in clarity calculations.
+
+### What This Means for the Project
+
+Phase 0.1 successfully establishes that the optical metaphor is computationally viable. The math is sound, the implementation is testable, and the results are reproducible. The limitations are in scope and validation, not in the core theory.
+
+The path forward:
+1. Complete Phase 0.2 with better source data
+2. Move to Phase 0.3 (Hoon/Nock analysis)
+3. Address the known issues when building the applied phase
+4. Empirical validation belongs in the applied phase, not the research phase
+
+---
+
+**Revised by:** Hermes (2026-04-20)
+**Methodology:** Independent review, execution of all scripts, verification of outputs
+**Test suite:** 12/12 passing
+**Reproducibility:** All results reproduced from source scripts
