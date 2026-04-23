@@ -162,7 +162,7 @@ workspace-uui/
 │   │   ├── Theory/               # Foundational documents
 │   │   ├── Praxis/               # Implementation roadmap
 │   │   ├── materials/            # Research materials
-│   │   └── Research/Analysis/    # Empirical data
+│   │   └── Theory/Phase-0/Analysis/  # Empirical data (LCARS color, complexity, etc.)
 │   └── uui-project-management/   # Kanban, daily work tracking
 ├── scripts/                      # Workspace scripts
 │   ├── analysis/                 # GIF, frame, ray tracing analysis
@@ -195,7 +195,7 @@ workspace-uui/
 3. Then `[[Phenomenological Dimensions of Digital Optics]]` for the three-layer model
 4. Check `[[Phase-0-Progress-Report]]` and `[[Phase-0.2-Status-Summary]]` for current status
 5. The simulation engine is at `uui/simulations/` — `examples/ray_tracing_demo.py` is the entry point
-6. Empirical data is in `vault/Research/Analysis/` (color, complexity, quadrants, LCARS, animation)
+6. Empirical data is in `vault/Theory/Phase-0/Analysis/` (color, complexity, quadrants, LCARS, animation)
 7. Project management is in `uui/uui-project-management/`
 
 ---
