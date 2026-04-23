@@ -1,6 +1,6 @@
 # Digital Optics Simulation Framework: Complete Phase 0.1
 
-**Date**: April 17, 2026  
+**Date**: April 17, 2026 (updated April 23, 2026)  
 **Status**: Phase 0.1 Complete ✅  
 **Next Phase**: 0.2 (LCARS Principle Extraction)
 
@@ -104,6 +104,31 @@ From interface comparison:
 2. Optical quality scores with interpretations
 3. Specific design recommendations
 4. Quantitative metrics with statistical analysis
+
+## Simulation Model: Observed Limitations and Planned Refinements
+
+### Granularity
+
+The current media maps use discrete uniform regions (each pixel is one of six fixed n values). The gradient-index ray tracing (`trace_ray_through_medium`) only produces deflection at thin boundary layers between regions, with zero gradient inside uniform areas. This limits the model's ability to differentiate between designs — the current clarity spread across four interface types is only 0.038 (0.748–0.785).
+
+**Planned refinements:**
+- Continuous n gradients within regions (e.g., density peaking at focal points, fading at edges)
+- Finer-grained media maps (higher resolution or smoothly varying n fields)
+- Multiple ray start points and angles to sample more of the map
+- These would allow more varied experimental control and produce more insightful differentiation between designs
+
+### Information-Type Weighting
+
+Currently, all rays experience the same refractive index regardless of information type. The aberration analysis already distinguishes functional, aesthetic, ethical, and temporal information — but the ray tracing does not.
+
+**Proposed extension:** Different information types could experience different effective n values in the same medium:
+- Functional information might pass through "text" regions easily (low n_effective) while finding "multimedia" regions dense
+- Ethical information might find all regions equally resistant (high n_effective everywhere)
+- This would mirror real anisotropic optics (e.g., birefringent crystals where n depends on polarization)
+
+**Impact on foundational laws:** This would NOT change Snell's Law of Digital Refraction, the Lensmaker's Equation, or Fermat's Principle. Those laws describe the relationship *given* n — they remain valid regardless of whether n is a scalar constant or a function of information type. What changes is the model's representation of n: from `n(position)` to `n(position, info_type)`. The foundational equations hold; the input parameterization becomes richer.
+
+This is analogous to how real optical physics handles anisotropic materials — Snell's Law still applies, but n becomes direction-dependent. Our `InterfaceMedium` class already has an `anisotropy` field for this purpose; information-type weighting would be a natural extension.
 
 ## Next Steps: Phase 0.2
 
