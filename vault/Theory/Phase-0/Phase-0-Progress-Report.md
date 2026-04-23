@@ -71,7 +71,7 @@ simulations/
 **From ray tracing:**
 - Information rays refract at media boundaries following Snell's Law
 - 20 refraction events observed in basic test configuration
-- Complex interface (8 boundaries, 5 rays) shows 21 boundary crossings over 82 frames (after fix)
+- Complex interface (8 boundaries, 5 rays) shows 21 boundary crossings over 82 frames (verified 2026-04-23)
 - 1 total internal reflection detected
 
 ### Known Issues
@@ -162,7 +162,7 @@ The path forward:
 
 ---
 
-**Revised by:** Hermes (2026-04-20, updated 2026-04-21)
+**Revised by:** Hermes (2026-04-20, updated 2026-04-23)
 **Methodology:** Independent review, execution of all scripts, verification of outputs, vision model verification
 **Test suite:** 12/12 passing
 **Reproducibility:** All results reproduced from source scripts

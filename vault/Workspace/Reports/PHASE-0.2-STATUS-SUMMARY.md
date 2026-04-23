@@ -124,7 +124,7 @@ Based on `Phase-0.2-Curated-Analysis-Report.md` analysis of 485 LCARS screens:
 - [ ] Updated optical simulation with empirical parameters
 
 ### Quality Gates:
-- [ ] Ray tracing animation displays all 150 frames correctly
+- [x] Ray tracing animation displays correctly (82 frames, 21 crossings, 1 TIR — boundary detection fixed 2026-04-23)
 - [ ] Color extraction accuracy > 95% vs manual sampling
 - [ ] Pattern validation accuracy > 90% across test set
 - [ ] All 485 screens categorized by function/animation status

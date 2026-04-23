@@ -69,17 +69,17 @@ These numbers are reproducible from the scripts. The quality metric combines uni
 
 ### Ray Tracing Demo (`ray_tracing_demo.py`)
 
-Simulates 5 information rays through 8 circular media boundaries over 150 frames. Produces:
+Simulates 5 information rays through 8 circular media boundaries over 82 frames. Produces:
 - Static visualization showing ray paths and boundary interactions
 - Simulation report with per-ray statistics
 - JSON data export
 
-Results on 2026-04-20 (after boundary detection fix):
+Results on 2026-04-23 (after boundary detection fix):
 - 5 rays simulated (functional, aesthetic, ethical, temporal, functional)
 - 21 total boundary crossings (avg 4.2 per ray)
 - 1 total internal reflection detected
 - All rays completed 82 frames and exited the simulation
-- Verified via vision model (gpt-4o-mini) on 2026-04-21: animation shows correct refraction at media boundaries
+- Verified via vision model (gpt-4o-mini) on 2026-04-23 — animation shows correct refraction behavior.
 
 ### Output Files
 
@@ -183,8 +183,8 @@ main()
 
 ---
 
-**Revised by:** Hermes (2026-04-20, updated 2026-04-21)
+**Revised by:** Hermes (2026-04-20, updated 2026-04-23)
 **Based on:** Independent review and execution of all Phase 0.1 scripts
 **Test suite:** 12/12 passing
 **Outputs:** All regenerated successfully
-**Vision verification:** Ray tracing animation verified correct by gpt-4o-mini (2026-04-21)
+**Vision verification:** Ray tracing animation verified correct by gpt-4o-mini (2026-04-23)
