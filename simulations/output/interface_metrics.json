@@ -5,17 +5,17 @@
       100,
       100
     ],
-    "mean_density": 1.731788511644178,
-    "std_density": 0.35155206982306403,
-    "min_density": 0.834458076347842,
-    "max_density": 2.790050906412094,
-    "uniformity_score": 0.7398901028880915,
-    "focal_area": 0.1773,
+    "mean_density": 1.7319068578213777,
+    "std_density": 0.3509722875987663,
+    "min_density": 0.7900457337889182,
+    "max_density": 2.814300147431818,
+    "uniformity_score": 0.7402076335536176,
+    "focal_area": 0.1792,
     "num_focal_regions": 0,
-    "avg_deflection": 0,
-    "rays_completed": 0,
-    "clarity_score": 1.0,
-    "quality_score": 0.8959560411552365
+    "avg_deflection": 0.3145996889399013,
+    "rays_completed": 10,
+    "clarity_score": 0.760687841639765,
+    "quality_score": 0.752495758405306
   },
   "Mobile-First Interface": {
     "name": "Mobile-First Interface",
@@ -30,10 +30,10 @@
     "uniformity_score": 0.8214925109383913,
     "focal_area": 0.1311,
     "num_focal_regions": 0,
-    "avg_deflection": 0,
-    "rays_completed": 0,
-    "clarity_score": 1.0,
-    "quality_score": 0.9285970043753565
+    "avg_deflection": 0.3083655376781327,
+    "rays_completed": 10,
+    "clarity_score": 0.7643123968051253,
+    "quality_score": 0.7871844424584318
   },
   "LCARS-Inspired Interface": {
     "name": "LCARS-Inspired Interface",
@@ -48,10 +48,10 @@
     "uniformity_score": 0.8046069837494876,
     "focal_area": 0.237,
     "num_focal_regions": 0,
-    "avg_deflection": 0,
-    "rays_completed": 0,
-    "clarity_score": 1.0,
-    "quality_score": 0.921842793499795
+    "avg_deflection": 0.27349003332251187,
+    "rays_completed": 10,
+    "clarity_score": 0.7852436798354978,
+    "quality_score": 0.7929890014010937
   },
   "Minimalist Interface": {
     "name": "Minimalist Interface",
@@ -66,9 +66,9 @@
     "uniformity_score": 0.8146618677226224,
     "focal_area": 0.0137,
     "num_focal_regions": 0,
-    "avg_deflection": 0,
-    "rays_completed": 0,
-    "clarity_score": 1.0,
-    "quality_score": 0.925864747089049
+    "avg_deflection": 0.33758030003570016,
+    "rays_completed": 10,
+    "clarity_score": 0.7476186663135737,
+    "quality_score": 0.7744359468771932
   }
 }

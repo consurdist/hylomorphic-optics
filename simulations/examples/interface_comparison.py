@@ -417,15 +417,20 @@ def main():
     insights = []
     for media, name, metrics in metrics_list:
         insight = f"{name}: "
-        if metrics['clarity_score'] > 0.7:
-            insight += "Excellent information flow clarity. "
-        elif metrics['clarity_score'] > 0.5:
-            insight += "Good information flow. "
+        clarity = metrics['clarity_score']
+        if clarity > 0.9:
+            insight += "Outstanding information flow clarity. "
+        elif clarity > 0.75:
+            insight += "Good information flow clarity. "
+        elif clarity > 0.5:
+            insight += "Moderate information flow. "
         else:
             insight += "Information flow could be improved. "
-        
-        if metrics['uniformity_score'] > 0.6:
+
+        if metrics['uniformity_score'] > 0.8:
             insight += "Well-balanced density distribution."
+        elif metrics['uniformity_score'] > 0.6:
+            insight += "Reasonably balanced density."
         else:
             insight += "Density varies significantly."
         

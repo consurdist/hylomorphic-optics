@@ -58,10 +58,10 @@ simulations/
 ### Key Findings
 
 **From interface comparison (4 designs):**
-- Mobile-First scores highest quality (0.929) — best uniformity
-- LCARS-Inspired has highest focal area (0.237) — best attention direction
-- Minimalist has highest clarity but lowest focal area (0.014)
-- Traditional Web scores lowest (0.896) — noisy right sidebar (ad-like regions)
+- LCARS-Inspired scores highest quality (0.793) — best clarity + strong uniformity
+- Mobile-First has best uniformity (0.821)
+- Minimalist has lowest clarity (0.748) — uniform density means no guiding structure
+- Traditional Web scores lowest (0.752) — noisy right sidebar (ad-like regions)
 
 **From aberration analysis:**
 - Coma is the dominant aberration across all information types
@@ -78,7 +78,7 @@ simulations/
 
 1. **~~Ray tracing boundary detection~~ — FIXED.** Crossing statistics now reliable (21 vs previous 719). Verified by vision model (gpt-4o-mini).
 
-2. **Clarity metric** doesn't differentiate between designs because `trace_ray_through_medium()` is called but not implemented on the simulator class.
+2. **~~Clarity metric~~ — FIXED.** Implemented `trace_ray_through_medium()` using gradient-index ray tracing. Clarity scores now differ between designs (LCARS 0.785, Mobile-First 0.764, Traditional 0.761, Minimalist 0.748).
 
 3. **No empirical validation** — refractive index values are chosen, not measured against user behavior.
 
@@ -148,7 +148,7 @@ Nock's simplicity (7 opcodes, no syntactic sugar) makes it an ideal substrate fo
 
 3. **~~Boundary detection issues~~ — FIXED.** Ray tracing now produces reliable crossing statistics (21 total vs previous 719). Verified by vision model.
 
-4. **Missing `trace_ray_through_medium`.** This function is called by the interface comparison but doesn't exist on the simulator class, causing silent failures in clarity calculations.
+4. **~~Missing `trace_ray_through_medium`~~ — FIXED.** Implemented as gradient-index ray tracing. Clarity scores now differentiate between designs.
 
 ### What This Means for the Project
 

@@ -58,14 +58,14 @@ Four interface designs evaluated and compared:
 
 | Design | Quality | Uniformity | Clarity | Density | Focal Area |
 |--------|---------|------------|---------|---------|------------|
-| Traditional Web | 0.896 | 0.740 | 1.000 | 1.733 | 0.178 |
-| Mobile-First | **0.929** | **0.821** | 1.000 | 1.638 | 0.131 |
-| LCARS-Inspired | 0.922 | 0.805 | 1.000 | **1.835** | **0.237** |
-| Minimalist | 0.926 | 0.815 | 1.000 | 1.260 | 0.014 |
+| Traditional Web | 0.752 | 0.740 | 0.761 | 1.732 | 0.179 |
+| Mobile-First | 0.787 | **0.821** | 0.764 | 1.638 | 0.131 |
+| LCARS-Inspired | **0.793** | 0.805 | **0.785** | **1.835** | **0.237** |
+| Minimalist | 0.774 | 0.815 | 0.748 | 1.260 | 0.014 |
 
 These numbers are reproducible from the scripts. The quality metric combines uniformity (40%) and clarity (60%).
 
-**Note on clarity scores:** All designs score 1.000 clarity because the ray tracing through the medium uses a simplified model that doesn't generate meaningful deflection. This metric needs refinement — see "Known Issues" below.
+**Note on clarity scores:** Clarity now differentiates between designs using gradient-index ray tracing. The `trace_ray_through_medium()` method propagates rays through the continuous refractive index field, measuring deflection. LCARS-Inspired has the highest clarity (0.785) — its focal regions create more structured information flow.
 
 ### Ray Tracing Demo (`ray_tracing_demo.py`)
 
@@ -100,13 +100,18 @@ The boundary crossing detection was firing repeatedly when a ray sat near a boun
 
 **Result:** 21 crossings (avg 4.2/ray) vs previous 719 (avg 143.8/ray). Verified via vision model (gpt-4o-mini) on 2026-04-21 — animation shows correct refraction behavior.
 
-### 2. Clarity Scores All 1.000
+### 2. ~~Clarity Scores All 1.000~~ — FIXED
 
-The `evaluate_design` function in `interface_comparison.py` traces rays through the medium using `trace_ray_through_medium()`, which is called but doesn't exist on the `DigitalOpticsSimulator` class. The exception is silently caught, producing zero deflection and therefore 1.000 clarity for all designs.
+Implemented `trace_ray_through_medium()` on the `DigitalOpticsSimulator` class. The method propagates rays through a continuous gradient-index medium using Fermat's principle — rays bend toward regions of higher n (greater cognitive resistance). Clarity scores now differ between designs:
 
-**Impact:** The clarity metric doesn't differentiate between designs. The quality scores are driven entirely by uniformity.
+| Design | Clarity |
+|--------|---------|
+| LCARS-Inspired | 0.785 |
+| Mobile-First | 0.764 |
+| Traditional Web | 0.761 |
+| Minimalist | 0.748 |
 
-**What's still valid:** The uniformity scores, focal area, and mean density are all calculated correctly from the media maps.
+LCARS-Inspired has the highest clarity — its focal regions create more structured information flow. Minimalist has the lowest — uniform density means no guiding structure for information propagation.
 
 ### 3. Zero Total Internal Reflections
 
@@ -171,7 +176,7 @@ main()
 ## Recommendations for Continuing
 
 1. **~~Fix boundary detection~~** — Done. Crossing statistics now reliable.
-2. **Implement `trace_ray_through_medium`** on the simulator class to enable meaningful clarity scores
+2. **~~Implement `trace_ray_through_medium`~~** — Done. Clarity scores now differentiate between designs.
 3. **Add reverse-direction boundaries** to test cases to exercise total internal reflection
 4. **Dimensional analysis** on all equations to verify physical consistency
 5. **Empirical calibration** of refractive indices through user studies (post-research phase)

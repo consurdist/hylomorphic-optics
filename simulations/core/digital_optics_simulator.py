@@ -387,6 +387,105 @@ class DigitalOpticsSimulator:
         
         return results
 
+    def trace_ray_through_medium(self,
+                                 media_map: np.ndarray,
+                                 start_pos: np.ndarray,
+                                 direction: np.ndarray,
+                                 steps: int = 50) -> np.ndarray:
+        """
+        Trace a ray through a continuous gradient-index medium.
+
+        Unlike simulate_ray_tracing (which handles discrete circular boundaries),
+        this method propagates a ray through a 2D refractive index field where n
+        varies continuously. The ray bends toward regions of higher n (greater
+        cognitive resistance) following Fermat's principle.
+
+        Parameters:
+        -----------
+        media_map : np.ndarray
+            2D array of refractive indices (float64)
+        start_pos : np.ndarray
+            [x, y] starting position in map coordinates
+        direction : np.ndarray
+            [dx, dy] initial direction vector (will be normalized)
+        steps : int
+            Number of propagation steps
+
+        Returns:
+        --------
+        path : np.ndarray or None
+            Nx2 array of positions, or None if ray exits the map immediately
+        """
+        # Pre-compute gradient of refractive index field
+        grad_y, grad_x = np.gradient(media_map)
+
+        # Normalize initial direction
+        dir_norm = np.linalg.norm(direction)
+        if dir_norm < 1e-10:
+            return None
+        d = direction / dir_norm
+
+        # Step size in map units (fraction of map dimensions)
+        step_size = max(media_map.shape[0], media_map.shape[1]) / steps / 2.0
+
+        pos = np.array(start_pos, dtype=float)
+        path = [pos.copy()]
+        height, width = media_map.shape
+
+        for _ in range(steps):
+            # Bounds check — stop if ray exits the map
+            px, py = pos[0], pos[1]
+            if px < 0 or px >= width - 1 or py < 0 or py >= height - 1:
+                break
+
+            # Bilinear interpolation indices
+            ix = int(px)
+            iy = int(py)
+            fx = px - ix
+            fy = py - iy
+
+            # Clamp to valid range
+            ix = min(ix, width - 2)
+            iy = min(iy, height - 2)
+
+            # Interpolate gradient at current position
+            gx = (1 - fx) * (1 - fy) * grad_x[iy, ix] + \
+                 fx * (1 - fy) * grad_x[iy, ix + 1] + \
+                 (1 - fx) * fy * grad_x[iy + 1, ix] + \
+                 fx * fy * grad_x[iy + 1, ix + 1]
+
+            gy = (1 - fx) * (1 - fy) * grad_y[iy, ix] + \
+                 fx * (1 - fy) * grad_y[iy, ix + 1] + \
+                 (1 - fx) * fy * grad_y[iy + 1, ix] + \
+                 fx * fy * grad_y[iy + 1, ix + 1]
+
+            grad_n = np.array([gx, gy])
+
+            # Component of gradient perpendicular to ray direction
+            # Ray bends toward higher n — adjust direction by perpendicular gradient
+            parallel = np.dot(grad_n, d) * d
+            perpendicular = grad_n - parallel
+
+            # Update direction: bend toward higher n
+            # Strength proportional to perpendicular gradient magnitude
+            bend_strength = 0.5  # Tuning parameter — controls how sharply rays bend
+            d = d + bend_strength * step_size * perpendicular
+
+            # Renormalize
+            d_norm = np.linalg.norm(d)
+            if d_norm < 1e-10:
+                break
+            d = d / d_norm
+
+            # Advance position
+            pos = pos + step_size * d
+            path.append(pos.copy())
+
+        if len(path) < 2:
+            return None
+
+        return np.array(path)
+
 
 def create_example_interface() -> np.ndarray:
     """
