@@ -1,8 +1,9 @@
 # Phase 0.2: LCARS Research Plan
 
-**Date:** 2026-04-17  
-**Status:** Phase 0.2 Initiated  
-**Previous Phase:** 0.1 Complete ✅
+**Date:** 2026-04-17 (revised 2026-04-23)
+**Status:** Phase 0.2 — In Progress
+**Previous Phase:** 0.1 Complete
+**Blocker:** High-resolution image acquisition
 
 ## Research Objectives
 
@@ -12,99 +13,92 @@ Extract implementable algorithms from Star Trek LCARS interface through three an
 2. **Phenomenological/Intentional**: LCARS as 'world' with appearance logic (Badiou)
 3. **Structural/Functional**: Quadrant algorithms, shared functions, dynamic behaviors
 
+## Current Dataset
+
+- **328** original screen images (lcars.org.uk, 72 DPI, 150-350px wide — inadequate for detailed analysis)
+- **157** upscaled images (RealESRGAN — source quality too poor for text readability)
+- **485** screens with metadata and analysis reports
+- **167** animated screens (GIFs)
+- Analysis reports: functional distribution, color palettes, complexity metrics, quadrant analysis
+
+**Key limitation:** Original images are 72 DPI thumbnails. Text is unreadable (2-3px per character), colors are unreliable due to JPEG compression at low resolution, and layout details are lost. This is the primary blocker for Phase 0.2 progress.
+
 ## Methodology
 
-### 1. Video Analysis Pipeline
-- **Source Material**: Star Trek: The Next Generation episodes (Seasons 3-7 preferred)
-- **Analysis Tools**: Video editing software, frame-by-frame examination
-- **Focus Areas**:
-  - Bridge operations (main tactical displays)
-  - Engineering console interactions
-  - Science station operations
-  - Emergency/red alert protocols
-  - Routine status monitoring
+### Phase A: Data Acquisition (CURRENT — BLOCKING)
 
-### 2. Analytical Framework
-**Three-Layer Analysis Matrix:**
+Acquire high-resolution source images to replace or augment the existing catalog.
 
-| Layer | Analytical Questions | Data Collection Methods |
-|-------|---------------------|-------------------------|
-| **Primordial** | What contrast extremes are used? Where are motion cues employed? Are there face-like/anthropomorphic patterns? | Frame analysis for luminance values, motion tracking, pattern detection |
-| **Phenomenological** | How does LCARS constitute a 'world'? What is the transcendental ordering? What are degrees of appearance for different elements? | Badiouian analysis, appearance intensity mapping, world-logic extraction |
-| **Structural** | How are quadrants organized? What algorithms govern shared functions? How do emergency protocols differ? | Spatial analysis, state transition mapping, functional clustering |
+**Candidate sources:**
+- **Blu-ray frame captures** — TNG remastered in HD (1080p). Capture frames from key LCARS scenes across TNG S3-7, DS9, VOY
+- **Ex Astris Scientia** (ex-astris-scientia.org) — LCARS screen caps, potentially higher quality than lcars.org.uk
+- **Memory Alpha / TrekCore** — fan sites with episode stills
+- **LCARS fan reconstruction projects** (e.g., LCARS 47) — vector recreations that provide ground-truth geometry
+- **AI upscaling from better source material** — the 157 existing upscaled images started from poor originals; better source material would produce usable results
 
-### 3. Dynamic Behavior Analysis
-**Animation Patterns to Document:**
-- Fade-in/fade-out timing
-- Color transition algorithms
-- Attention direction animations
-- State change visualizations
-- Emergency protocol sequences
+**Acceptance criteria for image quality:**
+- Minimum 720p resolution (1280x720) for full-screen captures
+- Text readable at native resolution (no upscaling required for basic legibility)
+- Colors representative of original broadcast (not degraded by multiple JPEG re-encodes)
+- Sufficient coverage: at least 50 high-quality screens spanning science, medical, engineering, tactical, navigation functions
 
-## Research Schedule
+### Phase B: Automated Analysis
 
-### Week 1: Foundation & Video Collection
-- **Days 1-2**: Compile LCARS reference video library
-- **Days 3-4**: Develop analysis tools and protocols
-- **Days 5-7**: Initial broad analysis of LCARS patterns
+Once adequate images are acquired, run systematic analysis across the full catalog.
 
-### Week 2: Deep Analysis
-- **Days 8-10**: Primordial trigger analysis (contrast, motion, patterns)
-- **Days 11-13**: Phenomenological deconstruction (Badiouian analysis)
-- **Days 14**: Structural algorithm extraction
+**1. Color Scheme Extraction**
+- Extract RGB values from high-quality screenshots
+- Map colors to functions and series
+- Validate departmental color coding consistency (gold/red/blue for command/ops/science)
+- Compare against existing color analysis data in `Analysis/Color/`
 
-### Week 3: Synthesis & Implementation
-- **Days 15-17**: Pattern library creation
-- **Days 18-20**: Algorithm implementation in simulation framework
-- **Days 21**: Validation and integration testing
+**2. Layout Pattern Analysis**
+- Analyze screen layouts (quadrant usage, edge framing, information density)
+- Document quadrant allocation patterns
+- Extract information hierarchy principles
+- Validate existing complexity metrics against higher-resolution data
 
-## Expected Deliverables
+**3. Animation Timing Analysis (167 animated screens)**
+- Extract frames from animated GIFs
+- Measure transition timing (fade, pulse, data flow)
+- Create animation timing database
+- Document dynamic behavior patterns
 
-### Documentation:
-1. `LCARS-Phenomenological-Analysis.md` - Badiouian appearance logic
-2. `LCARS-Pattern-Library.md` - Implementable algorithms and patterns
-3. `LCARS-Video-Reference.md` - Timestamped examples with analysis
-4. `LCARS-Dynamic-Behavior.md` - Animation and transition patterns
+**4. Functional Interface Analysis**
+- Science/medical interface patterns (most common cluster: 14 co-occurrences)
+- Engineering/operations control patterns (6 co-occurrences)
+- Tactical/security alert patterns
+- Compare functional clustering across series (TNG vs DS9 vs VOY)
 
-### Code Implementation:
-1. `simulations/lcars_analysis.py` - Analysis tools
-2. `simulations/lcars_patterns.py` - Extracted pattern implementations
-3. `simulations/lcars_dynamic_simulator.py` - Animation simulation
-4. Integration with existing digital optics simulator
+### Phase C: Deep Analysis (Three-Layer Framework)
 
-### Data Products:
-1. Video reference library (timestamped clips)
-2. Frame analysis database
-3. Pattern recognition training data
-4. Validation test suite
+Apply the three-layer analytical framework to a curated subset of ~50 high-quality screens.
 
-## Specific Research Questions
+**Primordial Layer:**
+- Luminance ratios for critical vs. normal elements
+- Motion patterns: animation directs attention vs. indicates state
+- Anthropomorphic cues: face-like patterns in AI/agent interfaces
+- Emergency triggers: red alert protocols and primordial activation
 
-### Primordial Layer:
-1. **Contrast Usage**: What luminance ratios are used for critical vs. normal elements?
-2. **Motion Patterns**: How does animation direct attention vs. indicate state?
-3. **Anthropomorphic Cues**: Are there face-like patterns for AI/agent interfaces?
-4. **Emergency Triggers**: How do red alert protocols use primordial triggers?
+**Phenomenological Layer:**
+- World constitution: what makes LCARS a coherent 'world' vs. just a UI
+- Transcendental ordering: element ranking by appearance intensity
+- Localization functions: spatial and functional element relationships
+- Atoms of appearance: minimal appearing units in LCARS
 
-### Phenomenological Layer:
-1. **World Constitution**: What makes LCARS a coherent 'world' vs. just a UI?
-2. **Transcendental Ordering**: How are elements ranked by appearance intensity?
-3. **Localization Functions**: How do elements relate spatially and functionally?
-4. **Atoms of Appearance**: What are the minimal appearing units in LCARS?
-
-### Structural Layer:
-1. **Quadrant Algorithms**: What determines quadrant allocation and organization?
-2. **Shared Functions**: How are interstitial elements handled?
-3. **Emergency/Deliberate Transitions**: How does significance reverse in crises?
-4. **Information Hierarchy**: What determines what appears where and when?
+**Structural Layer:**
+- Quadrant algorithms: allocation and organization logic
+- Shared functions: interstitial element handling
+- Emergency/deliberate transitions: significance reversal in crises
+- Information hierarchy: what determines placement and timing
 
 ## Integration with Hylomorphic Optics
 
-### Extended Framework Application:
-1. **Primordial factors** in refractive index calculations
-2. **Phenomenological intensity** in Snell's Law extensions
-3. **LCARS world logic** as case study for interface 'worlds'
-4. **Dynamic behaviors** as time-dependent optical properties
+### Framework Application:
+1. Primordial factors in refractive index calculations
+2. Phenomenological intensity in Snell's Law extensions
+3. LCARS world logic as case study for interface 'worlds'
+4. Dynamic behaviors as time-dependent optical properties
 
 ### Significance Inference Development:
 1. Test three-layer model on LCARS examples
@@ -112,48 +106,55 @@ Extract implementable algorithms from Star Trek LCARS interface through three an
 3. Create phenomenological appearance intensity metrics
 4. Build primordial trigger detection systems
 
+## Code Implementation
+
+Planned simulation modules:
+1. `simulations/examples/lcars_color_extractor.py` — Extract and validate color schemes
+2. `simulations/examples/lcars_layout_analyzer.py` — Quadrant and layout pattern analysis
+3. `simulations/examples/lcars_animation_analyzer.py` — GIF frame extraction and timing
+4. Integration with existing digital optics simulator for LCARS-inspired interface evaluation
+
+## Expected Deliverables
+
+### Documentation:
+1. `LCARS-Phenomenological-Analysis.md` — Badiouian appearance logic (exists, needs update with better data)
+2. `LCARS-Pattern-Library.md` — Implementable algorithms and patterns (exists, needs validation)
+3. `LCARS-Dynamic-Behavior.md` — Animation and transition patterns
+
+### Data Products:
+1. High-resolution image catalog (replacing/supplementing existing low-res set)
+2. Color scheme database (validated against high-quality sources)
+3. Animation timing database
+4. Layout pattern database with quadrant analysis
+
 ## Success Criteria
 
-### Phase 0.2 Completion Metrics:
-1. ✅ Minimum 50 timestamped LCARS examples analyzed
-2. ✅ Three-layer analysis completed for all major LCARS patterns
-3. ✅ Implementable algorithms extracted for quadrant organization
-4. ✅ Dynamic behavior patterns documented with timing data
-5. ✅ Integration with digital optics simulator demonstrated
-6. ✅ Validation through simulation of LCARS-inspired interfaces
-
-### Quality Standards:
-- **Reproducible**: Analysis methods clearly documented
-- **Implementable**: Patterns translated to working code
-- **Theoretically grounded**: Connected to Badiou, phenomenology, perception science
-- **Practically useful**: Applicable to real interface design problems
+- [ ] High-resolution image catalog acquired (min 50 screens at 720p+)
+- [ ] Color extraction accuracy > 95% vs manual sampling on high-res images
+- [ ] Layout pattern validation across 50+ screens
+- [ ] Animation timing database for all 167 animated screens
+- [ ] Three-layer analysis completed for curated subset (50 screens)
+- [ ] Implementable algorithms extracted for quadrant organization
+- [ ] Integration with digital optics simulator demonstrated
+- [ ] Updated optical simulation with empirical LCARS parameters
 
 ## Risks and Mitigations
 
 ### Technical Risks:
-1. **Video quality**: Use remastered Blu-ray versions for best clarity
-2. **Analysis complexity**: Start with clear, well-lit bridge scenes
-3. **Pattern ambiguity**: Focus on repeated, consistent patterns vs. one-off examples
+1. **Image availability** — high-res LCARS screenshots may be hard to source legally
+   - Mitigation: use Blu-ray captures (fair use for research), fan reconstructions, or commission manual recreation of key screens
+2. **Color accuracy** — different sources may have different color grading
+   - Mitigation: establish reference palette from multiple independent sources
+3. **Analysis complexity** — start with clear, well-lit bridge scenes before edge cases
 
 ### Methodological Risks:
-1. **Observer bias**: Use multiple analysis passes with different focuses
-2. **Over-interpretation**: Ground all analysis in observable visual patterns
-3. **Anachronism**: Remember LCARS was designed in 1980s, interpret accordingly
-
-### Implementation Risks:
-1. **Algorithm complexity**: Start with simplest patterns, build complexity gradually
-2. **Integration challenges**: Maintain compatibility with existing optical framework
-3. **Validation difficulty**: Use simulation outputs as primary validation method
-
-## Next Immediate Actions
-
-1. **Begin video collection** - Identify key TNG episodes with clear LCARS examples
-2. **Set up analysis environment** - Video editing tools, frame capture, data logging
-3. **Develop analysis protocols** - Standardized methods for three-layer analysis
-4. **Start with bridge scenes** - Most consistent LCARS implementation
+1. **Observer bias** — use multiple analysis passes with different focuses
+2. **Over-interpretation** — ground all analysis in observable visual patterns
+3. **Anachronism** — LCARS was designed in 1980s; interpret accordingly
 
 ---
 
-**Phase 0.2 Initiated:** 2026-04-17  
-**Target Completion:** 3 weeks from initiation  
-**Status:** Research Plan Established ✅
+**Phase 0.2 Initiated:** 2026-04-17
+**Revised:** 2026-04-23
+**Current blocker:** Image acquisition
+**Next action:** Source high-resolution LCARS screenshots
