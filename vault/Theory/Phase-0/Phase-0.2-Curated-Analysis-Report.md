@@ -1,31 +1,57 @@
 # Phase 0.2 Curated Analysis Report
 
-**Date:** 2026-04-17  
-**Project:** Hylomorphic Optics  
-**Phase:** 0.2 - LCARS Principle Extraction  
-**Analysis Method:** Empirical analysis of 485 curated LCARS screens
+**Date:** 2026-04-17 (revised 2026-04-24)
+**Project:** Hylomorphic Optics
+**Phase:** 0.2 - LCARS Principle Extraction
+**Analysis Method:** Empirical analysis of LCARS screens
 
 ## Executive Summary
 
-Curated analysis of 485 LCARS screens reveals critical patterns for Phase 0.2 work. Key findings: **34% of screens are animated**, providing valuable timing data, and **science/medical functions frequently co-occur**, suggesting shared interface patterns. The dataset shows strong representation across TNG, DS9, and VOY, enabling series evolution analysis.
+Phase 0.2 analysis has been regenerated on the high-resolution dataset (473 images at 1920p+). Previous analysis was conducted on low-resolution thumbnails (62-184px) from lcars.org.uk; the new dataset consists of HD frame captures directly from episode video. All empirical metrics have been updated.
 
 ## Dataset Overview
 
-### Composition
-- **Total screens analyzed:** 485
-- **Animated screens:** 167 (34.4%)
-- **Series distribution:**
-  - DS9: 144 screens (29.7%)
-  - TNG: 126 screens (26.0%) 
-  - VOY: 110 screens (22.7%)
-  - ENT: 28 screens (5.8%)
-  - Films: 25 screens (5.2%)
-  - Unknown: 52 screens (10.7%)
+### Image Dataset (Current)
+- **Total images:** 474 (473 analyzed, 1 corrupt)
+- **Categories:** screens (326), consoles (87), PADDs (44), MSD diagrams (9), other devices (7)
+- **Resolution:** 87% at 1920px+ wide, largest 4264x2856
+- **Source:** Direct HD frame captures from Star Trek episodes
 
-### Device Categories
-- **Screens:** 316 (65.2%) - Main displays, monitors
-- **Devices:** 148 (30.5%) - Handhelds, tricorders, padds
-- **Consoles:** 21 (4.3%) - Bridge/operations consoles
+### Metadata Dataset (from earlier analysis)
+- **Total screens cataloged:** 485
+- **Animated screens:** 167 (34.4%)
+- **Series distribution:** DS9 (144), TNG (126), VOY (110), ENT (28), Films (25), Unknown (52)
+
+## HD Dataset Empirical Results (2026-04-24)
+
+Analysis of 473 HD images using complexity, edge density, and quadrant metrics.
+
+### Complexity Analysis
+- **Overall complexity (brightness std):** 0.289 (range 0.134-0.420)
+- **Overall brightness:** 0.223 (dark — consistent with LCARS black backgrounds)
+- **Edge density:** 0.092 (9.2% of pixels are high-gradient boundaries)
+- **Quadrant brightness variance:** 0.002905 (very uniform layout balance)
+
+### By Category
+| Category | n | Complexity | Brightness | Edge Density |
+|----------|---|-----------|------------|-------------|
+| screens | 326 | 0.287 | 0.203 | 0.097 |
+| consoles | 87 | 0.310 | 0.263 | 0.086 |
+| PADDs | 44 | 0.275 | 0.298 | 0.068 |
+| MSD diagrams | 9 | 0.240 | 0.176 | 0.124 |
+| other devices | 7 | 0.297 | 0.244 | 0.082 |
+
+### Key Observations
+- Screens are darkest (0.203) — sparse colored elements on black backgrounds
+- PADDs are brightest (0.298) — more text/data fills the display
+- MSD diagrams have highest edge density (0.124) — detailed schematics with many lines
+- PADDs have lowest edge density (0.068) — simpler, text-heavy layouts
+- LCARS design language produces consistent complexity across categories (0.24-0.31)
+- Quadrant variance is very low (0.003) — layouts are deliberately balanced
+
+**Data files:**
+- `Analysis/Complexity/complexity_analysis/complexity_analysis_full_20260424_130657.json`
+- `Analysis/Quadrants/quadrant_analysis/quadrant_analysis_full_20260424_130657.json`
 
 ## Key Pattern Discoveries
 

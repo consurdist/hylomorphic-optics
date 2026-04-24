@@ -1,0 +1,27 @@
+{
+  "overall": {
+    "aqv": 0.002905
+  },
+  "by_cat": {
+    "devices/consoles": {
+      "n": 87,
+      "aqv": 0.002427
+    },
+    "screens": {
+      "n": 326,
+      "aqv": 0.003108
+    },
+    "msd": {
+      "n": 9,
+      "aqv": 0.001015
+    },
+    "devices/others": {
+      "n": 7,
+      "aqv": 0.003009
+    },
+    "devices/padds": {
+      "n": 44,
+      "aqv": 0.002711
+    }
+  }
+}

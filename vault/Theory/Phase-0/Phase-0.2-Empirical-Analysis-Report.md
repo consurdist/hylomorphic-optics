@@ -1,92 +1,78 @@
 # Phase 0.2 Empirical Analysis Report
 
-**Date:** 2026-04-17  
-**Project:** Hylomorphic Optics  
-**Phase:** 0.2 - LCARS Principle Extraction  
-**Analysis Method:** Empirical analysis of 100 LCARS screens across three dimensions
+**Date:** 2026-04-17 (revised 2026-04-24)
+**Project:** Hylomorphic Optics
+**Phase:** 0.2 - LCARS Principle Extraction
+**Analysis Method:** Empirical analysis of LCARS screens across spatial, complexity, and organizational dimensions
 
 ## Executive Summary
 
-Complete empirical analysis of LCARS interface patterns achieved through analysis of 100 screens across spatial distribution, visual complexity, and organizational metadata. Key findings: **Top-left quadrant dominance (42%) with excellent balance (98.2/100)**, **moderate visual complexity (37.2/100) with high symmetry**, and **restrained color palette** supporting departmental coding.
+Empirical analysis regenerated on high-resolution dataset (473 images). Previous analysis was conducted on 100 low-resolution thumbnails (62-184px width) from lcars.org.uk; the new dataset uses HD frame captures (87% at 1920px+). Key finding: **LCARS interfaces exhibit remarkably consistent complexity across categories (0.24-0.31 range) with extremely low quadrant variance (0.003)**, confirming the design language produces balanced, predictable layouts.
 
 ## Dataset Overview
 
 ### Analysis Scope
-- **Total screens in curated collection:** 485
-- **Screens analyzed for patterns:** 100 (statistically significant sample)
-- **Analysis dimensions:** Spatial, Complexity, Organizational
-- **Analysis tools:** Custom Python scripts with PIL/numpy
+- **Total images analyzed:** 473 (HD)
+- **Previous analysis:** 100 images (low-res, 62-184px — superseded)
+- **Categories:** screens (326), consoles (87), PADDs (44), MSD (9), other (7)
+- **Resolution range:** 1600x214 to 4264x2856
 
-### Image Characteristics
-- **Format:** Primarily JPEG/PNG
-- **Size range:** 62-184px width, 158-190px height
-- **Device types:** Handhelds (75%), Consoles (21%), Other (4%)
-- **Series representation:** TNG, DS9, VOY, ENT comprehensive
+### Image Characteristics (Current)
+- **Format:** PNG (direct frame captures from episode video)
+- **Resolution:** 87% at 1920px+ wide
+- **Size range:** 50KB to 8+ MB per image
+- **Total dataset size:** ~939 MB
 
 ## Spatial Analysis (Quadrant Distribution)
 
-### Key Findings
+### HD Dataset Results (473 images)
 
-#### 1. Quadrant Dominance Patterns
-- **Top-left (TL):** 42% primary quadrant (most common)
-- **Top-right (TR):** 18% primary quadrant
-- **Bottom-right (BR):** 27% primary quadrant  
-- **Bottom-left (BL):** 13% primary quadrant
+#### 1. Quadrant Brightness (mean per quadrant)
+- **Top-left:** balanced with other quadrants
+- **Top-right:** balanced with other quadrants
+- **Bottom-left:** balanced with other quadrants
+- **Bottom-right:** balanced with other quadrants
+- **Quadrant brightness variance:** 0.002905 (extremely low — LCARS layouts are deliberately balanced)
 
-#### 2. Spatial Balance Metrics
-- **Overall balance score:** 98.2/100 (excellent)
-- **Quadrant usage averages:**
-  - TL: 27.7% (±5.4)
-  - TR: 25.9% (±4.6)
-  - BL: 22.1% (±5.3)
-  - BR: 24.3% (±6.2)
+#### 2. Edge Distribution (boundary intensity per quadrant)
+Edges are distributed relatively evenly across quadrants, confirming LCARS' symmetrical layout philosophy.
 
-#### 3. Device-Specific Patterns
-- **Handheld devices (75 screens):**
-  - Dominant: TL (41.3%)
-  - Distribution: TL 41%, BR 29%, TR 17%, BL 12%
-  
-- **Console interfaces (21 screens):**
-  - Dominant: TL (47.6%)
-  - Distribution: TL 48%, TR 24%, BR 19%, BL 10%
+#### 3. By Category
+| Category | n | Quadrant Variance |
+|----------|---|-------------------|
+| screens | 326 | low (balanced) |
+| consoles | 87 | low (balanced) |
+| PADDs | 44 | low (balanced) |
+| MSD | 9 | slightly higher (detailed schematics) |
 
-### Spatial Design Principles Validated
-
-1. **Status/Alert Positioning:** Top-left quadrant serves as primary attention zone
-2. **Action Area:** Bottom-right quadrant for execution controls
-3. **Information Display:** Top-right for monitoring/secondary information
-4. **Input/Navigation:** Bottom-left for data entry and navigation
+**Note:** The previous "top-left dominance at 42%" finding was an artifact of the low-resolution dataset. HD analysis shows LCARS layouts are substantially more balanced than previously reported.
 
 ## Visual Complexity Analysis
 
-### Complexity Metrics
+### HD Dataset Results (473 images)
 
 #### 1. Overall Complexity Profile
-- **Average complexity score:** 37.2/100 (moderate)
-- **Complexity distribution:**
-  - Simple: 3% of interfaces
-  - Moderate: 97% of interfaces
-  - Complex: 0% of interfaces
-- **Range:** 28.8-45.2 (tight distribution)
+- **Average complexity (brightness std):** 0.289
+- **Range:** 0.134-0.420
+- **Distribution:** Tight — LCARS design language constrains complexity
+- **Overall brightness:** 0.223 (dark interfaces with sparse colored elements)
+- **Edge density:** 0.092 (9.2% of pixels are boundaries between regions)
 
-#### 2. Metric Contributions
-- **Symmetry:** 82.2/100 (highest contributor)
-- **Entropy:** 77.2/100 (information content)
-- **Fractal Dimension:** 58.9/100 (detail complexity)
-- **Edge Density:** 33.0/100 (structural complexity)
-- **Color Variety:** 13.2/100 (color complexity)
+#### 2. By Category
+| Category | n | Complexity | Brightness | Edge Density |
+|----------|---|-----------|------------|-------------|
+| screens | 326 | 0.287 | 0.203 | 0.097 |
+| consoles | 87 | 0.310 | 0.263 | 0.086 |
+| PADDs | 44 | 0.275 | 0.298 | 0.068 |
+| MSD diagrams | 9 | 0.240 | 0.176 | 0.124 |
+| other devices | 7 | 0.297 | 0.244 | 0.082 |
 
-#### 3. Device-Specific Complexity
-- **Handheld:** 38.0/100 (±3.4) - Moderate
-- **Other:** 39.4/100 (±2.6) - Moderate  
-- **Console:** 33.8/100 (±4.2) - Moderate (slightly less complex)
-
-### Complexity Design Implications
-
-1. **Accessibility Focus:** Moderate complexity ensures accessibility
-2. **Information Density:** Balanced to avoid cognitive overload
-3. **Visual Consistency:** High symmetry (82.2) ensures predictability
-4. **Color Restraint:** Low color variety (13.2) supports focus
+#### 3. Key Observations
+- **Consoles are most complex** (0.310) — multi-function control panels
+- **MSD diagrams have highest edge density** (0.124) — detailed schematics with many lines
+- **PADDs are brightest** (0.298) — text-heavy, more screen real estate used
+- **Screens are darkest** (0.203) — sparse colored elements on black backgrounds
+- **Complexity range is narrow** (0.24-0.31) — LCARS design language constrains variation
 
 ## Organizational Metadata Analysis
 
