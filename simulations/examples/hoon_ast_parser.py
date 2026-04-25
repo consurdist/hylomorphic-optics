@@ -74,6 +74,14 @@ class HoonFileAST:
     comments: int = 0
     blank_lines: int = 0
     code_lines: int = 0
+    
+    # UI-specific features
+    sail_blocks: int = 0  # %h (static HTML) Sail constructs
+    sail_elements: int = 0  # individual Sail HTML elements (div, p, etc.)
+    has_eyre_binding: bool = False  # serves HTTP
+    has_json_response: bool = False  # returns JSON
+    has_html_response: bool = False  # returns HTML
+    http_handlers: int = 0  # number of HTTP request handlers
 
 
 # Standard Gall agent arm names (empirically from LCARS/Urbit analysis)
@@ -162,6 +170,9 @@ class HoonParser:
         # Post-process: set arm positions within cores
         self._assign_arm_positions(ast)
         
+        # Post-process: detect Sail UI blocks and HTTP handlers
+        self._detect_ui_patterns(ast, lines)
+        
         return ast
     
     def _parse_import(self, line: str, line_num: int) -> Optional[HoonImport]:
@@ -203,22 +214,18 @@ class HoonParser:
         if match:
             name = match.group(1)
             
-            # Check if next lines have |= (gate) or ^- (type annotation)
-            has_gate = False
-            has_type = False
-            gate_arity = 0
             is_standard = name in STANDARD_AGENT_ARMS
             
             return HoonArm(
                 name=name,
                 line_number=line_num,
-                position_in_core=0,  # assigned later
-                total_arms_in_core=0,  # assigned later
+                position_in_core=0,
+                total_arms_in_core=0,
                 nesting_depth=self.current_nesting,
-                has_type_annotation=has_type,
-                has_gate=has_gate,
+                has_type_annotation=False,
+                has_gate=False,
                 is_standard_agent_arm=is_standard,
-                gate_arity=gate_arity,
+                gate_arity=0,
                 core_type=self.core_stack[-1].core_type if self.core_stack else 'unknown',
             )
         return None
@@ -258,7 +265,6 @@ class HoonParser:
     
     def _assign_arm_positions(self, ast: HoonFileAST):
         """Assign arm positions within their parent cores."""
-        # Group arms by core
         core_arms: Dict[int, List[HoonArm]] = {}
         for arm in ast.arms:
             depth = arm.nesting_depth
@@ -266,13 +272,48 @@ class HoonParser:
                 core_arms[depth] = []
             core_arms[depth].append(arm)
         
-        # Assign positions
         for depth, arms in core_arms.items():
             total = len(arms)
             for pos, arm in enumerate(arms):
                 arm.position_in_core = pos
                 arm.total_arms_in_core = total
     
+    def _detect_ui_patterns(self, ast: HoonFileAST, lines: List[str]):
+        """Detect Sail templates, HTTP handlers, and UI-related patterns."""
+        sail_elements = {'div', 'p', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6',
+                        'span', 'a', 'img', 'ul', 'ol', 'li', 'table', 'tr', 'td',
+                        'form', 'input', 'button', 'select', 'option', 'textarea',
+                        'header', 'footer', 'nav', 'main', 'section', 'article',
+                        'pre', 'code', 'blockquote', 'br', 'hr'}
+        
+        in_sail = False
+        sail_depth = 0
+        
+        for line in lines:
+            stripped = line.strip()
+            
+            # Sail blocks: ;div, ;p, etc. (Hoon's Sail HTML syntax)
+            sail_match = re.match(r'^;(\w+)', stripped)
+            if sail_match:
+                tag = sail_match.group(1).lower()
+                if tag in sail_elements:
+                    ast.sail_elements += 1
+                    if not in_sail:
+                        ast.sail_blocks += 1
+                        in_sail = True
+            
+            # HTTP/Eyre patterns
+            if '%eyre' in stripped or 'eyre' in stripped.lower():
+                if 'connect' in stripped or 'bind' in stripped:
+                    ast.has_eyre_binding = True
+                    ast.http_handlers += 1
+            
+            if 'give-simple-payload' in stripped or 'manx' in stripped:
+                ast.has_html_response = True
+            
+            if 'en:json:html' in stripped or 'application/json' in stripped:
+                ast.has_json_response = True
+
     def compute_significance_vector(self, ast: HoonFileAST) -> Dict:
         """Compute structural significance features for the file."""
         if not ast.arms:
@@ -295,6 +336,12 @@ class HoonParser:
                 'arm_names': [],
                 'type_names': [t.name for t in ast.types],
                 'type_kinds': dict(Counter(t.type_kind for t in ast.types)),
+                'sail_blocks': ast.sail_blocks,
+                'sail_elements': ast.sail_elements,
+                'has_ui': ast.sail_elements > 0 or ast.has_html_response,
+                'has_eyre_binding': ast.has_eyre_binding,
+                'has_json_response': ast.has_json_response,
+                'http_handlers': ast.http_handlers,
             }
         
         total_arms = len(ast.arms)
@@ -346,6 +393,14 @@ class HoonParser:
             'arm_names': [a.name for a in ast.arms],
             'type_names': [t.name for t in ast.types],
             'type_kinds': dict(Counter(t.type_kind for t in ast.types)),
+            
+            # UI features
+            'sail_blocks': ast.sail_blocks,
+            'sail_elements': ast.sail_elements,
+            'has_ui': ast.sail_elements > 0 or ast.has_html_response,
+            'has_eyre_binding': ast.has_eyre_binding,
+            'has_json_response': ast.has_json_response,
+            'http_handlers': ast.http_handlers,
         }
     
     def map_to_optical_parameters(self, features: Dict) -> Dict:
