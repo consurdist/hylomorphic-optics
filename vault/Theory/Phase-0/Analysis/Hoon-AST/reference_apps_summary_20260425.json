@@ -1,0 +1,74 @@
+{
+  "Board": {
+    "total_files": 48,
+    "files_with_arms": 41,
+    "ui_apps": 1,
+    "avg_n": 1.413,
+    "avg_c": 0.616,
+    "total_arms": 599
+  },
+  "albums": {
+    "total_files": 35,
+    "files_with_arms": 28,
+    "ui_apps": 1,
+    "avg_n": 1.458,
+    "avg_c": 0.711,
+    "total_arms": 321
+  },
+  "astrolabe": {
+    "total_files": 11,
+    "files_with_arms": 11,
+    "ui_apps": 0,
+    "avg_n": 1.511,
+    "avg_c": 0.711,
+    "total_arms": 137
+  },
+  "blog": {
+    "total_files": 34,
+    "files_with_arms": 27,
+    "ui_apps": 1,
+    "avg_n": 1.47,
+    "avg_c": 0.775,
+    "total_arms": 325
+  },
+  "fund": {
+    "total_files": 74,
+    "files_with_arms": 61,
+    "ui_apps": 1,
+    "avg_n": 1.519,
+    "avg_c": 0.687,
+    "total_arms": 795
+  },
+  "gora": {
+    "total_files": 138,
+    "files_with_arms": 114,
+    "ui_apps": 2,
+    "avg_n": 1.471,
+    "avg_c": 0.716,
+    "total_arms": 1212
+  },
+  "hits": {
+    "total_files": 26,
+    "files_with_arms": 22,
+    "ui_apps": 0,
+    "avg_n": 1.452,
+    "avg_c": 0.717,
+    "total_arms": 208
+  },
+  "radio": {
+    "total_files": 17,
+    "files_with_arms": 9,
+    "ui_apps": 0,
+    "avg_n": 1.506,
+    "avg_c": 0.734,
+    "total_arms": 117
+  },
+  "suite": {
+    "total_files": 146,
+    "files_with_arms": 129,
+    "ui_apps": 24,
+    "avg_n": 1.465,
+    "avg_c": 0.707,
+    "total_arms": 1729
+  }
+}
