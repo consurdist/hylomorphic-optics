@@ -127,27 +127,21 @@ Running ship ~hopweb on localhost:8082 with MCP server (19 tools) gives us:
 - Refractive index formula: n = 1.0 + nesting*0.15 + type_complexity*0.1 + imports*0.05 + density*0.2
 - Initial results align with LCARS range (text n=1.33 to multimedia n=1.8)
 
-### Phase B: Nock Opcode Analysis
+### Phase B: Nock Opcode Analysis — COMPLETE
 
-**B1. Nock Semantics Mapping**
-- Map each of the 7 Nock opcodes to a "primordial significance" level:
-  - `0` (axis): structural navigation — high significance
-  - `1` (literal): data — context-dependent
-  - `2` (evaluate): computation — high significance
-  - `3` (cell): structure — medium significance
-  - `4` (increment): arithmetic — low significance
-  - `5` (equality): comparison — medium significance
-  - `6` (if-then-else): branching — high significance
-  - `7` (compose): sequencing — medium significance
-  - `8` (push): binding — context-dependent
-  - `9` (call): invocation — high significance
-  - `10` (hint): annotation — metadata significance
-  - `11` (edit): modification — medium significance
+**B1. Nock Semantics Mapping — COMPLETE**
+- Mapped Hoon AST constructs to all 12 Nock opcodes (0-11)
+- Heuristic profile generator: hoon_ast_features → predicted opcode distribution
+- Primordial significance levels assigned (0.15–0.95 range)
+- 808 files profiled across 14 codebases
 
-**B2. Nock-to-UI Mapping**
-- Test whether opcode frequency/profile predicts UI characteristics
-- E.g., programs with high `6` (branching) might need more conditional display regions
-- Programs with high `9` (call) might need more modular/pane-based layouts
+**B2. Nock-to-UI Mapping — COMPLETE**
+- Top 5 opcodes: compose (19%), call (13.9%), axis (13.2%), push (13.2%), evaluate (11.6%)
+- KEY FINDING: UI files have 32.1% compose vs 16.4% non-UI (+15.7% delta)
+- Composition is the strongest predictor of UI presence
+- Nock and AST refractive indices are orthogonal (correlation 0.001)
+- Output: `Analysis/Hoon-AST/nock_opcode_analysis_20260425.json`
+- Report: `Phase-0.3-Nock-Analysis-Report.md`
 
 ### Phase C: Integration Testing
 
