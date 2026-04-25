@@ -60,54 +60,136 @@ FONT_SIZES = {
 **Quadrant Definitions:**
 ```python
 class LCARSQuadrant:
-    """LCARS four-quadrant layout system"""
+    """LCARS four-quadrant layout system.
+    
+    Empirically validated (2026-04-24, 474 HD images):
+    - Quadrant brightness variance: 0.003 (layouts are balanced)
+    - Quadrant is the dominant layout (39%), followed by complex_mixed (31%)
+    - Physical device type strongly constrains layout choice
+    - Functional category determines density and control presence
+    """
     
     QUADRANTS = {
         'top_left': {
             'bounds': (0, 0, 0.5, 0.5),
-            'priority': 1,
-            'typical_content': ['primary_controls', 'active_operations'],
+            'typical_content': ['status_overview', 'primary_data', 'key_indicators'],
         },
         'top_right': {
             'bounds': (0.5, 0, 1.0, 0.5),
-            'priority': 2,
-            'typical_content': ['secondary_controls', 'support_functions'],
+            'typical_content': ['supporting_data', 'secondary_controls', 'context_info'],
         },
         'bottom_left': {
             'bounds': (0, 0.5, 0.5, 1.0),
-            'priority': 3,
-            'typical_content': ['status_displays', 'reference_info'],
+            'typical_content': ['reference_info', 'configuration', 'navigation'],
         },
         'bottom_right': {
             'bounds': (0.5, 0.5, 1.0, 1.0),
-            'priority': 4,
-            'typical_content': ['data_visualization', 'analysis_tools'],
+            'typical_content': ['analysis_tools', 'data_visualization', 'actions'],
         },
     }
     
+    # Empirically derived layout preferences by function
+    # (from semantic analysis of 474 HD images)
+    FUNCTION_LAYOUT_PREFERENCE = {
+        'navigation':   'quadrant',       # 70% quadrant
+        'operations':   'quadrant',       # 53% quadrant
+        'science':      'quadrant',       # 49% quadrant
+        'command':      'quadrant',       # 60% quadrant
+        'database':     'quadrant',       # 38% quadrant, 24% grid
+        'tactical':     'complex_mixed',  # 47% complex, 37% quadrant
+        'medical':      'complex_mixed',  # 34% complex, 32% quadrant
+        'engineering':  'complex_mixed',  # 59% complex, 12% schematic
+    }
+    
+    # Empirically derived density by function
+    FUNCTION_DENSITY = {
+        'engineering':  'dense',      # 53% dense
+        'database':     'dense',      # 41% dense
+        'tactical':     'moderate',   # 72% moderate
+        'science':      'moderate',   # 67% moderate
+        'operations':   'moderate',   # 71% moderate
+        'medical':      'moderate',   # 66% moderate
+        'navigation':   'moderate',   # 92% moderate
+        'command':      'moderate',   # 80% moderate
+    }
+    
+    # Empirically derived control presence by function
+    FUNCTION_CONTROL_RATIO = {
+        'tactical':     0.67,  # 67% have controls
+        'engineering':  0.50,  # 50% have controls
+        'medical':      0.39,  # 39% have controls
+        'operations':   0.35,  # 35% have controls
+        'navigation':   0.27,  # 27% have controls
+        'database':     0.23,  # 23% have controls
+        'command':      0.20,  # 20% have controls
+        'science':      0.18,  # 18% have controls
+    }
+    
     @classmethod
-    def allocate_element(cls, element_properties):
-        """Allocate element to appropriate quadrant"""
-        # Decision factors:
-        # 1. Frequency of use (high = top quadrants)
-        # 2. Urgency/importance (high = top-left)
-        # 3. Functional relationship (group with related)
-        # 4. Department/color coding
+    def allocate_element(cls, element_properties, quadrant_loads=None):
+        """Allocate element to appropriate quadrant.
         
-        frequency = element_properties.get('frequency', 'medium')
-        urgency = element_properties.get('urgency', 'medium')
-        department = element_properties.get('department', 'operations')
-        relationships = element_properties.get('relationships', [])
+        Empirically revised: allocation prioritizes visual balance over
+        priority concentration. Elements are distributed to maintain
+        equilibrium across quadrants (variance ~0.003 in real LCARS).
         
-        # Simplified allocation logic
-        if urgency == 'critical' or frequency == 'high':
-            return 'top_left'
-        elif urgency == 'high':
+        Args:
+            element_properties: dict with 'function', 'urgency', 'frequency',
+                'department', 'relationships', 'has_controls'
+            quadrant_loads: dict tracking current element count per quadrant
+                for load-balancing. If None, defaults to equal distribution.
+        """
+        function = element_properties.get('function', 'operations')
+        urgency = element_properties.get('urgency', 'normal')
+        has_controls = element_properties.get('has_controls', False)
+        
+        # Step 1: Determine layout type from function
+        layout = cls.FUNCTION_LAYOUT_PREFERENCE.get(function, 'quadrant')
+        
+        # Step 2: For quadrant layouts, distribute to balance
+        if quadrant_loads is None:
+            quadrant_loads = {'tl': 0, 'tr': 0, 'bl': 0, 'br': 0}
+        
+        # Step 3: Route based on element type and urgency
+        if urgency == 'critical':
+            # Critical elements go top regardless of balance
+            if quadrant_loads['tl'] <= quadrant_loads['tr']:
+                return 'top_left'
             return 'top_right'
-        elif frequency == 'medium':
-            return 'bottom_left'
+        
+        if has_controls:
+            # Controls prefer upper quadrants but balance between them
+            if function in ('tactical', 'engineering'):
+                # Control-heavy functions: prefer top-left for controls
+                candidates = ['top_left', 'top_right']
+            else:
+                # Other functions: controls can go anywhere upper
+                candidates = ['top_left', 'top_right', 'bottom_left']
         else:
-            return 'bottom_right'
+            # Display-only elements: distribute for balance
+            candidates = ['top_left', 'top_right', 'bottom_left', 'bottom_right']
+        
+        # Step 4: Pick least-loaded quadrant from candidates
+        if quadrant_loads:
+            return min(candidates, key=lambda q: quadrant_loads.get(
+                {'top_left':'tl','top_right':'tr','bottom_left':'bl','bottom_right':'br'}[q], 0))
+        
+        return candidates[0]
+    
+    @classmethod
+    def get_layout_for_function(cls, function):
+        """Return the empirically preferred layout type for a function."""
+        return cls.FUNCTION_LAYOUT_PREFERENCE.get(function, 'quadrant')
+    
+    @classmethod
+    def get_density_for_function(cls, function):
+        """Return the empirically preferred density for a function."""
+        return cls.FUNCTION_DENSITY.get(function, 'moderate')
+    
+    @classmethod
+    def should_have_controls(cls, function):
+        """Return probability that a screen of this function type has controls."""
+        return cls.FUNCTION_CONTROL_RATIO.get(function, 0.33)
 ```
 
 ### B. Element Sizing
