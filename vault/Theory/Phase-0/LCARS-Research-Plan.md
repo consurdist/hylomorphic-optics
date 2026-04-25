@@ -42,33 +42,29 @@ Acquire high-resolution source images to replace or augment the existing catalog
 - Colors representative of original broadcast (not degraded by multiple JPEG re-encodes)
 - Sufficient coverage: at least 50 high-quality screens spanning science, medical, engineering, tactical, navigation functions
 
-### Phase B: Automated Analysis
+### Phase B: Automated Analysis (IN PROGRESS)
 
-Once adequate images are acquired, run systematic analysis across the full catalog.
+**B1. Complexity & Quadrant Analysis — COMPLETE**
+- 473 images analyzed (2026-04-24)
+- Complexity, edge density, quadrant variance metrics generated
+- Output: `Analysis/Complexity/`, `Analysis/Quadrants/`
 
-**1. Color Scheme Extraction**
-- Extract RGB values from high-quality screenshots
-- Map colors to functions and series
-- Validate departmental color coding consistency (gold/red/blue for command/ops/science)
-- Compare against existing color analysis data in `Analysis/Color/`
+**B2. Semantic Analysis — CURRENT**
+Use vision AI (gpt-4o-mini) to create a semantic metadata layer over pixel-level analysis. Each image receives structured categorization: functional type, dominant colors, layout structure, alert status, text content.
 
-**2. Layout Pattern Analysis**
-- Analyze screen layouts (quadrant usage, edge framing, information density)
-- Document quadrant allocation patterns
-- Extract information hierarchy principles
-- Validate existing complexity metrics against higher-resolution data
+Category-aware prompting:
+- **Screens** (326): Main displays, fixed installations. Prompt emphasizes information hierarchy, quadrant function, alert status.
+- **Consoles** (87): Large fixed panels (helm, tactical, engineering). Prompt accounts for multi-function integration, physical station context, control layouts.
+- **PADDs** (44): Portable devices. Prompt accounts for small form factor, simplified layouts, data-focused vs. control-focused.
+- **MSD** (9): Technical schematics. Prompt focuses on subsystem identification, spatial orientation, engineering detail.
+- **Other devices** (7): Handhelds (tricorders, scanners). Prompt accounts for specialized function, compact display.
 
-**3. Animation Timing Analysis (167 animated screens)**
-- Extract frames from animated GIFs
-- Measure transition timing (fade, pulse, data flow)
-- Create animation timing database
-- Document dynamic behavior patterns
+Cost estimate: ~$0.01-0.02/image × 473 = ~$5-10.
 
-**4. Functional Interface Analysis**
-- Science/medical interface patterns (most common cluster: 14 co-occurrences)
-- Engineering/operations control patterns (6 co-occurrences)
-- Tactical/security alert patterns
-- Compare functional clustering across series (TNG vs DS9 vs VOY)
+**B3. Color Scheme Extraction — PENDING**
+Extract actual hex color values from HD images, validate against prescribed LCARS palette in Pattern Library.
+
+**B4. Animation Timing Analysis — PENDING** (167 animated screens)
 
 ### Phase C: Deep Analysis (Three-Layer Framework)
 
