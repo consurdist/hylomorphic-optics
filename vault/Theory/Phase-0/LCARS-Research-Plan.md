@@ -13,13 +13,11 @@ Extract implementable algorithms from Star Trek LCARS interface through three an
 
 ## Current Dataset
 
-- **328** original screen images (lcars.org.uk, 72 DPI, 150-350px wide — inadequate for detailed analysis)
-- **157** upscaled images (RealESRGAN — source quality too poor for text readability)
+- **474** HD images (user-curated from episode video, 87% at 1920p+, ~939 MB)
+- **326** screens, **88** consoles, **44** PADDs, **9** MSD diagrams, **7** other devices
+- **167** animated screens (GIFs, timing analysis pending)
 - **485** screens with metadata and analysis reports
-- **167** animated screens (GIFs)
-- Analysis reports: functional distribution, color palettes, complexity metrics, quadrant analysis
-
-**Key limitation (RESOLVED):** Original images were 72 DPI thumbnails. This has been resolved — 474 HD images acquired and analyzed.
+- Analysis outputs: complexity, quadrant, semantic classification, color validation
 
 ## Methodology
 

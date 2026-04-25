@@ -37,6 +37,8 @@ The empirical analysis relies on 485 LCARS screens from lcars.org.uk. Most are l
 1. **Source higher-quality images** before proceeding with detailed Phase 0.2 analysis. Current dataset insufficient for text extraction, precise color measurement, or fine layout analysis.
 2. **Don't be confined by LCARS execution.** Take from it what it tells us about imperative vectoring of UI in arbitrary environments, plus its minimalist aesthetic. LCARS is a case study, not a specification.
 3. **Distinguish production constraints from design principles.** LCARS was designed for 4:3 CRT, 1987 production budget, by Okuda within practical constraints. Some features may be production artifacts, not intentional design philosophy.
+
+**Resolution (2026-04-24):** User manually curated 474 HD images from episode video (87% at 1920p+). Analysis complete — Pattern Library validated, Phenomenological Analysis validated, LCARSQuadrant algorithm empirically revised. This concern is resolved.
 4. **Consult Okuda's commentary** on design intent where available.
 
 ### 5. The Refractive Index Arbitrariness
@@ -82,7 +84,7 @@ There's a tension between the grand 50-year vision (neural interfaces, conscious
 - **MITNEA** adopted as framing for annotation vs. inference (Point 1)
 - **Quantum analogies** de-emphasized (Point 2)
 - **Badiou integration** acknowledged as shallow, will deepen with source text (Point 3)
-- **LCARS sourcing** needs higher quality images; don't be confined by execution (Point 4)
+- **LCARS sourcing** resolved: 474 HD images acquired and analyzed (Point 4)
 - **Refractive indices** under review; dimensional analysis planned (Point 5)
 - **Phenomenological/Structural** boundary elaborated in separate document (Point 6)
 - **Nock analysis** added to scope alongside Hoon ASTs (Point 7)
