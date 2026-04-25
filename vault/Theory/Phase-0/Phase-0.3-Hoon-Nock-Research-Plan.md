@@ -16,9 +16,11 @@ Core question: **Can we derive an interface from a program's structure without a
 ### Why Hoon/Nock?
 
 From the Synthesis document and Critical Analysis:
-- **Nock** has 7 opcodes, no syntactic sugar — ideal for testing whether significance can be inferred from the most primitive computational structures
+- **Nock** has 12 opcodes (0-11), no syntactic sugar — ideal for testing whether significance can be inferred from the most primitive computational structures
 - **Hoon** provides structured AST with arms, nesting depth, type signatures — these map naturally to visual hierarchy
 - **Urbit** is the target environment for the applied phase — Phase 0.3 provides the structural analysis that feeds into imperative UI generation
+
+**Note on Nock opcodes:** Our earlier documentation referenced "7 opcodes" — this was incorrect. Nock has 12 opcodes (0-11) in its current specification (vere-4.4). The original Nock had fewer; it has expanded over time.
 
 ### What the Theory Predicts
 
@@ -35,8 +37,71 @@ From the LCARS Pattern Library (validated):
 ### What We Need to Establish
 
 1. **Structural significance mapping:** How do Hoon AST features (arm order, nesting, type annotations) correlate with UI importance?
-2. **Nock primordial analysis:** At the 7-opcode level, can we distinguish "significant" from "routine" computation?
+2. **Nock primordial analysis:** At the 12-opcode level, can we distinguish "significant" from "routine" computation?
 3. **Structure-to-optics mapping:** How do structural properties translate to optical parameters (refractive index, focal properties, aberration)?
+
+## MCP Access — What This Enables
+
+Running ship ~hopweb on localhost:8082 with MCP server (19 tools) gives us:
+
+**Live code access:**
+- `list-files` — enumerate Hoon source on any desk (base, mcp, groundwire)
+- `get-file` — read individual Hoon files (has network issues, but files accessible locally via pier at `/home/stephen/.local/share/groundwire-alpha/hopweb-.../`)
+- `build-file` — compile Hoon source and verify syntax
+- `insert-file` / `commit-desk` — write new Hoon code for testing
+
+**Live execution:**
+- `poke-our-agent` — send data to Gall agents (requires Hoon syntax)
+- `scry-agent` — read agent state via scry endpoints
+- `run-tests` — run Hoon test suites
+- `install-app` / `nuke-agent` — manage agent lifecycle
+
+**Available Hoon source (55+ files across 3 desks):**
+- MCP desk: server, tools, prompts, libs, marks, types, threads, tests
+- Base desk: 30+ apps (dojo, hood, spider, herm, etc.)
+- GroundWire desk: Bitcoin/wallet tools, BIP32/39, PSBT
+
+**What this enables for Phase 0.3 that wasn't possible before:**
+1. Parse real Hoon code from multiple production codebases (not just examples)
+2. Run Hoon code and observe its structure at runtime
+3. Create test desks and write Hoon programs to validate structural significance mappings
+4. Use MCP to build custom tools that analyze Hoon ASTs on the ship itself
+5. Compare structural properties across codebases (MCP server vs standard Urbit apps vs GroundWire)
+
+## Resources
+
+### Official Documentation
+- **Hoon Standard Library:** https://docs.urbit.org/hoon/stdlib — comprehensive reference (sections 1a through 5f)
+- **Nock Definition:** https://docs.urbit.org/nock/definition — formal specification
+- **Nock Specification:** https://docs.urbit.org/nock/specification — implementation details
+- **Nock Jets:** https://docs.urbit.org/nock/jetting — fast hints and performance
+- **Hoon Reference:** https://docs.urbit.org/language/hoon — language overview, runes, types
+- **Zuse (Standard Library):** https://docs.urbit.org/hoon/zuse — practical library functions
+- **Dojo Tools:** https://docs.urbit.org/user-manual/os/dojo-tools — command reference
+- **LLM-friendly docs:** https://docs.urbit.org/llms.txt — structured for AI consumption
+
+### Books and Tutorials
+- **Hoon School:** https://developers.urbit.org/guides/core/hoon-school — official learning path
+- **An Urbit Walkthrough (Philip Monk):** step-by-step guide to Urbit development
+- **The Urbit Book:** foundational concepts
+
+### GitHub Repositories
+- **urbit/urbit** — main Urbit monorepo (vere runtime, hoon compiler, arvo kernel)
+- **urbit/hoon** — Hoon compiler source (reference for AST structure)
+- **gwbtc/groundwire** — GroundWire Urbit distribution (our ship runs this)
+- **gwbtc/urbit-mcp** — MCP server (already cloned, 55 Hoon files to analyze)
+- **tlon-io/landscape** — Landscape UI (front-end Urbit app, complex Hoon codebase)
+- **urbit/urbit-docs** — documentation source
+
+### On-Ship Resources
+- `/mcp` desk: 55 Hoon files (server, tools, libs, marks, types, threads, tests)
+- `%base` desk: 30+ standard apps (dojo, hood, spider, herm, etc.)
+- `%groundwire` desk: Bitcoin/wallet codebase
+- MCP `list-files` and `get-file` tools for programmatic access
+
+### Local Source Files
+- MCP desk mounted at: `/home/stephen/.local/share/groundwire-alpha/hopweb-.../mcp/`
+- 55+ Hoon files readable directly from filesystem
 
 ## Methodology
 

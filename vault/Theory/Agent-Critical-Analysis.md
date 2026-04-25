@@ -68,7 +68,7 @@ If phenomenological intensity is just a function of structural importance, it's 
 
 There's a tension between the grand 50-year vision (neural interfaces, consciousness computing) and the practical target (imperative UI generation from code).
 
-**Resolution:** Accepted tension. Alongside Hoon AST analysis, we should do a deep dive into Nock and more primordial data structures. The applied phase targets Urbit/Hoon as a concrete testbed, but the principles should generalize. Nock's simplicity (7 opcodes) makes it an ideal substrate for testing whether significance can be inferred from the most primitive computational structures.
+**Resolution:** Accepted tension. Alongside Hoon AST analysis, we should do a deep dive into Nock and more primordial data structures. The applied phase targets Urbit/Hoon as a concrete testbed, but the principles should generalize. Nock's simplicity (12 opcodes) makes it an ideal substrate for testing whether significance can be inferred from the most primitive computational structures.
 
 ### 8. Ethics, Composition, Dynamics
 

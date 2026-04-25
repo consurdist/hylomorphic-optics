@@ -133,13 +133,13 @@ All outputs in `simulations/output/`:
 ### Goals
 
 - Parse Hoon code to extract implicit significance hierarchy
-- Analyze Nock (7 opcodes) for primordial data structure significance
+- Analyze Nock (12 opcodes) for primordial data structure significance
 - Develop structure-to-style mapping algorithms
 - Test with actual Urbit application code
 
 ### Why Nock
 
-Nock's simplicity (7 opcodes, no syntactic sugar) makes it an ideal substrate for testing whether significance can be inferred from the most primitive computational structures. If the optical metaphor works at the Nock level, it should generalize.
+Nock's simplicity (12 opcodes, no syntactic sugar) makes it an ideal substrate for testing whether significance can be inferred from the most primitive computational structures. If the optical metaphor works at the Nock level, it should generalize.
 
 ## Revised Assessment
 
