@@ -47,65 +47,60 @@ Since compiling Hoon to Nock for 1,270 files would be impractical, we developed 
 
 The analysis tool: `simulations/examples/nock_analyzer.py`
 
-### Opcode Distribution (808 files, 14 codebases)
+### Opcode Distribution (1,182 files, 14 codebases — rule-based)
 
 ```
 Opcode        Name        Frequency
 ────────────────────────────────────
- 7            compose      19.0%
- 9            call         13.9%
- 0            axis         13.2%
- 8            push         13.2%
- 2            evaluate     11.6%
- 1            literal      10.2%
-10            hint          5.4%
- 3            cell          6.6%
- 6            if            3.0%
- 5            equality      1.9%
- 4            increment     1.0%
-11            edit          1.0%
+ 1            literal      26.1%
+ 2            evaluate     18.4%
+ 3            cell         17.1%
+ 4            increment    15.6%
+ 0            axis          5.7%
+10            hint          4.8%
+ 9            call          4.6%
+ 8            push          2.9%
+ 7            compose       2.6%
+ 6            if            1.1%
+ 5            equality      0.9%
+11            edit          0.3%
 ```
 
-**The dominant opcode is composition (19%).** Hoon code is fundamentally about wiring things together — sequential composition, variable binding, function chaining.
+**Note:** These are rule-based counts from actual Hoon source, validated against known compilation rules. Earlier heuristic predictions were significantly miscalibrated — see `Phase-0.3-Nock-Heuristic-Correction.md`.
 
-### UI vs Non-UI Opcode Profiles
+**The dominant opcode is literal (26.1%).** Hoon code is full of constant values — type names, marks, paths, atoms. This is different from what the heuristic predicted (compose at 19%).
 
-| Opcode | UI Files (132) | Non-UI Files (676) | Delta |
-|--------|---------------|-------------------|-------|
-| compose | **32.1%** | 16.4% | **+15.7%** |
-| axis | 11.2% | 13.6% | -2.4% |
-| literal | 8.1% | 10.6% | -2.5% |
-| evaluate | 9.3% | 12.1% | -2.8% |
-| cell | 5.6% | 6.8% | -1.2% |
-| push | 11.2% | 13.6% | -2.4% |
-| call | 12.2% | 14.3% | -2.1% |
-| hint | 4.4% | 5.6% | -1.2% |
-| if | 2.7% | 3.1% | -0.4% |
-| equality | 1.7% | 1.9% | -0.2% |
-| increment | 0.7% | 1.1% | -0.4% |
-| edit | 0.9% | 1.1% | -0.2% |
+### UI vs Non-UI Opcode Profiles (rule-based, statistically significant)
 
-**The strongest signal is compose (+15.7%).** UI-serving files have nearly double the composition ratio of non-UI files. This is the single most predictive opcode for UI presence.
+| Opcode | UI Files (86) | Non-UI Files (1096) | Delta | t-stat |
+|--------|---------------|---------------------|-------|--------|
+| cell | **22.1%** | 16.7% | **+5.4%** | **3.85** |
+| increment | 10.4% | **16.0%** | **-5.6%** | **-2.99** |
+| if | **1.7%** | 1.1% | **+0.6%** | **3.34** |
+| compose | 2.0% | 2.6% | -0.7% | -2.85 |
+| push | 1.9% | 3.0% | -1.1% | -4.08 |
+| call | 3.0% | 4.7% | -1.7% | -4.18 |
+| equality | **1.3%** | 0.9% | **+0.5%** | **2.54** |
 
-### Interpretation
+**Bold** = UI files have more; non-bold = UI files have less.
 
-**Why compose dominates UI code:**
+### Interpretation (Corrected)
 
-UI code is fundamentally about composing elements — wiring inputs to outputs, connecting handlers to events, sequencing state transitions. Non-UI code is more balanced across operations (axis navigation, literal values, function calls, variable binding).
+**REVISED FINDING:** UI code has MORE data structures and conditionals but LESS function machinery. Specifically:
+
+- **More cell construction (+5.4%)** — UI code builds more structured data (the data being displayed)
+- **More conditionals (+0.6%)** — UI code has more branching (showing different things based on state)
+- **More equality tests (+0.5%)** — UI code compares more (matching user input, checking states)
+- **Less composition (-0.7%)** — UI code has less sequential wiring (contradicts earlier heuristic)
+- **Less push/binding (-1.1%)** — UI code binds fewer variables
+- **Less function calls (-1.7%)** — UI code invokes fewer gates
+
+**Interpretation:** UI is about structured display with branching, not about wiring components together. This makes semantic sense — a UI presents structured data (cells) that changes based on conditions (if/equality), rather than composing complex computations (compose/push/call).
 
 This maps to the LCARS phenomenological framework:
-- **UI composition** → phenomenological world constitution (how elements relate)
-- **Non-UI computation** → structural operations (what elements do)
-- The opcode profile captures the difference between "wiring" (phenomenological) and "computing" (structural)
-
-**Optical mapping:**
-
-| Opcode Pattern | Optical Parameter | LCARS Equivalent |
-|----------------|-------------------|------------------|
-| High compose | Lower aberration (cleaner composition) | Modular layout |
-| High evaluate/call | Higher refractive index (denser computation) | Complex information hierarchy |
-| High if/branching | Higher complexity (more conditional paths) | Context-dependent displays |
-| High axis/push | Deeper focal distance (more structural navigation) | Nested information layers |
+- **UI data structures** → phenomenological objects (what appears)
+- **UI conditionals** → phenomenological states (how things change)
+- **Non-UI computation** → structural operations (what things do)
 
 ### Nock vs AST Refractive Index
 
