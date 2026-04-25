@@ -1,0 +1,2281 @@
+{
+  "metadata": {
+    "analysis_date": "2026-04-25T13:46:39.857924",
+    "total_files": 60,
+    "source": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp"
+  },
+  "results": [
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/app/mcp-server.hoon",
+      "structural_features": {
+        "filename": "mcp-server.hoon",
+        "total_lines": 611,
+        "total_arms": 18,
+        "total_types": 3,
+        "total_imports": 2,
+        "total_cores": 2,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0.556,
+        "max_nesting_depth": 1,
+        "avg_nesting_depth": 0.78,
+        "avg_type_complexity": 1.0,
+        "sur_imports": 1,
+        "lib_imports": 1,
+        "code_density": 0.897,
+        "comment_density": 0.103,
+        "arm_names": [
+          "print-tang-to-wain",
+          "simple-response",
+          "send-event",
+          "on-agent",
+          "on-leave",
+          "on-fail",
+          "on-save",
+          "on-load",
+          "on-init",
+          "on-poke",
+          "handle-req",
+          "parse-beam-uri",
+          "replace",
+          "split",
+          "parse-arg",
+          "on-peek",
+          "on-arvo",
+          "on-watch"
+        ],
+        "type_names": [
+          "card",
+          "versioned-state",
+          "state-0"
+        ],
+        "type_kinds": {
+          "custom": 3
+        }
+      },
+      "optical_parameters": {
+        "refractive_index": 1.496,
+        "focal_distance": 1.5,
+        "quadrant_organisation": 0.556,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.78
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/prompts/commit-desk.hoon",
+      "structural_features": {
+        "filename": "commit-desk.hoon",
+        "total_lines": 30,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 1,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 0,
+        "code_density": 1.0,
+        "comment_density": 0.0,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.25,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.2
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/prompts/get-file.hoon",
+      "structural_features": {
+        "filename": "get-file.hoon",
+        "total_lines": 50,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 1,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 0,
+        "code_density": 1.0,
+        "comment_density": 0.0,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.25,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.2
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/prompts/get-our-id.hoon",
+      "structural_features": {
+        "filename": "get-our-id.hoon",
+        "total_lines": 17,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 1,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 0,
+        "code_density": 1.0,
+        "comment_density": 0.0,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.25,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.2
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/prompts/install-app.hoon",
+      "structural_features": {
+        "filename": "install-app.hoon",
+        "total_lines": 40,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 1,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 0,
+        "code_density": 1.0,
+        "comment_density": 0.0,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.25,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.2
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/prompts/install-mcp-feature.hoon",
+      "structural_features": {
+        "filename": "install-mcp-feature.hoon",
+        "total_lines": 53,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 1,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 0,
+        "code_density": 1.0,
+        "comment_density": 0.0,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.25,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.2
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/prompts/mount-desk.hoon",
+      "structural_features": {
+        "filename": "mount-desk.hoon",
+        "total_lines": 32,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 1,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 0,
+        "code_density": 1.0,
+        "comment_density": 0.0,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.25,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.2
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/prompts/nuke-agent.hoon",
+      "structural_features": {
+        "filename": "nuke-agent.hoon",
+        "total_lines": 31,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 1,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 0,
+        "code_density": 1.0,
+        "comment_density": 0.0,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.25,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.2
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/prompts/revive-agent.hoon",
+      "structural_features": {
+        "filename": "revive-agent.hoon",
+        "total_lines": 29,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 1,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 0,
+        "code_density": 1.0,
+        "comment_density": 0.0,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.25,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.2
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/prompts/run-tests.hoon",
+      "structural_features": {
+        "filename": "run-tests.hoon",
+        "total_lines": 41,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 1,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 0,
+        "code_density": 1.0,
+        "comment_density": 0.0,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.25,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.2
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/resources/beam/lull.hoon",
+      "structural_features": {
+        "filename": "lull.hoon",
+        "total_lines": 8,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 1,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 0,
+        "code_density": 1.0,
+        "comment_density": 0.0,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.25,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.2
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/resources/beam/spider.hoon",
+      "structural_features": {
+        "filename": "spider.hoon",
+        "total_lines": 8,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 1,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 0,
+        "code_density": 1.0,
+        "comment_density": 0.0,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.25,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.2
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/resources/beam/strandio.hoon",
+      "structural_features": {
+        "filename": "strandio.hoon",
+        "total_lines": 8,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 1,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 0,
+        "code_density": 1.0,
+        "comment_density": 0.0,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.25,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.2
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/resources/beam/zuse.hoon",
+      "structural_features": {
+        "filename": "zuse.hoon",
+        "total_lines": 8,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 1,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 0,
+        "code_density": 1.0,
+        "comment_density": 0.0,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.25,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.2
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/resources/urbit-docs/llms.hoon",
+      "structural_features": {
+        "filename": "llms.hoon",
+        "total_lines": 8,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 1,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 0,
+        "code_density": 1.0,
+        "comment_density": 0.0,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.25,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.2
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/resources/urbit-docs/strandio.hoon",
+      "structural_features": {
+        "filename": "strandio.hoon",
+        "total_lines": 8,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 1,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 0,
+        "code_density": 1.0,
+        "comment_density": 0.0,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.25,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.2
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/tools/add-mcp-feature.hoon",
+      "structural_features": {
+        "filename": "add-mcp-feature.hoon",
+        "total_lines": 139,
+        "total_arms": 3,
+        "total_types": 0,
+        "total_imports": 2,
+        "total_cores": 1,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0.0,
+        "max_nesting_depth": 1,
+        "avg_nesting_depth": 1.0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 1,
+        "code_density": 0.914,
+        "comment_density": 0.086,
+        "arm_names": [
+          "parse-beam-uri",
+          "replace",
+          "split"
+        ],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.433,
+        "focal_distance": 1.5,
+        "quadrant_organisation": 0.0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.483
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/tools/add-mcp-prompt.hoon",
+      "structural_features": {
+        "filename": "add-mcp-prompt.hoon",
+        "total_lines": 94,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 2,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 1,
+        "code_density": 0.989,
+        "comment_density": 0.011,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.298,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.198
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/tools/add-mcp-resource.hoon",
+      "structural_features": {
+        "filename": "add-mcp-resource.hoon",
+        "total_lines": 69,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 2,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 1,
+        "code_density": 0.986,
+        "comment_density": 0.014,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.297,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.197
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/tools/add-mcp-tool.hoon",
+      "structural_features": {
+        "filename": "add-mcp-tool.hoon",
+        "total_lines": 93,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 2,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 1,
+        "code_density": 0.968,
+        "comment_density": 0.032,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.294,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.194
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/tools/build-file.hoon",
+      "structural_features": {
+        "filename": "build-file.hoon",
+        "total_lines": 41,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 2,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 1,
+        "code_density": 0.976,
+        "comment_density": 0.024,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.295,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.195
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/tools/commit-desk.hoon",
+      "structural_features": {
+        "filename": "commit-desk.hoon",
+        "total_lines": 102,
+        "total_arms": 2,
+        "total_types": 0,
+        "total_imports": 2,
+        "total_cores": 1,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0.0,
+        "max_nesting_depth": 1,
+        "avg_nesting_depth": 1.0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 1,
+        "code_density": 0.892,
+        "comment_density": 0.108,
+        "arm_names": [
+          "print-tang-to-wain",
+          "prune-err"
+        ],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.428,
+        "focal_distance": 1.5,
+        "quadrant_organisation": 0.0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.478
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/tools/get-file.hoon",
+      "structural_features": {
+        "filename": "get-file.hoon",
+        "total_lines": 97,
+        "total_arms": 1,
+        "total_types": 0,
+        "total_imports": 2,
+        "total_cores": 1,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0.0,
+        "max_nesting_depth": 1,
+        "avg_nesting_depth": 1.0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 1,
+        "code_density": 0.959,
+        "comment_density": 0.041,
+        "arm_names": [
+          "print-tang-to-wain"
+        ],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.442,
+        "focal_distance": 1.5,
+        "quadrant_organisation": 0.0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.492
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/tools/get-our-id.hoon",
+      "structural_features": {
+        "filename": "get-our-id.hoon",
+        "total_lines": 21,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 2,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 1,
+        "code_density": 1.0,
+        "comment_density": 0.0,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.3,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.2
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/tools/insert-file.hoon",
+      "structural_features": {
+        "filename": "insert-file.hoon",
+        "total_lines": 58,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 2,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 1,
+        "code_density": 1.0,
+        "comment_density": 0.0,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.3,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.2
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/tools/install-app.hoon",
+      "structural_features": {
+        "filename": "install-app.hoon",
+        "total_lines": 59,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 2,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 1,
+        "code_density": 1.0,
+        "comment_density": 0.0,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.3,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.2
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/tools/list-files.hoon",
+      "structural_features": {
+        "filename": "list-files.hoon",
+        "total_lines": 55,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 2,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 1,
+        "code_density": 0.982,
+        "comment_density": 0.018,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.296,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.196
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/tools/mount-desk.hoon",
+      "structural_features": {
+        "filename": "mount-desk.hoon",
+        "total_lines": 39,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 2,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 1,
+        "code_density": 1.0,
+        "comment_density": 0.0,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.3,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.2
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/tools/new-desk.hoon",
+      "structural_features": {
+        "filename": "new-desk.hoon",
+        "total_lines": 109,
+        "total_arms": 2,
+        "total_types": 0,
+        "total_imports": 2,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0.0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0.0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 1,
+        "code_density": 0.936,
+        "comment_density": 0.064,
+        "arm_names": [
+          "make-page",
+          "file-page"
+        ],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.287,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0.0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.187
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/tools/nuke-agent.hoon",
+      "structural_features": {
+        "filename": "nuke-agent.hoon",
+        "total_lines": 34,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 2,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 1,
+        "code_density": 1.0,
+        "comment_density": 0.0,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.3,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.2
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/tools/poke-our-agent.hoon",
+      "structural_features": {
+        "filename": "poke-our-agent.hoon",
+        "total_lines": 55,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 2,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 1,
+        "code_density": 0.964,
+        "comment_density": 0.036,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.293,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.193
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/tools/revive-agent.hoon",
+      "structural_features": {
+        "filename": "revive-agent.hoon",
+        "total_lines": 36,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 2,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 1,
+        "code_density": 1.0,
+        "comment_density": 0.0,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.3,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.2
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/tools/run-tests.hoon",
+      "structural_features": {
+        "filename": "run-tests.hoon",
+        "total_lines": 185,
+        "total_arms": 6,
+        "total_types": 3,
+        "total_imports": 2,
+        "total_cores": 1,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0.0,
+        "max_nesting_depth": 1,
+        "avg_nesting_depth": 1.0,
+        "avg_type_complexity": 1.0,
+        "sur_imports": 1,
+        "lib_imports": 1,
+        "code_density": 0.919,
+        "comment_density": 0.081,
+        "arm_names": [
+          "print-tang-to-wain",
+          "run-test",
+          "get-test-arms",
+          "has-test-prefix",
+          "resolve-test-paths",
+          "find-test-files"
+        ],
+        "type_names": [
+          "test",
+          "test-arm",
+          "test-func"
+        ],
+        "type_kinds": {
+          "custom": 3
+        }
+      },
+      "optical_parameters": {
+        "refractive_index": 1.534,
+        "focal_distance": 1.5,
+        "quadrant_organisation": 0.0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.684
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/tools/scry.hoon",
+      "structural_features": {
+        "filename": "scry.hoon",
+        "total_lines": 55,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 2,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 1,
+        "code_density": 0.982,
+        "comment_density": 0.018,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.296,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.196
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/default/mcp/tools/toggle-permissions.hoon",
+      "structural_features": {
+        "filename": "toggle-permissions.hoon",
+        "total_lines": 68,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 2,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 1,
+        "code_density": 0.985,
+        "comment_density": 0.0,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.297,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.197
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/fil/gall/single.hoon",
+      "structural_features": {
+        "filename": "single.hoon",
+        "total_lines": 94,
+        "total_arms": 10,
+        "total_types": 3,
+        "total_imports": 1,
+        "total_cores": 2,
+        "first_arm_is_standard": true,
+        "standard_arm_ratio": 1.0,
+        "max_nesting_depth": 1,
+        "avg_nesting_depth": 1.0,
+        "avg_type_complexity": 1.0,
+        "sur_imports": 0,
+        "lib_imports": 1,
+        "code_density": 0.84,
+        "comment_density": 0.16,
+        "arm_names": [
+          "on-init",
+          "on-save",
+          "on-load",
+          "on-poke",
+          "on-peek",
+          "on-watch",
+          "on-arvo",
+          "on-leave",
+          "on-agent",
+          "on-fail"
+        ],
+        "type_names": [
+          "versioned-state",
+          "state-0",
+          "card"
+        ],
+        "type_kinds": {
+          "custom": 3
+        }
+      },
+      "optical_parameters": {
+        "refractive_index": 1.468,
+        "focal_distance": 1.5,
+        "quadrant_organisation": 1.0,
+        "first_arm_significance": 0.8,
+        "structural_complexity": 0.968
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/lib/dbug.hoon",
+      "structural_features": {
+        "filename": "dbug.hoon",
+        "total_lines": 155,
+        "total_arms": 11,
+        "total_types": 2,
+        "total_imports": 0,
+        "total_cores": 2,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0.909,
+        "max_nesting_depth": 2,
+        "avg_nesting_depth": 1.91,
+        "avg_type_complexity": 1.0,
+        "sur_imports": 0,
+        "lib_imports": 0,
+        "code_density": 0.858,
+        "comment_density": 0.142,
+        "arm_names": [
+          "agent",
+          "on-poke",
+          "on-peek",
+          "on-init",
+          "on-save",
+          "on-load",
+          "on-watch",
+          "on-leave",
+          "on-agent",
+          "on-arvo",
+          "on-fail"
+        ],
+        "type_names": [
+          "poke",
+          "about"
+        ],
+        "type_kinds": {
+          "custom": 2
+        }
+      },
+      "optical_parameters": {
+        "refractive_index": 1.558,
+        "focal_distance": 2.0,
+        "quadrant_organisation": 0.909,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 1.217
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/lib/default-agent.hoon",
+      "structural_features": {
+        "filename": "default-agent.hoon",
+        "total_lines": 69,
+        "total_arms": 10,
+        "total_types": 0,
+        "total_imports": 1,
+        "total_cores": 2,
+        "first_arm_is_standard": true,
+        "standard_arm_ratio": 1.0,
+        "max_nesting_depth": 2,
+        "avg_nesting_depth": 2.0,
+        "avg_type_complexity": 0,
+        "sur_imports": 0,
+        "lib_imports": 1,
+        "code_density": 0.841,
+        "comment_density": 0.159,
+        "arm_names": [
+          "on-init",
+          "on-save",
+          "on-load",
+          "on-poke",
+          "on-watch",
+          "on-leave",
+          "on-peek",
+          "on-agent",
+          "on-arvo",
+          "on-fail"
+        ],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.518,
+        "focal_distance": 2.0,
+        "quadrant_organisation": 1.0,
+        "first_arm_significance": 0.8,
+        "structural_complexity": 1.068
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/lib/json-utils.hoon",
+      "structural_features": {
+        "filename": "json-utils.hoon",
+        "total_lines": 138,
+        "total_arms": 13,
+        "total_types": 0,
+        "total_imports": 0,
+        "total_cores": 7,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0.0,
+        "max_nesting_depth": 7,
+        "avg_nesting_depth": 4.46,
+        "avg_type_complexity": 0,
+        "sur_imports": 0,
+        "lib_imports": 0,
+        "code_density": 0.841,
+        "comment_density": 0.159,
+        "arm_names": [
+          "glow",
+          "jo",
+          "get",
+          "got",
+          "gut",
+          "has",
+          "deg",
+          "dog",
+          "dug",
+          "del",
+          "put",
+          "mar",
+          "gas"
+        ],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.837,
+        "focal_distance": 4.5,
+        "quadrant_organisation": 0.0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 1.506
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/lib/mcp.hoon",
+      "structural_features": {
+        "filename": "mcp.hoon",
+        "total_lines": 197,
+        "total_arms": 20,
+        "total_types": 0,
+        "total_imports": 2,
+        "total_cores": 4,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0.0,
+        "max_nesting_depth": 4,
+        "avg_nesting_depth": 2.55,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 1,
+        "code_density": 0.929,
+        "comment_density": 0.071,
+        "arm_names": [
+          "rpc",
+          "result",
+          "error",
+          "code",
+          "parse-error",
+          "invalid-request",
+          "method-not-found",
+          "invalid-params",
+          "internal-error",
+          "make",
+          "parse",
+          "request",
+          "method",
+          "params",
+          "internal",
+          "mcp-text-result",
+          "mcp-tools-to-json",
+          "mcp-resources-to-json",
+          "prompt-messages-to-json",
+          "mcp-prompts-to-json"
+        ],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.668,
+        "focal_distance": 3.0,
+        "quadrant_organisation": 0.0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.951
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/lib/pretty-file.hoon",
+      "structural_features": {
+        "filename": "pretty-file.hoon",
+        "total_lines": 31,
+        "total_arms": 4,
+        "total_types": 0,
+        "total_imports": 0,
+        "total_cores": 1,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0.0,
+        "max_nesting_depth": 1,
+        "avg_nesting_depth": 1.0,
+        "avg_type_complexity": 0,
+        "sur_imports": 0,
+        "lib_imports": 0,
+        "code_density": 0.774,
+        "comment_density": 0.226,
+        "arm_names": [
+          "pretty-noun",
+          "vale-cord",
+          "wain-to-tang",
+          "pretty-file"
+        ],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.305,
+        "focal_distance": 1.5,
+        "quadrant_organisation": 0.0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.455
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/lib/server.hoon",
+      "structural_features": {
+        "filename": "server.hoon",
+        "total_lines": 159,
+        "total_arms": 22,
+        "total_types": 1,
+        "total_imports": 0,
+        "total_cores": 3,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0.0,
+        "max_nesting_depth": 2,
+        "avg_nesting_depth": 1.77,
+        "avg_type_complexity": 1.0,
+        "sur_imports": 0,
+        "lib_imports": 0,
+        "code_density": 0.792,
+        "comment_density": 0.208,
+        "arm_names": [
+          "parse-request-line",
+          "manx-to-octs",
+          "json-to-octs",
+          "app",
+          "require-authorization",
+          "require-authorization-simple",
+          "give-simple-payload",
+          "gen",
+          "max-1-da",
+          "max-1-wk",
+          "html-response",
+          "css-response",
+          "js-response",
+          "png-response",
+          "svg-response",
+          "ico-response",
+          "woff2-response",
+          "json-response",
+          "manx-response",
+          "not-found",
+          "login-redirect",
+          "redirect"
+        ],
+        "type_names": [
+          "request-line"
+        ],
+        "type_kinds": {
+          "custom": 1
+        }
+      },
+      "optical_parameters": {
+        "refractive_index": 1.524,
+        "focal_distance": 2.0,
+        "quadrant_organisation": 0.0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.889
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/lib/skeleton.hoon",
+      "structural_features": {
+        "filename": "skeleton.hoon",
+        "total_lines": 51,
+        "total_arms": 10,
+        "total_types": 0,
+        "total_imports": 0,
+        "total_cores": 1,
+        "first_arm_is_standard": true,
+        "standard_arm_ratio": 1.0,
+        "max_nesting_depth": 1,
+        "avg_nesting_depth": 1.0,
+        "avg_type_complexity": 0,
+        "sur_imports": 0,
+        "lib_imports": 0,
+        "code_density": 0.804,
+        "comment_density": 0.196,
+        "arm_names": [
+          "on-init",
+          "on-save",
+          "on-load",
+          "on-poke",
+          "on-watch",
+          "on-leave",
+          "on-peek",
+          "on-agent",
+          "on-arvo",
+          "on-fail"
+        ],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.311,
+        "focal_distance": 1.5,
+        "quadrant_organisation": 1.0,
+        "first_arm_significance": 0.8,
+        "structural_complexity": 0.761
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/lib/strand.hoon",
+      "structural_features": {
+        "filename": "strand.hoon",
+        "total_lines": 1,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 0,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 0,
+        "lib_imports": 0,
+        "code_density": 1.0,
+        "comment_density": 0.0,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.2,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.2
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/lib/strandio.hoon",
+      "structural_features": {
+        "filename": "strandio.hoon",
+        "total_lines": 938,
+        "total_arms": 85,
+        "total_types": 1,
+        "total_imports": 2,
+        "total_cores": 7,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0.0,
+        "max_nesting_depth": 6,
+        "avg_nesting_depth": 3.58,
+        "avg_type_complexity": 1.0,
+        "sur_imports": 1,
+        "lib_imports": 1,
+        "code_density": 0.845,
+        "comment_density": 0.155,
+        "arm_names": [
+          "send-raw-cards",
+          "send-raw-card",
+          "ignore",
+          "get-bowl",
+          "get-beak",
+          "get-time",
+          "get-our",
+          "get-entropy",
+          "handle",
+          "take-poke",
+          "take-sign-arvo",
+          "take-fact-prefix",
+          "take-fact",
+          "take-kick",
+          "echo",
+          "take-watch",
+          "take-wake",
+          "take-tune",
+          "take-whey",
+          "take-sage",
+          "take-near",
+          "take-poke-ack",
+          "take-watch-ack",
+          "poke",
+          "raw-poke",
+          "raw-poke-our",
+          "poke-our",
+          "watch",
+          "watch-one",
+          "watch-our",
+          "scry",
+          "leave",
+          "leave-our",
+          "rewatch",
+          "wait",
+          "mass",
+          "take-meme",
+          "keen",
+          "chum",
+          "keen-shut",
+          "yawn",
+          "whey",
+          "meta",
+          "sleep",
+          "send-wait",
+          "map-err",
+          "set-timeout",
+          "send-request",
+          "send-cancel-request",
+          "take-client-response",
+          "take-maybe-sigh",
+          "take-maybe-response",
+          "extract-body",
+          "fetch-cord",
+          "fetch-json",
+          "hiss-request",
+          "build-file",
+          "build-file-hard",
+          "build-mark",
+          "build-tube",
+          "build-nave",
+          "build-cast",
+          "warp",
+          "read-file",
+          "check-for-file",
+          "list-tree",
+          "list-desk",
+          "take-writ",
+          "check-online",
+          "eval-hoon",
+          "send-thread",
+          "main-loop",
+          "continue",
+          "run",
+          "retry",
+          "backoff",
+          "flog",
+          "flog-text",
+          "flog-tang",
+          "trace",
+          "app-message",
+          "install-domain",
+          "start-thread",
+          "start-thread-with-args",
+          "await-thread"
+        ],
+        "type_names": [
+          "thread-result"
+        ],
+        "type_kinds": {
+          "custom": 1
+        }
+      },
+      "optical_parameters": {
+        "refractive_index": 1.906,
+        "focal_distance": 4.0,
+        "quadrant_organisation": 0.0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 1.443
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/lib/test-agent.hoon",
+      "structural_features": {
+        "filename": "test-agent.hoon",
+        "total_lines": 453,
+        "total_arms": 50,
+        "total_types": 5,
+        "total_imports": 1,
+        "total_cores": 5,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0.2,
+        "max_nesting_depth": 4,
+        "avg_nesting_depth": 3.08,
+        "avg_type_complexity": 1.2,
+        "sur_imports": 0,
+        "lib_imports": 1,
+        "code_density": 0.797,
+        "comment_density": 0.203,
+        "arm_names": [
+          "form-raw",
+          "output-raw",
+          "mare",
+          "output",
+          "form",
+          "pure",
+          "bind",
+          "eval-mare",
+          "skeleton",
+          "on-init",
+          "on-save",
+          "on-load",
+          "on-poke",
+          "on-watch",
+          "on-leave",
+          "on-agent",
+          "on-arvo",
+          "on-peek",
+          "on-fail",
+          "play-cards",
+          "play-sign",
+          "do",
+          "jab-state",
+          "do-init",
+          "do-load",
+          "do-poke",
+          "do-watch",
+          "do-leave",
+          "do-agent",
+          "do-arvo",
+          "do-fail",
+          "get-save",
+          "get-peek",
+          "get-agent",
+          "get-bowl",
+          "jab-bowl",
+          "set-bowl",
+          "set-src",
+          "wait",
+          "set-scry-gate",
+          "do-as",
+          "ex-equal",
+          "ex-fail",
+          "ex-cards",
+          "ex-card",
+          "ex-fact",
+          "ex-poke",
+          "ex-task",
+          "ex-arvo",
+          "ex-scry-result"
+        ],
+        "type_names": [
+          "agent",
+          "bowl",
+          "card",
+          "scry",
+          "state"
+        ],
+        "type_kinds": {
+          "alias": 3,
+          "function": 1,
+          "custom": 1
+        }
+      },
+      "optical_parameters": {
+        "refractive_index": 1.791,
+        "focal_distance": 3.0,
+        "quadrant_organisation": 0.2,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 1.383
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/lib/test.hoon",
+      "structural_features": {
+        "filename": "test.hoon",
+        "total_lines": 103,
+        "total_arms": 8,
+        "total_types": 1,
+        "total_imports": 0,
+        "total_cores": 1,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0.0,
+        "max_nesting_depth": 1,
+        "avg_nesting_depth": 0.75,
+        "avg_type_complexity": 1.0,
+        "sur_imports": 0,
+        "lib_imports": 0,
+        "code_density": 0.777,
+        "comment_density": 0.223,
+        "arm_names": [
+          "expect-eq",
+          "expect",
+          "expect-fail",
+          "expect-success",
+          "expect-fail-message",
+          "flatten",
+          "run-chain",
+          "category"
+        ],
+        "type_names": [
+          "a-test-chain"
+        ],
+        "type_kinds": {
+          "custom": 1
+        }
+      },
+      "optical_parameters": {
+        "refractive_index": 1.368,
+        "focal_distance": 1.5,
+        "quadrant_organisation": 0.0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.58
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/lib/verb.hoon",
+      "structural_features": {
+        "filename": "verb.hoon",
+        "total_lines": 182,
+        "total_arms": 13,
+        "total_types": 0,
+        "total_imports": 1,
+        "total_cores": 1,
+        "first_arm_is_standard": true,
+        "standard_arm_ratio": 0.769,
+        "max_nesting_depth": 1,
+        "avg_nesting_depth": 0.77,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 0,
+        "code_density": 0.863,
+        "comment_density": 0.137,
+        "arm_names": [
+          "on-init",
+          "on-save",
+          "on-load",
+          "on-poke",
+          "on-watch",
+          "on-leave",
+          "on-peek",
+          "on-agent",
+          "on-arvo",
+          "on-fail",
+          "print",
+          "emit-event",
+          "emit-event-plus"
+        ],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.338,
+        "focal_distance": 1.5,
+        "quadrant_organisation": 0.769,
+        "first_arm_significance": 0.8,
+        "structural_complexity": 0.634
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/mar/bill.hoon",
+      "structural_features": {
+        "filename": "bill.hoon",
+        "total_lines": 34,
+        "total_arms": 11,
+        "total_types": 0,
+        "total_imports": 0,
+        "total_cores": 3,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0.0,
+        "max_nesting_depth": 2,
+        "avg_nesting_depth": 1.27,
+        "avg_type_complexity": 0,
+        "sur_imports": 0,
+        "lib_imports": 0,
+        "code_density": 0.941,
+        "comment_density": 0.059,
+        "arm_names": [
+          "grow",
+          "mime",
+          "noun",
+          "hoon",
+          "wrap-lines",
+          "spit-duz",
+          "txt",
+          "grab",
+          "noun",
+          "mime",
+          "grad"
+        ],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.379,
+        "focal_distance": 2.0,
+        "quadrant_organisation": 0.0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.569
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/mar/hoon.hoon",
+      "structural_features": {
+        "filename": "hoon.hoon",
+        "total_lines": 36,
+        "total_arms": 9,
+        "total_types": 0,
+        "total_imports": 0,
+        "total_cores": 2,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0.0,
+        "max_nesting_depth": 2,
+        "avg_nesting_depth": 1.22,
+        "avg_type_complexity": 0,
+        "sur_imports": 0,
+        "lib_imports": 0,
+        "code_density": 0.889,
+        "comment_density": 0.111,
+        "arm_names": [
+          "grow",
+          "mime",
+          "hymn",
+          "txt",
+          "grab",
+          "mime",
+          "noun",
+          "txt",
+          "grad"
+        ],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.361,
+        "focal_distance": 2.0,
+        "quadrant_organisation": 0.0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.544
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/mar/json.hoon",
+      "structural_features": {
+        "filename": "json.hoon",
+        "total_lines": 26,
+        "total_arms": 9,
+        "total_types": 0,
+        "total_imports": 0,
+        "total_cores": 2,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0.0,
+        "max_nesting_depth": 2,
+        "avg_nesting_depth": 1.11,
+        "avg_type_complexity": 0,
+        "sur_imports": 0,
+        "lib_imports": 0,
+        "code_density": 0.731,
+        "comment_density": 0.269,
+        "arm_names": [
+          "grow",
+          "mime",
+          "txt",
+          "grab",
+          "mime",
+          "noun",
+          "numb",
+          "time",
+          "grad"
+        ],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.313,
+        "focal_distance": 2.0,
+        "quadrant_organisation": 0.0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.479
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/mar/kelvin.hoon",
+      "structural_features": {
+        "filename": "kelvin.hoon",
+        "total_lines": 28,
+        "total_arms": 9,
+        "total_types": 0,
+        "total_imports": 0,
+        "total_cores": 3,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0.0,
+        "max_nesting_depth": 2,
+        "avg_nesting_depth": 1.67,
+        "avg_type_complexity": 0,
+        "sur_imports": 0,
+        "lib_imports": 0,
+        "code_density": 0.964,
+        "comment_density": 0.036,
+        "arm_names": [
+          "grow",
+          "mime",
+          "noun",
+          "hoon",
+          "txt",
+          "grab",
+          "noun",
+          "mime",
+          "grad"
+        ],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.443,
+        "focal_distance": 2.0,
+        "quadrant_organisation": 0.0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.694
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/mar/mime.hoon",
+      "structural_features": {
+        "filename": "mime.hoon",
+        "total_lines": 32,
+        "total_arms": 11,
+        "total_types": 0,
+        "total_imports": 0,
+        "total_cores": 4,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0.0,
+        "max_nesting_depth": 2,
+        "avg_nesting_depth": 1.73,
+        "avg_type_complexity": 0,
+        "sur_imports": 0,
+        "lib_imports": 0,
+        "code_density": 0.844,
+        "comment_density": 0.156,
+        "arm_names": [
+          "grow",
+          "jam",
+          "grab",
+          "noun",
+          "tape",
+          "grad",
+          "form",
+          "diff",
+          "pact",
+          "join",
+          "mash"
+        ],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.428,
+        "focal_distance": 2.0,
+        "quadrant_organisation": 0.0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.688
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/mar/noun.hoon",
+      "structural_features": {
+        "filename": "noun.hoon",
+        "total_lines": 22,
+        "total_arms": 10,
+        "total_types": 0,
+        "total_imports": 0,
+        "total_cores": 2,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0.0,
+        "max_nesting_depth": 1,
+        "avg_nesting_depth": 0.7,
+        "avg_type_complexity": 0,
+        "sur_imports": 0,
+        "lib_imports": 0,
+        "code_density": 0.818,
+        "comment_density": 0.182,
+        "arm_names": [
+          "grab",
+          "noun",
+          "grow",
+          "mime",
+          "grad",
+          "form",
+          "diff",
+          "pact",
+          "join",
+          "mash"
+        ],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.269,
+        "focal_distance": 1.5,
+        "quadrant_organisation": 0.0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.374
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/sur/mcp.hoon",
+      "structural_features": {
+        "filename": "mcp.hoon",
+        "total_lines": 136,
+        "total_arms": 5,
+        "total_types": 20,
+        "total_imports": 0,
+        "total_cores": 6,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0.0,
+        "max_nesting_depth": 2,
+        "avg_nesting_depth": 1.4,
+        "avg_type_complexity": 1.0,
+        "sur_imports": 0,
+        "lib_imports": 0,
+        "code_density": 0.86,
+        "comment_density": 0.14,
+        "arm_names": [
+          "tool",
+          "parameter",
+          "resource",
+          "prompt",
+          "argument"
+        ],
+        "type_names": [
+          "name",
+          "desc",
+          "parameters",
+          "required",
+          "tool",
+          "thread-builder",
+          "argument",
+          "name",
+          "type",
+          "def",
+          "resource",
+          "annotations",
+          "prompt",
+          "name",
+          "argument",
+          "icon",
+          "message",
+          "role",
+          "content",
+          "type"
+        ],
+        "type_kinds": {
+          "custom": 20
+        }
+      },
+      "optical_parameters": {
+        "refractive_index": 1.482,
+        "focal_distance": 2.0,
+        "quadrant_organisation": 0.0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.792
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/sur/spider.hoon",
+      "structural_features": {
+        "filename": "spider.hoon",
+        "total_lines": 27,
+        "total_arms": 0,
+        "total_types": 7,
+        "total_imports": 1,
+        "total_cores": 1,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 0,
+        "lib_imports": 1,
+        "code_density": 1.0,
+        "comment_density": 0.0,
+        "arm_names": [],
+        "type_names": [
+          "thread",
+          "input",
+          "tid",
+          "bowl",
+          "http-error",
+          "start-args",
+          "inline-args"
+        ],
+        "type_kinds": {
+          "function": 1,
+          "custom": 6
+        }
+      },
+      "optical_parameters": {
+        "refractive_index": 1.25,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.2
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/sur/verb.hoon",
+      "structural_features": {
+        "filename": "verb.hoon",
+        "total_lines": 48,
+        "total_arms": 0,
+        "total_types": 5,
+        "total_imports": 0,
+        "total_cores": 1,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 0,
+        "lib_imports": 0,
+        "code_density": 0.917,
+        "comment_density": 0.083,
+        "arm_names": [],
+        "type_names": [
+          "event",
+          "event-plus",
+          "cause",
+          "sign",
+          "effect"
+        ],
+        "type_kinds": {
+          "custom": 5
+        }
+      },
+      "optical_parameters": {
+        "refractive_index": 1.183,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.183
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/ted/install-features.hoon",
+      "structural_features": {
+        "filename": "install-features.hoon",
+        "total_lines": 32,
+        "total_arms": 0,
+        "total_types": 0,
+        "total_imports": 2,
+        "total_cores": 0,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0,
+        "max_nesting_depth": 0,
+        "avg_nesting_depth": 0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 1,
+        "code_density": 1.0,
+        "comment_density": 0.0,
+        "arm_names": [],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.3,
+        "focal_distance": 1.0,
+        "quadrant_organisation": 0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.2
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/ted/read-beam.hoon",
+      "structural_features": {
+        "filename": "read-beam.hoon",
+        "total_lines": 55,
+        "total_arms": 2,
+        "total_types": 0,
+        "total_imports": 2,
+        "total_cores": 1,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0.0,
+        "max_nesting_depth": 1,
+        "avg_nesting_depth": 1.0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 1,
+        "code_density": 0.945,
+        "comment_density": 0.055,
+        "arm_names": [
+          "print-tang-to-wain",
+          "mark-mime"
+        ],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.439,
+        "focal_distance": 1.5,
+        "quadrant_organisation": 0.0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.489
+      }
+    },
+    {
+      "filepath": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/tests/lib/mcp.hoon",
+      "structural_features": {
+        "filename": "mcp.hoon",
+        "total_lines": 71,
+        "total_arms": 4,
+        "total_types": 0,
+        "total_imports": 2,
+        "total_cores": 2,
+        "first_arm_is_standard": false,
+        "standard_arm_ratio": 0.0,
+        "max_nesting_depth": 1,
+        "avg_nesting_depth": 1.0,
+        "avg_type_complexity": 0,
+        "sur_imports": 1,
+        "lib_imports": 1,
+        "code_density": 0.915,
+        "comment_density": 0.085,
+        "arm_names": [
+          "sample-tool",
+          "sample-resource",
+          "test-rpc-result",
+          "test-mcp-tools-to-json"
+        ],
+        "type_names": [],
+        "type_kinds": {}
+      },
+      "optical_parameters": {
+        "refractive_index": 1.433,
+        "focal_distance": 1.5,
+        "quadrant_organisation": 0.0,
+        "first_arm_significance": 0.5,
+        "structural_complexity": 0.483
+      }
+    }
+  ]
+}

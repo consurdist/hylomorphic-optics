@@ -105,26 +105,27 @@ Running ship ~hopweb on localhost:8082 with MCP server (19 tools) gives us:
 
 ## Methodology
 
-### Phase A: Hoon AST Analysis
+### Phase A: Hoon AST Analysis — IN PROGRESS
 
-**A1. Hoon Parser/AST Extractor**
-- Build or integrate a Hoon parser that produces ASTs
-- Extract: arm order, nesting depth, type signatures, function names, gate structure
-- Target: parse real Urbit application code (Landscape, groups, chat, etc.)
+**A1. Hoon Parser/AST Extractor — COMPLETE**
+- Built `simulations/examples/hoon_ast_parser.py` — extracts arm definitions, type annotations, imports, core structure, nesting depth
+- Tested on MCP desk (60 Hoon files, 60/60 parsed)
+- Extracts: arm names, positions, nesting depth, type complexity, import count, code density
+- Outputs structural feature vectors and optical parameter mappings
 
-**A2. Significance Extraction**
-- For each AST node, compute structural features:
-  - Arm position (first arm = most important?)
-  - Nesting depth (deeper = more specific/less important?)
-  - Type complexity (compound types = more significant?)
-  - Name patterns (convention-based significance: `$` arm, `+$` types, `++` arms)
-- Output: structural feature vector per node
+**A2. Significance Extraction — IN PROGRESS**
+- First analysis on MCP desk: 27 files with arms, 33 types/resources-only files
+- Refractive index range: 1.269–1.906 (maps to LCARS range: text n=1.33 to multimedia n=1.8)
+- Structural complexity: 0.187–1.506
+- Nesting depth: 0–4.46
+- Standard Gall agent arms appear in 7 files (full set: on-init through on-fail)
+- Most complex: json-utils (n=1.837, depth=4.46), strandio (n=1.906, 85 arms)
+- Output: `Analysis/Hoon-AST/mcp_desk_analysis_20260425.json`
 
-**A3. Mapping to Optical Parameters**
-- Structural features → refractive index (information density)
-- Nesting depth → focal distance (depth in information hierarchy)
-- Arm position → quadrant allocation
-- Type complexity → aberration weight
+**A3. Mapping to Optical Parameters — COMPLETE**
+- First mapping implemented: structural features → refractive index, focal distance, quadrant organisation
+- Refractive index formula: n = 1.0 + nesting*0.15 + type_complexity*0.1 + imports*0.05 + density*0.2
+- Initial results align with LCARS range (text n=1.33 to multimedia n=1.8)
 
 ### Phase B: Nock Opcode Analysis
 
