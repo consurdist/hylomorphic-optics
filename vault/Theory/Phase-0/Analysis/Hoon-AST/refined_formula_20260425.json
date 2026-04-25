@@ -1,0 +1,32 @@
+{
+  "name": "refined_refractive_index",
+  "version": "2.0",
+  "date": "2026-04-25",
+  "formula": "n = 1.33 + (norm_log_nesting + norm_type_complexity + norm_imports + norm_density) / 4 * 1.07",
+  "description": "Log-transformed nesting (to reduce outlier effect), equal-weighted, LCARS-calibrated to [1.33, 2.4]",
+  "inputs": {
+    "log_nesting": "log(1 + avg_nesting_depth), then normalize to [0,1]",
+    "type_complexity": "avg_type_complexity, normalize to [0,1]",
+    "imports": "total_imports, normalize to [0,1]",
+    "code_density": "code_lines / total_lines, normalize to [0,1]"
+  },
+  "calibration": {
+    "target_min": 1.33,
+    "target_max": 2.4,
+    "range_formula": "1.33 + normalized_score * 1.07"
+  },
+  "statistics": {
+    "mean": 1.671,
+    "median": 1.666,
+    "range": [
+      1.369,
+      2.062
+    ]
+  },
+  "lcars_comparison": {
+    "text": 1.33,
+    "text_icons": 1.5,
+    "multimedia": 1.8,
+    "median_hoon_position": "198% between text and text+icons"
+  }
+}
