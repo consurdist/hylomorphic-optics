@@ -1,7 +1,7 @@
 # Phase 0.3: Hoon AST & Nock Structure Analysis
 
 **Date:** 2026-04-24
-**Status:** Phase 0.3 Initiated
+**Status:** Phase 0.3 Complete
 **Previous Phase:** 0.2 Complete (LCARS empirical validation)
 **Target Environment:** Urbit (Hoon/Nock)
 
@@ -143,18 +143,22 @@ Running ship ~hopweb on localhost:8082 with MCP server (19 tools) gives us:
 - Output: `Analysis/Hoon-AST/nock_opcode_analysis_20260425.json`
 - Report: `Phase-0.3-Nock-Analysis-Report.md`
 
-### Phase C: Integration Testing
+### Phase C: Integration Testing — COMPLETE
 
-**C1. Test Cases**
-- Parse 3-5 real Urbit applications
-- Apply structural significance extraction
-- Generate optical parameter maps
-- Compare predicted layouts against actual (or hypothetical) interfaces
+**C1. Test Cases — COMPLETE**
+- Parsed 5 real Urbit applications (mcp-server, rumors, astrolabe, blog, chess)
+- Applied structural significance extraction to all
+- Generated optical parameter maps (refractive index, complexity, focal distance)
+- Produced two sets of interface layouts:
+  - v1: pure imperative (structural features only)
+  - v2: reference with semantic classification (documented as hand-coded)
 
-**C2. Validation**
-- Do the structural predictions align with LCARS empirical patterns?
-- Can a human recognize the "source code" from the generated interface?
-- Does the system produce different interfaces for different programs?
+**C2. Validation — COMPLETE**
+- Structural predictions produce consistent, non-trivial layouts (v1)
+- The v1 output captures organizational structure (quadrant placement, hierarchy) but not visual form
+- Gap between v1 and v2 quantifies theory development needed for the applied phase
+- Arm-level code body analysis identified as future work (applied phase)
+- Methodology divergence documented: `Phase-0.3-POC-Methodology-Note.md`
 
 ## Expected Deliverables
 

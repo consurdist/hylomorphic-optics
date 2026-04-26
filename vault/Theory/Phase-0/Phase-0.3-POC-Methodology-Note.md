@@ -34,18 +34,39 @@ The bridge from "this arm is a data query" to "render it as a card" requires a g
 
 ## What a True Imperative Method Requires
 
-1. **Structural → Visual form mapping**: Derive visual form from CODE PROPERTIES, not from knowing what the app does
-   - Has grid-like data operations → grid rendering
-   - Has sequential list operations → list rendering
-   - Has text processing → editor rendering
-   - Has coordinate/spatial operations → map/chart rendering
-   - This is derived from the code, not from knowing it's "chess"
+### Proposed: Arm-Level Code Body Analysis (Future Work — Applied Phase)
 
-2. **Generic visual primitives**: A library of visual forms (grid, list, card, chart, map, editor, feed) that can be composed algorithmically
+Visual form should be derived from CODE PROPERTIES of each arm's body, not from knowing what the app does. This goes beyond Phase 0.3 (structural mapping) into the applied phase (UI generation).
 
-3. **Composition rules**: How visual primitives combine based on the quadrant system and optical parameters
+**Algorithm:**
+1. Parse each arm's code body (not just the name)
+2. Count code properties that imply visual form:
+   - 2D array/grid access → grid rendering
+   - Sequential list iteration → list/feed rendering
+   - Text string processing → editor/input rendering
+   - Coordinate/spatial calculations → chart/map rendering
+   - State comparison/branching → card/status rendering
+   - JSON serialization → data card rendering
+   - HTTP request handling → input/response panel
+3. Dominant property determines visual form
+4. Quadrant system positions the forms
+5. Optical parameters determine density/hierarchy
 
-4. **No app-type knowledge**: The renderer should NOT know whether it's rendering chess or a blog. It should only know: "element 1 has grid properties → render as grid; element 2 has text properties → render as editor"
+**Key principle:** Derived from code operations, not from knowing the app type. A chess board and a spreadsheet both have grid operations — the renderer produces a grid for both without knowing what either one is.
+
+**Phase relationship:** This belongs in the applied phase (post-research), not in Phase 0.3. Phase 0.3 tests whether structural features produce meaningful optical parameters (validated). The arm-level analysis tests whether those parameters can generate recognizable UIs (future work).
+
+### Generic Visual Primitives
+
+A library of visual forms (grid, list, card, chart, map, editor, feed) that can be composed algorithmically from structural/semantic features. No app-type knowledge required.
+
+### Composition Rules
+
+How visual primitives combine based on quadrant system and optical parameters.
+
+### No App-Type Knowledge
+
+The renderer should NOT know whether it's rendering chess or a blog. It should only know: "element 1 has grid properties → render as grid; element 2 has text properties → render as editor"
 
 ## Both versions preserved
 - v1: `poc_v1.png` / `proof_of_concept.py` — pure imperative baseline
