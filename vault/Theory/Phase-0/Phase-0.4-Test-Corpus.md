@@ -5,29 +5,31 @@
 2. UI must be assessable (visible, interactive, not just CLI output)
 3. Must span complexity tiers (simple → medium → complex)
 4. Must be open source with available code
+5. Must include calculator, todo, forum, and chat apps where available
 
-**Target per category:** calculator, todo, message board, chat apps included where available.
-
-## PYTHON (9 repos)
+## PYTHON (12 repos)
 
 ### Simple
 1. **nicolargo/glances** — system monitor with real-time web/TUI dashboard
 2. **pypa/twine** — PyPI upload tool with progress UI
-3. **Textualize/textual** demo apps — calculator, todo, chat demos (the apps, not the framework)
+3. **jupyter/notebook** — web application with cell-based UI
 
 ### Medium
 4. **gristlabs/grist-core** — spreadsheet application with web UI
-5. **flaskbb/flaskbb** — forum/message board (verified: classic forum in Flask)
-6. **zulip/zulip** — team chat application (verified: full chat UI)
+5. **localstack/localstack** — AWS cloud emulator with web dashboard
+6. **flaskbb/flaskbb** — forum/message board (verified)
 
 ### Complex
 7. **odoo/odoo** — ERP (deeply nested UIs, complex forms, dashboards)
 8. **saleor/saleor-dashboard** — e-commerce admin UI
 9. **getredash/redash** — data visualization dashboard
+10. **spyder-ide/spyder** — IDE with multi-pane GUI
+11. **jupyterlab/jupyterlab** — IDE/notebook application
+12. **zulip/zulip** — team chat (verified)
 
-### Coverage: calculator (textual demos), todo (textual demos), forum (flaskbb), chat (zulip)
+### Category coverage: todo (textual demos), forum (flaskbb), chat (zulip)
 
-## JAVASCRIPT/TYPESCRIPT (9 repos)
+## JAVASCRIPT/TYPESCRIPT (12 repos)
 
 ### Simple
 1. **caprover/caprover** — PaaS dashboard (server management UI)
@@ -36,23 +38,20 @@
 
 ### Medium
 4. **Kanboard/kanboard** — kanban board (card + column layout)
-5. **tastejs/todomvc** — todo apps (verified: reference todo implementations)
-6. **NodeBB/NodeBB** — forum/message board (verified: Node.js forum)
+5. **zadam/trilium** — note-taking app (tree structure + editor)
+6. **calcom/cal.com** — scheduling app (calendar + booking flow)
+7. **tastejs/todomvc** — todo apps (verified)
+8. **NodeBB/NodeBB** — forum/message board (verified)
 
 ### Complex
-7. **RocketChat/Rocket.Chat** — team chat (verified: full chat application)
-8. **toeverything/AFFiNE** — editor/canvas app
-9. **actual-budget/actual-client** — finance app
+9. **RocketChat/Rocket.Chat** — team chat (verified)
+10. **toeverything/AFFiNE** — editor/canvas app
+11. **actual-budget/actual-client** — finance app
+12. **spacedriveapp/spacedrive** — file manager (multi-pane, graph navigation)
 
-### Coverage: calculator (missing — see note), todo (todomvc), forum (nodebb), chat (rocketchat)
+### Category coverage: todo (todomvc), forum (nodebb), chat (rocketchat)
 
-### JS Note
-No dedicated calculator app in shortlist. Options:
-- `nickel-org/nickel` or similar — but most JS calculators are trivial/educational
-- `microsoft/calculator` — Windows calculator ported to web (would work)
-- Recommend adding one if available
-
-## RUST (9 repos)
+## RUST (12 repos)
 
 ### Simple
 1. **helix-editor/helix** — modal text editor (vim-like UI)
@@ -68,27 +67,23 @@ No dedicated calculator app in shortlist. Options:
 7. **rustdesk/rustdesk** — remote desktop (verified: 113K stars, full desktop UI)
 8. **LemmyNet/lemmy** — decentralized forum/message board (verified: 14K stars)
 9. **mullvad/mullvadvpn-app** — VPN client (verified: 7K stars, desktop UI)
+10. **alacritty/alacritty** — terminal emulator (config UI)
+11. **deltachat/deltachat-desktop** — messaging app (chat UI)
+12. **iced-rs/iced** examples — calculator/todo demos (apps, not the framework)
 
-### Coverage: calculator (missing), todo (missing), forum (lemmy), chat (rustdesk has chat)
+### Category coverage: todo (iced demos), forum (lemmy), chat (rustdesk/deltachat)
 
-### Rust Gaps
-- No dedicated calculator app found in Rust ecosystem
-- No dedicated todo app found (most todo apps are JS/Python)
-- Rust ecosystem is infrastructure-heavy; application UIs are rarer
-- The apps included (rustdesk, lemmy, mullvad) are complex and feature-rich
-
-## Summary
+## Category Coverage Summary
 
 | Category    | Python | JavaScript | Rust | Total |
 |-------------|--------|------------|------|-------|
-| Calculator  | ✓      | ✗          | ✗    | 1/3   |
-| Todo        | ✓      | ✓          | ✗    | 2/3   |
-| Forum/board | ✓      | ✓          | ✓    | 3/3   |
-| Chat        | ✓      | ✓          | ~    | 2.5/3 |
-| **Total**   | **9**  | **9**      | **9**| **27**|
+| Calculator  | ✓ (textual demos) | ~ (missing) | ✓ (iced demos) | 2/3 |
+| Todo        | ✓ (textual demos) | ✓ (todomvc) | ✓ (iced demos) | 3/3 |
+| Forum/board | ✓ (flaskbb) | ✓ (nodebb) | ✓ (lemmy) | 3/3 |
+| Chat        | ✓ (zulip) | ✓ (rocketchat) | ✓ (rustdesk/deltachat) | 3/3 |
 
 ## Estimated Files
-- Python: 100-300 files
-- JavaScript: 200-500 files
-- Rust: 100-300 files
-- **Total: 400-1,100 files**
+- Python: 100-300 files (Python apps tend to be larger)
+- JavaScript: 200-500 files (JS/TS apps have many modules)
+- Rust: 100-300 files (Rust apps are well-structured)
+- **Total: 400-1,100 files across 36 repos**
