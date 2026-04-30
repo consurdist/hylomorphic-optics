@@ -23,16 +23,20 @@ Investigation revealed nesting depth correlates r = 0.52 with branching frequenc
 
 **Lesson:** What "looks" organizational (nesting depth) can be confounded with computational properties. The correct organizational signal is declaration-level structure, not syntactic depth.
 
-### Corpus
+### Corpus — First Tranche (Validation Batch)
 
-| Language | Repos | Files analyzed | Non-trivial (>50 lines) |
-|----------|-------|----------------|-------------------------|
-| Python   | 4 (flaskbb, glances, notebook, zulip) | 2,190 | 2,162 |
-| JavaScript | 4 (todomvc, hoppscotch, trilium, kanboard) | 2,791 | 1,664 |
-| Rust     | 3 (helix, zellij, bottom) | 710 | 582 |
-| Hoon     | 14 (from Phase 0.3) | 1,270 | 1,182 |
+Initial validation used a small subset to confirm the methodology before scaling:
 
-**Total: 6,961 files across 25 repositories**
+| Language | Repos (validation) | Files | Non-trivial |
+|----------|--------------------|-------|-------------|
+| Python   | flaskbb, glances, notebook, zulip | 2,190 | 2,162 |
+| JavaScript | todomvc, hoppscotch, trilium, kanboard | 2,791 | 1,664 |
+| Rust     | helix, zellij, bottom | 710 | 582 |
+| Hoon     | 14 codebases (from Phase 0.3) | 1,270 | 1,182 |
+
+**Validation batch: 6,961 files across 25 repositories**
+
+Full corpus expansion pending (target: 36 repos across Python/JS/Rust + 14 Hoon codebases).
 
 ## Results
 
