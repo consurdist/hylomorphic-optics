@@ -279,7 +279,14 @@ class HoonParser:
                 arm.total_arms_in_core = total
     
     def _detect_ui_patterns(self, ast: HoonFileAST, lines: List[str]):
-        """Detect Sail templates, HTTP handlers, and UI-related patterns."""
+        """Detect Sail templates, HTTP handlers, and UI-related patterns.
+        
+        Enhanced detection includes API surface patterns that indicate UI presence:
+        - JSON mark definitions (serialization boundary for JS frontends)
+        - Scry endpoints (on-peek returning data)
+        - Subscription paths (on-watch handlers)
+        - Poke mark handling (on-poke accepting input)
+        """
         sail_elements = {'div', 'p', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6',
                         'span', 'a', 'img', 'ul', 'ol', 'li', 'table', 'tr', 'td',
                         'form', 'input', 'button', 'select', 'option', 'textarea',
@@ -287,12 +294,21 @@ class HoonParser:
                         'pre', 'code', 'blockquote', 'br', 'hr'}
         
         in_sail = False
-        sail_depth = 0
+        current_arm = None
         
-        for line in lines:
+        # Track what arms do (for API surface detection)
+        arm_behaviors = {}  # arm_name -> set of behaviors
+        
+        for line_num, line in enumerate(lines, 1):
             stripped = line.strip()
             
-            # Sail blocks: ;div, ;p, etc. (Hoon's Sail HTML syntax)
+            # Track current arm
+            arm_match = re.match(r'^\+\+\s+(\S+)', stripped)
+            if arm_match:
+                current_arm = arm_match.group(1)
+                arm_behaviors[current_arm] = set()
+            
+            # Sail blocks
             sail_match = re.match(r'^;(\w+)', stripped)
             if sail_match:
                 tag = sail_match.group(1).lower()
@@ -307,12 +323,65 @@ class HoonParser:
                 if 'connect' in stripped or 'bind' in stripped:
                     ast.has_eyre_binding = True
                     ast.http_handlers += 1
+                    if current_arm:
+                        arm_behaviors.setdefault(current_arm, set()).add('http')
             
             if 'give-simple-payload' in stripped or 'manx' in stripped:
                 ast.has_html_response = True
+                if current_arm:
+                    arm_behaviors.setdefault(current_arm, set()).add('html')
             
             if 'en:json:html' in stripped or 'application/json' in stripped:
                 ast.has_json_response = True
+                if current_arm:
+                    arm_behaviors.setdefault(current_arm, set()).add('json')
+            
+            # JSON mark patterns: /mar/*.hoon files defining JSON conversion
+            if 'enjs:format' in stripped or 'dejs:format' in stripped:
+                if current_arm:
+                    arm_behaviors.setdefault(current_arm, set()).add('json_mark')
+            
+            # Scry patterns: on-peek returning data
+            if current_arm == 'on-peek':
+                if '%x' in stripped or '%gx' in stripped or '%gy' in stripped:
+                    if current_arm:
+                        arm_behaviors.setdefault(current_arm, set()).add('scry')
+            
+            # Subscription patterns: on-watch
+            if current_arm == 'on-watch':
+                if current_arm:
+                    arm_behaviors.setdefault(current_arm, set()).add('subscription')
+            
+            # Poke patterns: on-poke accepting marks
+            if current_arm == 'on-poke':
+                if '%json' in stripped or 'cage' in stripped or 'mark' in stripped:
+                    if current_arm:
+                        arm_behaviors.setdefault(current_arm, set()).add('poke')
+            
+            # JSON encoding/decoding anywhere
+            if 'pairs:enjs' in stripped or 'enjs:format' in stripped:
+                if current_arm:
+                    arm_behaviors.setdefault(current_arm, set()).add('json_encode')
+            if 'dejs:format' in stripped or 'ot:dejs' in stripped:
+                if current_arm:
+                    arm_behaviors.setdefault(current_arm, set()).add('json_decode')
+            
+            # Channel API patterns (subscription to events)
+            if 'channel' in stripped.lower() and ('give' in stripped or 'send' in stripped):
+                if current_arm:
+                    arm_behaviors.setdefault(current_arm, set()).add('channel')
+        
+        # Aggregate: if any arm does JSON encoding/decoding/scry/subscription/poke,
+        # the file has an API surface
+        api_surface = set()
+        for arm_name, behaviors in arm_behaviors.items():
+            api_surface.update(behaviors)
+        
+        if api_surface:
+            ast.has_json_response = ast.has_json_response or bool(api_surface & {'json', 'json_encode', 'json_decode', 'json_mark'})
+            # If the file has scry, subscription, or poke handling, it serves a UI
+            if api_surface & {'scry', 'subscription', 'poke', 'json_encode', 'channel'}:
+                ast.has_html_response = True  # Reuse this as "has_ui_surface"
 
     def compute_significance_vector(self, ast: HoonFileAST) -> Dict:
         """Compute structural significance features for the file."""
