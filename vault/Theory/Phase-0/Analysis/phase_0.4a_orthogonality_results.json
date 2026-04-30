@@ -1,0 +1,243 @@
+{
+  "metadata": {
+    "phase": "0.4-A",
+    "date": "2026-04-30",
+    "measure": "module_structure_vs_control_flow",
+    "formula_org": "(import_count + class_count) / line_count",
+    "formula_comp": "(branch_count + loop_count) / line_count",
+    "threshold_ok": 0.15,
+    "threshold_warn": 0.25
+  },
+  "languages": {
+    "python": {
+      "repos": 12,
+      "files": 13642,
+      "non_trivial": 6652,
+      "r": 0.03
+    },
+    "javascript": {
+      "repos": 12,
+      "files": 26526,
+      "non_trivial": 12920,
+      "r": -0.043
+    },
+    "rust": {
+      "repos": 12,
+      "files": 3210,
+      "non_trivial": 2504,
+      "r": -0.164
+    },
+    "hoon": {
+      "repos": 14,
+      "files": 1270,
+      "non_trivial": 1182,
+      "r": -0.049
+    }
+  },
+  "repos": {
+    "kanboard": {
+      "lang": "js",
+      "files": 58,
+      "nt": 28,
+      "r": 0.0
+    },
+    "redash": {
+      "lang": "python",
+      "files": 283,
+      "nt": 230,
+      "r": -0.001
+    },
+    "nodebb": {
+      "lang": "js",
+      "files": 893,
+      "nt": 566,
+      "r": 0.005
+    },
+    "wezterm": {
+      "lang": "rust",
+      "files": 452,
+      "nt": 375,
+      "r": 0.006
+    },
+    "flaskbb": {
+      "lang": "python",
+      "files": 135,
+      "nt": 103,
+      "r": -0.006
+    },
+    "mullvadvpn": {
+      "lang": "rust",
+      "files": 579,
+      "nt": 451,
+      "r": -0.01
+    },
+    "lapce": {
+      "lang": "rust",
+      "files": 141,
+      "nt": 113,
+      "r": -0.042
+    },
+    "deltachat": {
+      "lang": "rust",
+      "files": 74,
+      "nt": 56,
+      "r": 0.052
+    },
+    "cal.com": {
+      "lang": "js",
+      "files": 5022,
+      "nt": 2270,
+      "r": 0.064
+    },
+    "rocket.chat": {
+      "lang": "js",
+      "files": 8560,
+      "nt": 3411,
+      "r": 0.071
+    },
+    "localstack": {
+      "lang": "python",
+      "files": 1580,
+      "nt": 1021,
+      "r": 0.075
+    },
+    "bottom": {
+      "lang": "rust",
+      "files": 161,
+      "nt": 110,
+      "r": -0.083
+    },
+    "alacritty": {
+      "lang": "rust",
+      "files": 88,
+      "nt": 76,
+      "r": -0.087
+    },
+    "odoo": {
+      "lang": "python",
+      "files": 8351,
+      "nt": 3391,
+      "r": 0.089
+    },
+    "hoppscotch": {
+      "lang": "js",
+      "files": 1067,
+      "nt": 653,
+      "r": 0.099
+    },
+    "lemmy": {
+      "lang": "rust",
+      "files": 514,
+      "nt": 312,
+      "r": -0.1
+    },
+    "trilium": {
+      "lang": "js",
+      "files": 1212,
+      "nt": 786,
+      "r": -0.109
+    },
+    "affine": {
+      "lang": "js",
+      "files": 6664,
+      "nt": 3503,
+      "r": -0.121
+    },
+    "spacedrive": {
+      "lang": "js",
+      "files": 419,
+      "nt": 288,
+      "r": -0.122
+    },
+    "iced": {
+      "lang": "rust",
+      "files": 361,
+      "nt": 283,
+      "r": -0.13
+    },
+    "nocodb": {
+      "lang": "js",
+      "files": 1867,
+      "nt": 1087,
+      "r": -0.136
+    },
+    "zellij": {
+      "lang": "rust",
+      "files": 305,
+      "nt": 257,
+      "r": -0.141
+    },
+    "rustdesk": {
+      "lang": "rust",
+      "files": 247,
+      "nt": 215,
+      "r": 0.15
+    },
+    "spyder": {
+      "lang": "python",
+      "files": 970,
+      "nt": 653,
+      "r": -0.151
+    },
+    "zulip": {
+      "lang": "python",
+      "files": 1859,
+      "nt": 887,
+      "r": 0.158
+    },
+    "helix": {
+      "lang": "rust",
+      "files": 244,
+      "nt": 215,
+      "r": -0.162
+    },
+    "glances": {
+      "lang": "python",
+      "files": 187,
+      "nt": 166,
+      "r": -0.166
+    },
+    "caprover": {
+      "lang": "js",
+      "files": 118,
+      "nt": 66,
+      "r": 0.169
+    },
+    "grist-core": {
+      "lang": "python",
+      "files": 149,
+      "nt": 122,
+      "r": 0.188
+    },
+    "todomvc": {
+      "lang": "js",
+      "files": 454,
+      "nt": 197,
+      "r": -0.22
+    },
+    "spotify-player": {
+      "lang": "rust",
+      "files": 44,
+      "nt": 41,
+      "r": -0.228
+    },
+    "filestash": {
+      "lang": "js",
+      "files": 192,
+      "nt": 65,
+      "r": -0.339
+    },
+    "jupyterlab": {
+      "lang": "python",
+      "files": 85,
+      "nt": 44,
+      "r": -0.354
+    },
+    "twine": {
+      "lang": "python",
+      "files": 34,
+      "nt": 31,
+      "r": 0.486
+    }
+  }
+}
