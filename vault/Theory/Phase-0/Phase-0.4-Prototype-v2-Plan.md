@@ -19,9 +19,10 @@ Move from "on-poke is a rectangle in the INPUT quadrant" to "on-poke accepting %
 **What's missing:**
 - Mark-aware rendering: `on-poke` accepting `%rumor` renders the same as `on-poke` accepting `%chess-agent-action`
 - Scry-path understanding: `on-peek` at `/x/blog/posts` renders the same as `on-peek` at `/x/chess/state`
-- Sail template detection: inline `;div`, `;span` markup is invisible
 - Library usage detection: `rudder`, `gossip` usage implies UI patterns
 - Visual form selection: everything is a rectangle, not cards/feeds/inputs/boards
+
+**Explicitly out of scope:** Sail template detection. Sail is markup (`;div`, `;input`), not code structure. Detecting it would violate the core thesis that interfaces should emerge from code, not from presentation layers.
 
 ## Architecture
 
@@ -30,11 +31,11 @@ v1 pipeline:
   source → arms → classify → quadrant → size → render(rectangles)
 
 v2 pipeline:
-  source → arms → classify → detect_marks → detect_scry_paths → detect_sail
+  source → arms → classify → detect_marks → detect_scry_paths → detect_libraries
          → map_to_visual_forms → quadrant → size → render(forms)
 ```
 
-The structural analysis (classify → quadrant → size) stays unchanged. Three new detection modules feed into a visual form mapper.
+The structural analysis (classify → quadrant → size) stays unchanged. Three new detection modules (marks, scry paths, libraries) feed into a visual form mapper. All signals come from code structure — types, paths, imports — not from presentation markup.
 
 ## Work Packages
 
@@ -118,26 +119,11 @@ Board:          (map [x=@ud y=@ud] piece)     (spatial map)
 
 ---
 
-### WP4: Sail Template Detection
+### ~~WP4: Sail Template Detection~~ — REMOVED
 
-**What:** Detect inline Sail markup (`;div`, `;span`, etc.) in arm bodies.
+**Why removed:** Sail is markup (`;div`, `;input`, `;span`), not code structure. Detecting Sail templates and rendering from them would be parsing the programmer's explicit UI specification — which is exactly what the project exists to reject. The thesis is code → interface without decoration. Sail is decoration.
 
-**Method:**
-- Scan arm bodies for Sail element patterns: `;tag`, `;tag=attr`, `;tag:"text"`
-- Extract:
-  - Element types (div, span, form, input, button, etc.)
-  - Attribute patterns (style=, class=, id=)
-  - Nesting depth
-  - Content type (static text, dynamic interpolation with `{expr}`)
-- Classify the Sail block:
-  - **Form:** contains `;input`, `;button`, `;select`, `;textarea`
-  - **Feed:** contains repeated `;div` or `;li` in a loop
-  - **Card:** contains structured `;div` with headers and content
-  - **Layout:** contains `;div` with style positioning
-
-**Output:** For each arm containing Sail, a structural summary (element count, nesting, form/feed/card classification).
-
-**Estimated effort:** 3-4 hours.
+The signals we need are in mark types, scry paths, arm structure, and library usage — all structural properties of code, not presentation layers.
 
 ---
 
@@ -212,11 +198,10 @@ Board:          (map [x=@ud y=@ud] piece)     (spatial map)
 | WP1: Mark detection | 2-3 | None |
 | WP2: Mark file analysis | 4-6 | WP1 |
 | WP3: Scry-path interpretation | 3-4 | None |
-| WP4: Sail template detection | 3-4 | None |
 | WP5: Library usage detection | 1-2 | None |
-| WP6: Visual form library | 4-6 | WP2, WP3, WP4 |
-| WP7: Integration & testing | 3-4 | WP1-6 |
-| **Total** | **20-29 hours** | |
+| WP6: Visual form library | 4-6 | WP2, WP3 |
+| WP7: Integration & testing | 3-4 | WP1, WP2, WP3, WP5, WP6 |
+| **Total** | **17-25 hours** | |
 
 ## File Organization
 
@@ -226,8 +211,7 @@ simulations/
 │   ├── hoon_ui_prototype.py          # v1 (existing)
 │   ├── hoon_ui_prototype_v2.py       # v2 (new, enhanced pipeline)
 │   ├── mark_analyzer.py              # WP1+WP2: mark detection & analysis
-│   ├── scry_path_analyzer.py         # WP3: scry-path interpretation
-│   └── sail_detector.py              # WP4: Sail template detection
+│   └── scry_path_analyzer.py         # WP3: scry-path interpretation
 ├── output/
 │   ├── prototype_YYYYMMDD_HHMMSS/    # v1 outputs (existing)
 │   └── prototype_v2_YYYYMMDD_HHMMSS/ # v2 outputs (new)
