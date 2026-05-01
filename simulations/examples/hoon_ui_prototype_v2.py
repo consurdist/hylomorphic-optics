@@ -147,24 +147,30 @@ class V2ArmProfile:
 def resolve_visual_form(arm: V2ArmProfile) -> str:
     """
     Resolve the final visual form from all available signals.
-    Priority: mark > scry > category > default.
+    Priority: mark (on-poke) > scry (on-peek) > library > category.
     """
-    # Mark-based form (highest priority)
-    if arm.poke_visual_form and arm.poke_confidence > 0.4:
+    # Mark-based form — ONLY for on-poke
+    if arm.base.name == 'on-poke' and arm.poke_visual_form and arm.poke_confidence > 0.4:
         arm.form_confidence = arm.poke_confidence
         return arm.poke_visual_form
     
-    # Scry-based form
-    if arm.peek_display_hint and arm.peek_confidence > 0.4:
+    # Scry-based form — for on-peek
+    if arm.base.name == 'on-peek' and arm.peek_display_hint and arm.peek_confidence > 0.3:
         arm.form_confidence = arm.peek_confidence
         return arm.peek_display_hint
     
-    # Library-based form
-    if 'rudder' in arm.library_signals or 'eyre' in arm.library_signals:
-        arm.form_confidence = 0.6
-        return 'form'
-    if 'gossip' in arm.library_signals or 'gossip-sub' in arm.library_signals:
-        arm.form_confidence = 0.6
+    # Library-based form — only for on-poke/peek/watch with no mark/scry signal
+    if arm.base.name in ('on-poke', 'on-watch') and not arm.poke_visual_form:
+        if 'rudder' in arm.library_signals or 'eyre' in arm.library_signals:
+            arm.form_confidence = 0.6
+            return 'form'
+        if 'gossip' in arm.library_signals or 'gossip-sub' in arm.library_signals:
+            arm.form_confidence = 0.6
+            return 'feed'
+    
+    # Subscription → feed
+    if arm.base.category == 'subscription':
+        arm.form_confidence = 0.4
         return 'feed'
     
     # Category-based form

@@ -40,6 +40,7 @@ PATH_SEMANTICS = {
     
     # Spatial/game nouns → boards/maps
     'board': 'board',
+    'game': 'board',
     'grid': 'board',
     'map': 'board',
     'chart': 'chart',
@@ -71,8 +72,12 @@ def classify_path_semantics(path_parts: List[str]) -> tuple:
     if not path_parts:
         return ('card', 0.3, '')
     
-    # Clean parts
-    clean = [p.strip("%'\"").lower() for p in path_parts if p.strip("%'\"")]
+    # Clean parts — skip type annotations (@ud, @t, etc.) and ~ (null)
+    clean = []
+    for p in path_parts:
+        stripped = p.strip("%'\"").lower()
+        if stripped and not stripped.startswith('@') and stripped != '~':
+            clean.append(stripped)
     
     if not clean:
         return ('card', 0.3, '')
