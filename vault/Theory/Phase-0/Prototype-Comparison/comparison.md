@@ -92,40 +92,81 @@ The blog's UI is largely defined by Sail templates and mark files, not by arm st
 
 ---
 
-## Rumors (%rumors) — Reference Only
+## Rumors (%rumors)
 
 ### Actual UI
 
-The rumors app has a single-view social feed:
-- **Input field** at top: "i heard the strangest thing..." placeholder
-- **Message feed** below: vertical list of posts
-- **User attribution:** each post shows the author's @p name
-- **Links:** some posts contain hyperlinks
-- Purple background, clean minimal design
+The rumors app has a minimal social feed design:
+- **Input field** at top: "i heard the strangest thing..." placeholder text
+- **Message feed** below: vertical scrollable list of anonymous posts
+- **User attribution:** each post shows the author's @p (e.g., "Goy Beam", "The Chaineese Zyn Dynasty")
+- **Links:** some posts contain clickable hyperlinks
+- Purple gradient background with animated color shift (purple → blue → pink)
+- Clean, anonymous, whisper-like aesthetic
 
-### No Generated Layout
+### Source Code Structure
 
-Rumors was not in the reference-apps corpus — we don't have its source code. Including it here as a reference for what a minimal, feed-based Urbit UI looks like.
+Located in `suite/app/rumors.hoon` (329 lines, 15 arms). The app is deceptively rich:
 
-### What This Tells Us About the Prototype's Limits
+**Standard Gall arms (10):** on-init, on-save, on-load, on-poke, on-watch, on-agent, on-peek, on-arvo, on-leave, on-fail
 
-The rumors UI is extremely simple: an input field and a scrollable feed. From the code structure, we'd expect:
-- `on-poke` accepting a text mark → input field (prototype would get this right)
-- `on-watch` on an updates path → live feed (prototype would get this right)
-- `on-peek` returning recent posts → feed content (prototype would get this right)
+**Custom arms (5):** state-0-to-1 through state-3-to-4 (state migrations), update-widget
 
-But the prototype would render these as three rectangles labeled "on-poke", "on-watch", "on-peek" — not as an input field with placeholder text and a scrollable message feed. The spatial assignment would be correct. The visual form would be entirely wrong.
+**Key code patterns:**
+- Uses `rudder` library for HTTP page steering (not direct Sail templates)
+- Uses `gossip` library for peer-to-peer rumor spreading
+- `on-poke` handles `%handle-http-request` (Eyre web server integration)
+- `on-peek` at path `/x/rumors` returns the fresh rumors list
+- `on-watch` on `/~/gossip/source` sends existing rumors to new subscribers
+- `update-widget` contains inline Sail markup (`;div`, `;span`, `;style`) for a profile widget
+- Has Easter eggs: April Fools' Day anomaly, markov chain text generation, pals integration
+
+**The UI is NOT in a separate webui file.** It's defined inline in `on-poke` via the `rudder` steering library, with a separate profile widget in `update-widget`.
+
+### Generated Layout
+
+Quadrant-based layout with 11 arms:
+- **Q0 (NAV):** (empty)
+- **Q1 (DISPLAY):** on-peek
+- **Q2 (INPUT):** on-poke
+- **Q3 (LIVE):** on-watch, on-agent, on-leave
+
+### Critical Comparison
+
+**What the prototype got RIGHT:**
+- `on-poke` correctly placed in INPUT — it handles the HTTP request that processes user-submitted rumors. Correct.
+- `on-peek` correctly placed in DISPLAY — it returns the rumors list. Correct.
+- `on-watch` correctly placed in LIVE — it sends facts to subscribers watching for new rumors. Correct.
+- The layout is simple and sparse (11 arms) — matches the app's minimal design.
+- The quadrant balance (INPUT + DISPLAY + LIVE, no NAV) matches the actual UI: a feed with an input field and live updates, no navigation structure.
+
+**What the prototype got WRONG:**
+- **No rudder detection.** The actual UI uses the `rudder` library for HTTP page steering. The prototype doesn't detect library usage as a UI signal. `on-poke` handles `%handle-http-request` via rudder, but the prototype sees it as a generic action arm.
+- **No Sail template detection in update-widget.** The `update-widget` arm (line 261) contains inline Sail markup — `;div`, `;span`, `;style` with CSS animations. The prototype classifies it as "utility" because it doesn't match any name pattern. It should be classified as "rendering" with significance ~0.8.
+- **No gossip subscription detection.** The `on-watch` handler watches `/~/gossip/source` for peer-to-peer rumor propagation. The prototype doesn't detect this as a social/feed signal.
+- **Missing the input field.** The actual UI has "i heard the strangest thing..." as placeholder text. The prototype shows "on-poke" as a rectangle — no hint of an input field.
+- **Missing the feed.** The actual UI shows a scrollable message list with user attribution. The prototype shows "on-peek" as a rectangle — no hint of a feed.
+- **No visual form.** The spatial assignment is correct but the visual output is meaningless to a user. "on-poke" doesn't communicate "type your rumor here".
+
+**Score: 6/10 for spatial assignment, 1/10 for visual form.**
+
+Rumors is actually the best test case for the prototype because:
+1. The app IS simple — just an input field and a feed
+2. The arm structure maps cleanly to UI roles
+3. The spatial assignment is almost perfect
+
+But even in this best case, the prototype can't produce a recognizable UI. The gap between "on-poke in INPUT quadrant" and "text input with placeholder" is the entire semantic inference problem.
 
 ---
 
 ## Summary Assessment
 
-| Aspect | Astrolabe | Blog | Rumors (expected) |
-|--------|-----------|------|-------------------|
-| Quadrant assignment | Good (7/10) | Fair (3/10) | Would be OK (5/10) |
-| Visual form | Poor (2/10) | Poor (1/10) | Would be poor (1/10) |
-| Element count accuracy | Good (35 vs ~20 visible elements) | Poor (10 vs ~15 visible elements) | N/A |
-| Missing major features | Starmap, identity cards | Editor, sidebar, themes | Feed, input placeholder |
+| Aspect | Astrolabe | Blog | Rumors |
+|--------|-----------|------|--------|
+| Quadrant assignment | Good (7/10) | Fair (3/10) | Good (6/10) |
+| Visual form | Poor (2/10) | Poor (1/10) | Poor (1/10) |
+| Element count accuracy | Good (35 vs ~20 visible elements) | Poor (10 vs ~15 visible elements) | Good (11 vs ~5 visible elements) |
+| Missing major features | Starmap, identity cards | Editor, sidebar, themes | Input placeholder, feed rendering, Sail markup |
 
 ### The Pattern
 
