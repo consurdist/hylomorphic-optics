@@ -474,19 +474,77 @@ def render_layout_v2(elements: List[V2LayoutElement], app_name: str,
                                           radius=3, fill=elem.color, outline=bg)
         
         elif form == 'board':
-            # Grid with pieces
-            draw.rectangle([x0, y0, x1, y1], fill=bg, outline=elem.color, width=1)
-            size = min(x1 - x0, y1 - y0) - 4
-            grid = 3
-            gs = size // grid
-            gx0 = x0 + ((x1 - x0) - size) // 2 + 2
-            gy0 = y0 + ((y1 - y0) - size) // 2 + 2
-            for r in range(grid):
-                for c in range(grid):
-                    cx = gx0 + c * gs
-                    cy = gy0 + r * gs
-                    if cx + gs < x1 and cy + gs < y1:
-                        draw.rectangle([cx, cy, cx + gs - 1, cy + gs - 1], outline=(100, 100, 100))
+            # Chess board: 8x8 grid with alternating colors
+            draw.rectangle([x0, y0, x1, y1], fill=(20, 20, 20), outline=elem.color, width=1)
+            
+            # Calculate cell size for 8x8 grid
+            margin = 3
+            avail_w = x1 - x0 - margin * 2
+            avail_h = y1 - y0 - margin * 2
+            cell_size = min(avail_w, avail_h) // 8
+            
+            if cell_size >= 3:
+                board_size = cell_size * 8
+                bx0 = x0 + (x1 - x0 - board_size) // 2
+                by0 = y0 + (y1 - y0 - board_size) // 2
+                
+                # Default starting position (from chess sur definition)
+                default_pieces = {
+                    ('a', 1): ('white', 'rook'), ('b', 1): ('white', 'knight'),
+                    ('c', 1): ('white', 'bishop'), ('d', 1): ('white', 'queen'),
+                    ('e', 1): ('white', 'king'), ('f', 1): ('white', 'bishop'),
+                    ('g', 1): ('white', 'knight'), ('h', 1): ('white', 'rook'),
+                    ('a', 2): ('white', 'pawn'), ('b', 2): ('white', 'pawn'),
+                    ('c', 2): ('white', 'pawn'), ('d', 2): ('white', 'pawn'),
+                    ('e', 2): ('white', 'pawn'), ('f', 2): ('white', 'pawn'),
+                    ('g', 2): ('white', 'pawn'), ('h', 2): ('white', 'pawn'),
+                    ('a', 7): ('black', 'pawn'), ('b', 7): ('black', 'pawn'),
+                    ('c', 7): ('black', 'pawn'), ('d', 7): ('black', 'pawn'),
+                    ('e', 7): ('black', 'pawn'), ('f', 7): ('black', 'pawn'),
+                    ('g', 7): ('black', 'pawn'), ('h', 7): ('black', 'pawn'),
+                    ('a', 8): ('black', 'rook'), ('b', 8): ('black', 'knight'),
+                    ('c', 8): ('black', 'bishop'), ('d', 8): ('black', 'queen'),
+                    ('e', 8): ('black', 'king'), ('f', 8): ('black', 'bishop'),
+                    ('g', 8): ('black', 'knight'), ('h', 8): ('black', 'rook'),
+                }
+                
+                piece_symbols = {
+                    'king': 'K', 'queen': 'Q', 'rook': 'R',
+                    'bishop': 'B', 'knight': 'N', 'pawn': 'P',
+                }
+                
+                files = 'abcdefgh'
+                
+                for row in range(8):
+                    for col in range(8):
+                        cx = bx0 + col * cell_size
+                        cy = by0 + row * cell_size
+                        
+                        # Alternating colors
+                        is_light = (row + col) % 2 == 0
+                        cell_color = (240, 217, 181) if is_light else (181, 136, 99)
+                        draw.rectangle([cx, cy, cx + cell_size - 1, cy + cell_size - 1],
+                                      fill=cell_color)
+                        
+                        # Draw piece if present
+                        file_letter = files[col]
+                        rank = 8 - row
+                        piece = default_pieces.get((file_letter, rank))
+                        if piece and cell_size >= 6:
+                            side, ptype = piece
+                            symbol = piece_symbols.get(ptype, '?')
+                            piece_color = (40, 40, 40) if side == 'white' else (10, 10, 10)
+                            
+                            try:
+                                piece_font = ImageFont.truetype(
+                                    "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+                                    max(cell_size - 2, 6))
+                                tx = cx + cell_size // 2
+                                ty = cy + cell_size // 2
+                                draw.text((tx, ty), symbol, fill=piece_color,
+                                         font=piece_font, anchor="mm")
+                            except:
+                                pass
         
         elif form == 'chart':
             # Circle with points
