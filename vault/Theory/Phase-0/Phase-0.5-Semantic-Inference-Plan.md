@@ -51,13 +51,15 @@ Three work streams, pursued in priority order. Each stream produces standalone r
 - Parse `mar/*.hoon` to extract actual type definitions, not just pattern matching
 - Map Hoon types to visual field schemas: `@t` → text input, `(list item)` → feed, `(map [x y] piece)` → board
 - Priority marks: chess moves, blog-action variants, rumor types
+- **MITNEA calibration:** For each mark, document whether the type extraction succeeds without annotation. Marks where inference fails define the MITNEA boundary.
 - **Effort:** 4-6 hours
-- **Deliverable:** `mark_type_extractor.py` module, updated mark_analyzer.py
+- **Deliverable:** `mark_type_extractor.py` module, updated mark_analyzer.py, MITNEA boundary notes
 
 **A2. Chess board rendering**
 - Detect `(map [file=@ud rank=@ud] piece)` type from chess mark files
 - Render 8×8 grid with alternating colors, piece indicators
 - This is the litmus test: can structural analysis produce a specific, recognizable visual form?
+- **MITNEA calibration:** If the board renders from type alone, no annotation needed. If it requires knowing "chess = 8×8 grid", that knowledge is MITNEA.
 - **Effort:** 2-3 hours
 - **Deliverable:** Board form with chess-specific rendering in prototype v3
 
@@ -65,14 +67,16 @@ Three work streams, pursued in priority order. Each stream produces standalone r
 - Check arm body for actual library usage, not just imports
 - `on-poke` that calls `steer:rudder` → form; `on-poke` that doesn't → card
 - Reduces false positives (gora's rudder import shouldn't make on-save a form)
+- **MITNEA calibration:** Library signals are structural (imports are code). But knowing "rudder = web forms" is domain knowledge. Document where the structural signal ends and the domain assumption begins.
 - **Effort:** 2-3 hours
 - **Deliverable:** Updated resolve_visual_form with arm-level library signals
 
 **A4. Full reference app run with fixes**
 - Run prototype v3 on all 10 reference apps with A1-A3 fixes
 - Generate comparison v3 against actual UI screenshots
+- **MITNEA calibration:** For each app, document which visual elements were inferred from structure alone and which required external knowledge (mark types, domain conventions). This defines per-app MITNEA requirements.
 - **Effort:** 2-3 hours
-- **Deliverable:** Prototype-v3-Comparison directory, v3 report
+- **Deliverable:** Prototype-v3-Comparison directory, v3 report, MITNEA calibration table
 
 **Stream A total: 10-15 hours**
 
@@ -88,6 +92,7 @@ Three work streams, pursued in priority order. Each stream produces standalone r
 - Tokenize function/variable names across Python/JS corpus
 - Classify tokens into semantic categories: spatial, interactive, display, data, navigation, state
 - Test: does token category density predict UI presence within language?
+- **MITNEA calibration:** If name-based classification works, no annotation needed. If it fails on poorly-named code (x, tmp, process_data), that's a MITNEA boundary — annotation would help where naming conventions fail.
 - **Effort:** 4-6 hours
 - **Deliverable:** `linguistic_analyzer.py`, Phase-0.5-Linguistic-Report.md
 
@@ -95,6 +100,7 @@ Three work streams, pursued in priority order. Each stream produces standalone r
 - Detect Flask/Django/FastAPI route decorators and their HTTP methods
 - Classify: GET routes → display, POST routes → input/action, WebSocket → live
 - Map route structure to UI element types
+- **MITNEA calibration:** Route decorators are structural (they're code). But knowing that `@app.route('/posts')` is a "feed" requires domain knowledge of REST conventions. Document this boundary.
 - **Effort:** 3-4 hours
 - **Deliverable:** `python_api_surface.py`, integration with predictive_analysis.py
 
@@ -102,12 +108,14 @@ Three work streams, pursued in priority order. Each stream produces standalone r
 - Extract type annotations from TypeScript files
 - Map type patterns to UI archetypes: `(Event) → State` → event handler, `() → Html` → render
 - Test on cal.com, affine, nocodb (large TS codebases)
+- **MITNEA calibration:** TypeScript types are structural (they're in the code). But the mapping from type patterns to UI forms requires domain knowledge. Document which mappings succeed from structure alone.
 - **Effort:** 3-4 hours
 - **Deliverable:** `ts_type_analyzer.py`, Phase-0.5-Type-Report.md
 
 **B4. Compositional architecture test (Approach 8)**
 - Combine Stage 1 (structural fingerprint from Phase C) with Stage 2 (semantic from B1-B3)
 - Test: does the combined model predict UI characteristics better than either alone?
+- **MITNEA calibration:** The compositional model defines a MITNEA framework — Stage 1 requires no annotation (structural), Stage 2 may require annotation where semantic inference fails. Document the combined MITNEA requirements.
 - **Effort:** 2-3 hours
 - **Deliverable:** Phase-0.5-Compositional-Report.md
 
@@ -115,9 +123,51 @@ Three work streams, pursued in priority order. Each stream produces standalone r
 
 ---
 
+### Entropy Phase: Information-Theoretic Analysis (Approach 6)
+
+**Goal:** Test whether information-theoretic measures of code capture semantic weight independent of naming, types, and framework patterns.
+
+**Why here (after A+B, before C):** Streams A and B test deterministic semantic inference (marks, names, types). The entropy approach is statistical and framework-independent. If it works, it's the most generalizable finding. If it doesn't, we know that from the data before synthesizing.
+
+**Why it matters:** Entropy is the only approach that's truly language-agnostic and framework-independent. It doesn't rely on naming conventions (approach 1), type systems (approach 2), or framework patterns (approach 4). If entropy captures semantic information, it would be the holy grail — a universal signal that works everywhere without domain knowledge.
+
+**Computational kinetics connection:** Entropy of operational distributions (branch entropy, loop entropy, call entropy) is a natural extension of the computational kinetics dimension. Instead of measuring MEAN density (what we do now), entropy measures DISTRIBUTION SHAPE — how unevenly operations are distributed across code. A file with 50% branches in one function has different entropy than a file with branches evenly distributed, even if the mean is the same.
+
+**Work packages:**
+
+**E1. Token entropy analysis**
+- Compute Shannon entropy of token distributions within files
+- Test: does token entropy predict UI properties independent of org/comp density?
+- **MITNEA calibration:** Entropy is purely structural — it requires no domain knowledge. If it predicts UI properties, that's inference without any annotation.
+- **Effort:** 2-3 hours
+- **Deliverable:** `entropy_analyzer.py`, initial entropy results
+
+**E2. Operational entropy analysis**
+- Compute entropy of branch, loop, call, and arithmetic distributions
+- Test: does operational distribution SHAPE (not just mean density) predict UI characteristics?
+- **Computational kinetics extension:** This extends the kinetics dimension from mean density to distribution entropy
+- **Effort:** 2-3 hours
+- **Deliverable:** Operational entropy results, kinetics dimension refinement
+
+**E3. Kolmogorov complexity proxy**
+- Use compression ratio as a proxy for Kolmogorov complexity
+- Test: does compressibility predict UI properties? (Simple UIs → compressible code?)
+- **Effort:** 1-2 hours
+- **Deliverable:** Compression ratio analysis
+
+**E4. Entropy vs structure vs semantics comparison**
+- Compare predictive value of entropy vs structural dimensions vs semantic signals
+- Test: does entropy add signal beyond what structure and semantics provide?
+- **Effort:** 1-2 hours
+- **Deliverable:** Phase-0.5-Entropy-Report.md
+
+**Entropy phase total: 6-10 hours**
+
+---
+
 ### Stream C: Theoretical Synthesis
 
-**Goal:** Formalize the findings into a coherent framework.
+**Goal:** Formalize the findings into a coherent framework. Includes MITNEA formalization.
 
 **Work packages:**
 
@@ -141,14 +191,22 @@ Three work streams, pursued in priority order. Each stream produces standalone r
 
 ---
 
+## Execution Sequence
+
+1. **Stream A** (Hoon deepening) — first, extends existing prototype
+2. **Stream B** (Python/JS extension) — parallel with A if resources allow
+3. **Entropy Phase** (information-theoretic) — after A+B, before synthesis. Tests the most generalizable approach
+4. **Stream C** (synthesis) — last, integrates all findings into coherent framework including MITNEA formalization
+
 ## Total Effort
 
 | Stream | Hours | Priority |
 |--------|-------|----------|
 | A: Deepen Hoon inference | 10-15 | First |
-| B: Extend to Python/JS | 12-17 | Second (parallel with A if resources allow) |
-| C: Theoretical synthesis | 4-6 | After A+B |
-| **Total** | **26-38 hours** | **~1 week** |
+| B: Extend to Python/JS | 12-17 | Second (parallel with A) |
+| Entropy: Information-theoretic | 6-10 | Third (after A+B) |
+| C: Theoretical synthesis | 4-6 | Last |
+| **Total** | **32-48 hours** | **~1-1.5 weeks** |
 
 ## Success Criteria
 
@@ -159,15 +217,18 @@ Three work streams, pursued in priority order. Each stream produces standalone r
 
 ### Target (Phase 0.5 is a success if):
 - 3+ reference apps have recognizable UI elements (not just correct form types)
-- Python API surface extraction works on Flask/Django apps
-- The compositional architecture is validated empirically
-
-### Stretch (Phase 0.5 is a breakthrough if):
-- The prototype generates a layout that a human could mistake for a real UI
-- Cross-language semantic inference works (not just within-language)
-- A third dimension is found in the semantic layer (not structural)
-
+```
 ## File Organization
+
+simulations/examples/
+├── mark_type_extractor.py                   # Stream A1
+├── linguistic_analyzer.py                   # Stream B1
+├── python_api_surface.py                    # Stream B2
+├── ts_type_analyzer.py                      # Stream B3
+├── entropy_analyzer.py                      # Entropy Phase
+├── hoon_ui_prototype_v3.py                  # Stream A4
+└── ...
+```
 
 ```
 vault/Theory/Phase-0/
@@ -175,10 +236,12 @@ vault/Theory/Phase-0/
 ├── Phase-0.5-Hoon-Deep-Dive-Report.md       # Stream A results
 ├── Phase-0.5-Linguistic-Report.md           # Stream B1 results
 ├── Phase-0.5-Type-Report.md                 # Stream B3 results
+├── Phase-0.5-Entropy-Report.md              # Entropy phase results
 ├── Phase-0.5-Compositional-Report.md        # Stream B4 results
-├── Phase-0-Synthesis.md                     # Stream C1 results
+├── Phase-0.5-MITNEA-Calibration.md          # MITNEA boundary documentation
+├── Phase-0-Synthesis.md                     # Stream C results
 └── ...
-
+```
 simulations/examples/
 ├── mark_type_extractor.py                   # Stream A1
 ├── linguistic_analyzer.py                   # Stream B1

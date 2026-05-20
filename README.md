@@ -6,11 +6,56 @@ This project develops a first-principles theory of how computational structures 
 
 The practical goal: given code (Hoon, targeting Urbit), infer the significance of each element from its structural, semantic, and functional properties, then generate an interface that emerges from that structure. No CSS. No explicit layout. MITNEA — Minimum Information-Theoretically Necessary Annotation only.
 
+## Key Findings
+
+### Code structure is two-dimensional
+
+Analysis of 44,648 files across 50 repositories and 4 languages (Python, JavaScript, Rust, Hoon) reveals that code structure has two independent dimensions:
+
+- **Hylomorphic Optics (organizational):** How code is arranged — module structure, import density, class hierarchy
+- **Computational Kinetics (computational):** What code computes — branch density, loop frequency, operation count
+
+These dimensions are orthogonal (r ≈ 0) and universal across languages. Every codebase occupies a position in (optics, kinetics) space.
+
+### Structure constrains, semantics selects
+
+Structural analysis predicts the UI container — layout, hierarchy, density. Semantic analysis (mark types, scry paths, naming conventions) must provide the content — what the UI shows and does. Neither alone is sufficient. The compositional architecture:
+
+- **Stage 1:** Structural fingerprint → container type
+- **Stage 2:** Semantic signals → content type
+- **Combined:** Recognizable UI elements
+
+### The prototype works
+
+A Hoon UI generator produces LCARS-inspired layouts from source code, purely imperative — no hand-coded layouts. The v2 prototype detects:
+
+- **Mark types:** blog-action → buttons, chess-agent-action → buttons, handle-http-request → form
+- **Scry paths:** /x/rumors → feed, /x/game → board, /x/posts → feed
+- **Library signals:** rudder → web form, gossip → social feed
+- **10 visual forms:** input, feed, form, table, buttons, card, board, chart, toggle, nav
+
 ## What's Here
+
+### Analysis Scripts
+
+```
+simulations/examples/
+├── structural_analyzer.py         # Phase A: cross-language structural analysis
+├── predictive_analysis.py         # Phase B: UI prediction + logistic regression
+├── fingerprint_analysis.py        # Phase C: 2D code fingerprint per repo
+├── hoon_ast_parser.py             # Phase 0.3: Hoon AST analysis
+├── nock_analyzer.py               # Phase 0.3: Nock opcode profiling
+├── mark_analyzer.py               # Prototype v2: mark detection + analysis
+├── scry_path_analyzer.py          # Prototype v2: scry path interpretation
+├── hoon_ui_prototype.py           # Prototype v1: basic quadrant layout
+├── hoon_ui_prototype_v2.py        # Prototype v2: mark-aware rendering
+├── interface_comparison.py        # Phase 0.1: optical interface comparison
+└── ray_tracing_demo.py            # Phase 0.1: information ray propagation
+```
 
 ### Working Simulation Engine
 
-A Python-based digital optics simulator that models information propagation through interface boundaries. Currently validates:
+A Python-based digital optics simulator that models information propagation through interface boundaries:
 
 - **Ray tracing** through multi-medium interface regions with refraction at boundaries
 - **Interface comparison** using optical quality metrics (aberration scoring, focal analysis)
@@ -19,20 +64,13 @@ A Python-based digital optics simulator that models information propagation thro
 ```
 simulations/
 ├── core/
-│   ├── digital_optics_simulator.py    # Core engine
+│   ├── digital_optics_simulator.py    # Core engine (652 lines)
 │   └── digital_optics_marimo.py       # Interactive reactive notebook
-├── examples/
-│   ├── ray_tracing_demo.py            # Information ray propagation
-│   └── interface_comparison.py        # Comparative interface analysis
-├── analysis/lcars/                    # LCARS pattern extraction tools
-└── tests/                             # Test suite (12/12 passing)
-```
-
-Run:
-```bash
-cd simulations/
-pip install numpy matplotlib
-python digital_optics_simulator.py
+├── examples/                          # All analysis scripts (above)
+├── output/
+│   └── prototype_v2_YYYYMMDD_HHMMSS/  # Generated UI layouts
+└── tests/
+    └── test_digital_optics.py         # Test suite (12/12 passing)
 ```
 
 ### Theoretical Framework
@@ -43,67 +81,89 @@ Formal mathematical definitions in `vault/Theory/`:
 - **Fermat's Principle of Least Cognitive Time** — information finds paths minimizing cognitive resistance
 - **Lensmaker's Equation for Interface Design** — focal properties of interface elements
 - **Three-layer significance model** — primordial (perceptual biases), phenomenological (relational appearance), structural (intrinsic importance)
-
-The key insight: **structural importance is intrinsic** (what an element does), **phenomenological intensity is relational** (how it appears relative to other elements). These are different kinds of properties that must be computed separately.
+- **Computational kinetics** — the independent second dimension of code structure
 
 ### Empirical Research
 
-Analysis of 474 Star Trek LCARS interface screens (HD frame captures, 1920p+), providing empirical grounding for the optical metaphor:
+**LCARS analysis (Phase 0.2):** 474 Star Trek LCARS interface screens analyzed:
+- Complexity constrained (mean 0.289, range 0.134-0.420)
+- Quadrant balance deliberate (variance 0.003)
+- Color coding validated (gold 57%, purple 11%, red 10%)
+- Primordial triggers reserved (95% normal, 1% red alerts)
 
-- **Complexity analysis:** mean 0.289 (range 0.134-0.420), confirming LCARS constrains visual complexity
-- **Quadrant balance:** variance 0.003 — layouts are deliberately balanced across all four quadrants
-- **Functional distribution:** screens → science/operations, consoles → engineering/tactical, PADDs → operations/medical
-- **Color validation:** gold (57%), purple (11%), red (10%) match prescribed departmental coding
-- **Alert rarity:** 95% normal status, only 1% red alerts — primordial triggers are deliberately reserved
-- **Layout dominance:** 39% quadrant, 31% complex mixed — quadrant system is the primary organizational pattern
+**Structural analysis (Phase 0.4):** 44,648 files across 4 languages:
+- Orthogonality confirmed (r < 0.05)
+- Within-language prediction: Python r=0.81, JavaScript r=0.64
+- No third structural dimension found
 
-LCARS is a case study, not a specification — it demonstrates **imperative vectoring of UI in arbitrary environments** with a minimalist aesthetic.
+**Prototype comparison (v1 vs v2):** 3 Urbit apps compared against actual UIs:
+- Astrolabe: 7/4 (spatial/form) — search → nav, actions → buttons
+- Blog: 5/3 — mark detection (blog-action), scry paths (%md)
+- Rumors: 6/4 — rudder library detected, feed form from scry path
+
+## Limitations
+
+1. **Cross-language prediction fails.** R² < 0.03 when languages are mixed. Each language has a distinct structural baseline — any structural-to-semantic mapping must be language-specific.
+
+2. **Structure doesn't predict semantics.** Organizational and computational dimensions describe HOW code is arranged and WHAT it computes, not WHAT ROLE it plays. UI presence is a functional property, not a structural one.
+
+3. **Visual form scores are low (4/10).** The prototype correctly assigns elements to quadrants and selects appropriate form types, but the rendered forms are schematic — rectangles with different colors, not recognizable UI elements.
+
+4. **Sail templates excluded.** Hoon's Sail is markup (HTML in Hoon syntax). Detecting it would violate the core thesis. Apps driven primarily by Sail (like blog) are the hardest case for the prototype.
+
+5. **Rust is the exception.** Rust UI code (iced, egui) is structurally similar to non-UI code. The 2D fingerprint doesn't predict UI in Rust.
+
+6. **MITNEA boundary undefined.** We know annotation is needed where inference fails, but haven't empirically calibrated the threshold.
 
 ## Project Phases
 
-| Phase | Status | Focus |
-|-------|--------|-------|
-| 0.1 | **Complete** | Optical metaphor formalization, simulation framework |
-| 0.2 | **Complete** | LCARS empirical validation — 474 HD images, Pattern Library validated |
-| 0.3 | Planned | Hoon AST and Nock structure analysis |
-| Applied | Post-research | Imperative UI generation engine |
+| Phase | Status | Key Result |
+|-------|--------|------------|
+| 0.1 | **Complete** | Optical metaphor formalized, simulation framework |
+| 0.2 | **Complete** | LCARS principles extracted, 474 HD images analyzed |
+| 0.3 | **Complete** | Hoon AST + Nock analysis, orthogonality discovered |
+| 0.4 | **Complete** | Orthogonality universal, 2D fingerprint predictive, prototype v1+v2 |
+| 0.5 | **Planned** | Semantic inference — 3 streams + entropy phase |
+| 1 | **Future** | Applied implementation — imperative UI generation |
 
 ## Key Documents
 
-For the theoretical foundation:
+Foundational theory:
 - `vault/Theory/Toward a New Theory of Digital Optics.md` — foundational paper
 - `vault/Theory/Phase-0/Digital Optics Dictionary.md` — mathematical definitions
-- `vault/Theory/Phase-0/Phase-0-Progress-Report.md` — current status and findings
+- `vault/Theory/Phase-0/Phase-0.4-Cogitations-Structure-Semantics-Gap.md` — the structure-to-semantics gap analysis
 
-For critical analysis of the framework:
-- `vault/Theory/Agent-Critical-Analysis.md` — identified tensions and refinements
-- `vault/Theory/Phenomenological-Structural-Boundary.md` — layer boundary elaboration
+Current status:
+- `vault/Theory/Phase-0/Phase-0-Progress-Report.md` — phase status
+- `vault/Theory/Phase-0/Phase-0.4-Summary.md` — Phase 0.4 complete summary
+- `vault/Theory/Phase-0/Phase-0.5-Semantic-Inference-Plan.md` — next phase plan
 
-## Philosophical Foundation
+Prototype comparisons:
+- `vault/Theory/Phase-0/Prototype-v2-Comparison/comparison_v2.md` — v2 vs actual UIs
 
-**Hylomorphic** — from Aristotle's hylomorphism:
-- **Hyle** (ὕλη): computational matter — code, data, intent
-- **Morphe** (μορφή): emergent form — interface, presentation
-- **Optics**: propagation — how matter takes form through attention space
-
-The name captures the project's ambition: not another UI framework, but a theory of how interfaces *naturally emerge* from computation.
+Critical analysis:
+- `vault/Theory/Agent-Critical-Analysis.md` — tensions and refinements
+- `vault/Theory/Fallback-Research-Options-Semantic-Inference.md` — 8 approaches catalogued
 
 ## Getting Started
 
 ```bash
-# Clone with submodule
+# Clone
 git clone --recurse-submodules https://github.com/fischsauce/hylomorphic-optics.git
 cd hylomorphic-optics
 
 # Set up environment
 cd simulations/
-pip install numpy matplotlib
+pip install numpy matplotlib Pillow
 
-# Run the core simulation
-python digital_optics_simulator.py
+# Run structural analysis
+python examples/structural_analyzer.py
 
-# Try ray tracing
-python examples/ray_tracing_demo.py
+# Generate a UI from Hoon source
+python examples/hoon_ui_prototype_v2.py
+
+# Run the optical simulation
+python core/digital_optics_simulator.py
 
 # Run tests
 python tests/test_digital_optics.py
@@ -111,12 +171,14 @@ python tests/test_digital_optics.py
 
 ## Target Environment
 
-Urbit (Hoon/Nock) — chosen for its mathematical purity and first-principles computing model. Nock's simplicity (7 opcodes) makes it an ideal substrate for testing whether significance can be inferred from primitive computational structures. The principles should generalize beyond Urbit.
+Urbit (Hoon/Nock) — chosen for its mathematical purity and first-principles computing model. Nock's simplicity (12 opcodes) makes it an ideal substrate for testing whether significance can be inferred from primitive computational structures. Hoon's mark system and scry paths provide structurally explicit semantic signals that other languages lack.
+
+The principles generalize: the structural dimensions (optics + kinetics) are universal. The semantic inference approaches (linguistic, API surface, type analysis) extend to Python, JavaScript, and Rust.
 
 ## Status
 
-Phase 0 foundational research. The optical metaphor has been formalized mathematically and validated through simulation. Current focus: empirical LCARS analysis and preparation for Hoon/Nock structure analysis.
+Phase 0 foundational research — **complete through 0.4**. Two universal structural dimensions confirmed empirically. Prototype v2 generates differentiated UI layouts from Hoon source code using mark-aware rendering. Phase 0.5 (semantic inference) is planned. The theoretical foundation is sound; the remaining work is extending semantic inference and building the applied implementation.
 
 ---
 
-*Hylomorphic Optics — where computation meets form.*
+*Hylomorphic Optics + Computational Kinetics — where computation meets form.*
