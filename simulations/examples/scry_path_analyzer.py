@@ -169,39 +169,71 @@ def detect_scry_endpoints(source: str) -> List[ScryEndpoint]:
     return endpoints
 
 
-def detect_library_signals(source: str) -> Dict[str, str]:
+def detect_library_signals(source: str, arm_name: str = None) -> Dict[str, str]:
     """
     Detect UI-relevant library usage from imports and usage.
+    If arm_name is provided, check only that arm's body for actual usage.
     Returns dict of library → ui_pattern.
     """
     signals = {}
     
-    # Check imports (/+ lines)
+    # Check imports (/+ lines) — only as hints, not direct signals
     imports = re.findall(r'^/\+\s+(.+)$', source, re.MULTILINE)
     import_str = ' '.join(imports).lower()
     
-    if 'rudder' in import_str:
-        signals['rudder'] = 'web_form'
-    if 'gossip' in import_str:
-        signals['gossip'] = 'social_feed'
-    if 'pals' in import_str:
-        signals['pals'] = 'social_graph'
-    if 'markov' in import_str:
-        signals['markov'] = 'text_generation'
-    if 'default-agent' in import_str:
-        signals['default-agent'] = 'boilerplate'
+    imported_libs = set()
+    if 'rudder' in import_str: imported_libs.add('rudder')
+    if 'gossip' in import_str: imported_libs.add('gossip')
+    if 'pals' in import_str: imported_libs.add('pals')
+    if 'markov' in import_str: imported_libs.add('markov')
+    if 'default-agent' in import_str: imported_libs.add('default-agent')
     
-    # Check for HTTP request handling in on-poke
-    if '%handle-http-request' in source:
+    # If no arm specified, return file-level signals
+    if arm_name is None:
+        if 'rudder' in import_str: signals['rudder'] = 'web_form'
+        if 'gossip' in import_str: signals['gossip'] = 'social_feed'
+        if 'pals' in import_str: signals['pals'] = 'social_graph'
+        if 'default-agent' in import_str: signals['default-agent'] = 'boilerplate'
+        if '%handle-http-request' in source: signals['eyre'] = 'web_ui'
+        if '/~/gossip/source' in source: signals['gossip-sub'] = 'peer_feed'
+        if '%profile' in source and '%command' in source: signals['profile-widget'] = 'widget'
+        return signals
+    
+    # Per-arm: check if THIS arm actually uses the library
+    arm_pattern = rf'\+\+\s*{re.escape(arm_name)}\s*\n((?:[^\+].*\n)*?)(?:\+\+|$)'
+    arm_match = re.search(arm_pattern, source)
+    if not arm_match:
+        return signals
+    
+    arm_body = arm_match.group(1)
+    
+    # Rudder usage: actual calls to rudder functions
+    if 'rudder' in imported_libs:
+        if any(p in arm_body for p in ['steer:rudder', 'point:rudder', '(fours:rudder',
+                                        'fours:rudder', '(rudder ', 'order:rudder']):
+            signals['rudder'] = 'web_form'
+    
+    # Gossip usage
+    if 'gossip' in imported_libs:
+        if any(p in arm_body for p in ['invent:gossip', 'source:gossip', '/~/gossip',
+                                        'give-gossip']):
+            signals['gossip'] = 'social_feed'
+    
+    # Eyre/HTTP: %handle-http-request handling
+    if '%handle-http-request' in arm_body:
         signals['eyre'] = 'web_ui'
     
-    # Check for gossip subscription patterns
-    if '/~/gossip/source' in source:
+    # Gossip subscription
+    if '/~/gossip/source' in arm_body:
         signals['gossip-sub'] = 'peer_feed'
     
-    # Check for profile/widget patterns
-    if '%profile' in source and '%command' in source:
+    # Profile widget
+    if '%profile' in arm_body and '%command' in arm_body:
         signals['profile-widget'] = 'widget'
+    
+    # Default agent (always available, low signal)
+    if 'default-agent' in imported_libs and 'def' in arm_body:
+        signals['default-agent'] = 'boilerplate'
     
     return signals
 

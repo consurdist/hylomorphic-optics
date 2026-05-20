@@ -212,14 +212,22 @@ def analyze_hoon_file_v2(filepath: str, mark_profiles: Dict[str, MarkProfile] = 
     scry_endpoints = detect_scry_endpoints(source)
     primary_scry_hint, primary_scry_conf = get_primary_display_hint(scry_endpoints)
     
-    # Detect library signals
+    # Detect library signals (file-level for import check, per-arm for usage)
     lib_signals = detect_library_signals(source)
     
     # Enhance each arm
     v2_arms = []
     for arm in v1_arms:
         v2 = V2ArmProfile(base=arm)
-        v2.library_signals = lib_signals
+        
+        # Per-arm library detection
+        arm_libs = detect_library_signals(source, arm.name)
+        if arm_libs:
+            v2.library_signals = arm_libs
+        else:
+            # Fall back to only default-agent for arms with no specific library usage
+            if 'default-agent' in lib_signals:
+                v2.library_signals = {'default-agent': 'boilerplate'}
         
         # Poke enrichment
         if arm.name == 'on-poke' and poke_ui_map:
