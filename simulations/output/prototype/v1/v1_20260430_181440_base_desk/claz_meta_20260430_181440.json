@@ -1,0 +1,196 @@
+{
+  "app_name": "claz",
+  "source_file": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/base/app/claz.hoon",
+  "timestamp": "20260430_181440",
+  "total_arms": 20,
+  "standard_arms": 0,
+  "custom_arms": 20,
+  "arm_profiles": [
+    {
+      "name": "node-url",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "bec",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "poke-spider",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "watch-spider",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "leave-spider",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "prepare-for-command",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "generate",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "batch-to-transactions",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "tape-to-ux",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "zero-ux",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "write-file-transactions",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "do",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "single",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "deed",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "invites",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "parse-registration",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "lock-prep",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "lock",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "register-linear",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "register-conditional",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    }
+  ],
+  "quadrant_distribution": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": []
+  }
+}

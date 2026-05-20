@@ -1,0 +1,250 @@
+{
+  "app_name": "djay",
+  "source_file": "/home/stephen/.hermes/workspace-uui/reference-apps/suite/app/djay.hoon",
+  "timestamp": "20260430_182142",
+  "total_arms": 25,
+  "standard_arms": 0,
+  "custom_arms": 25,
+  "arm_profiles": [
+    {
+      "name": "set-timer",
+      "category": "action",
+      "ui_role": "input",
+      "significance": 0.8,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "handle-command",
+      "category": "action",
+      "ui_role": "input",
+      "significance": 0.8,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "handle-messages",
+      "category": "action",
+      "ui_role": "input",
+      "significance": 0.8,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "handle-message",
+      "category": "action",
+      "ui_role": "input",
+      "significance": 0.8,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "handle-video-details",
+      "category": "action",
+      "ui_role": "input",
+      "significance": 0.8,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "get-details",
+      "category": "data",
+      "ui_role": "display",
+      "significance": 0.7,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "get-video-from-message",
+      "category": "data",
+      "ui_role": "display",
+      "significance": 0.7,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "max-dr",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "cancel-timer",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "start-thread",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "leave-thread",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "watch-chat",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "leave-chat",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "notify-listeners",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "say-now-playing",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "podium-json",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "retry",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "complete-command",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "create-station",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "load-station",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "delete-station",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "skip",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "add-next",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "add-to-library",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "play-next",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    }
+  ],
+  "quadrant_distribution": {
+    "0": [],
+    "1": [
+      "get-details",
+      "get-video-from-message"
+    ],
+    "2": [
+      "set-timer",
+      "handle-command",
+      "handle-messages",
+      "handle-message",
+      "handle-video-details"
+    ],
+    "3": []
+  }
+}

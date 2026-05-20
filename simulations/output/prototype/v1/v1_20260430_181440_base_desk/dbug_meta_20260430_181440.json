@@ -1,0 +1,130 @@
+{
+  "app_name": "dbug",
+  "source_file": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/base/app/dbug.hoon",
+  "timestamp": "20260430_181440",
+  "total_arms": 12,
+  "standard_arms": 0,
+  "custom_arms": 12,
+  "arm_profiles": [
+    {
+      "name": "handle-http-request",
+      "category": "action",
+      "ui_role": "input",
+      "significance": 0.8,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "handle-get-request",
+      "category": "action",
+      "ui_role": "input",
+      "significance": 0.8,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "get-file-at",
+      "category": "data",
+      "ui_role": "display",
+      "significance": 0.7,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "scry",
+      "category": "data",
+      "ui_role": "display",
+      "significance": 0.7,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "authorize-http-request",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "apps",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "threads",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "v-ames",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "v-behn",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "v-clay",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "v-eyre",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "poke",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    }
+  ],
+  "quadrant_distribution": {
+    "0": [],
+    "1": [
+      "get-file-at",
+      "scry"
+    ],
+    "2": [
+      "handle-http-request",
+      "handle-get-request"
+    ],
+    "3": []
+  }
+}

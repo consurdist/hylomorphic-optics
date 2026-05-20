@@ -1,0 +1,70 @@
+{
+  "app_name": "bitcoin",
+  "source_file": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/groundwire/lib/bitcoin.hoon",
+  "timestamp": "20260430_181411",
+  "total_arms": 6,
+  "standard_arms": 0,
+  "custom_arms": 6,
+  "arm_profiles": [
+    {
+      "name": "overhead-weight",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "input-weight",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "output-weight",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "xpub-type",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "adr",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "txu",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    }
+  ],
+  "quadrant_distribution": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": []
+  }
+}

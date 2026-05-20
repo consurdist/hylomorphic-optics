@@ -1,0 +1,183 @@
+[
+  {
+    "app": "mcp-server",
+    "desk": "mcp/app",
+    "total_arms": 13,
+    "categories": {
+      "utility": 2,
+      "action": 2,
+      "subscription": 3,
+      "lifecycle": 5,
+      "data": 1
+    }
+  },
+  {
+    "app": "dbug",
+    "desk": "mcp/lib",
+    "total_arms": 1,
+    "categories": {
+      "utility": 1
+    }
+  },
+  {
+    "app": "default-agent",
+    "desk": "mcp/lib",
+    "total_arms": 10,
+    "categories": {
+      "lifecycle": 5,
+      "action": 1,
+      "subscription": 3,
+      "data": 1
+    }
+  },
+  {
+    "app": "json-utils",
+    "desk": "mcp/lib",
+    "total_arms": 2,
+    "categories": {
+      "utility": 2
+    }
+  },
+  {
+    "app": "mcp",
+    "desk": "mcp/lib",
+    "total_arms": 6,
+    "categories": {
+      "utility": 6
+    }
+  },
+  {
+    "app": "pretty-file",
+    "desk": "mcp/lib",
+    "total_arms": 4,
+    "categories": {
+      "utility": 4
+    }
+  },
+  {
+    "app": "server",
+    "desk": "mcp/lib",
+    "total_arms": 5,
+    "categories": {
+      "utility": 5
+    }
+  },
+  {
+    "app": "skeleton",
+    "desk": "mcp/lib",
+    "total_arms": 10,
+    "categories": {
+      "lifecycle": 5,
+      "action": 1,
+      "subscription": 3,
+      "data": 1
+    }
+  },
+  {
+    "app": "strandio",
+    "desk": "mcp/lib",
+    "total_arms": 83,
+    "categories": {
+      "action": 7,
+      "utility": 65,
+      "data": 9,
+      "navigation": 2
+    }
+  },
+  {
+    "app": "test-agent",
+    "desk": "mcp/lib",
+    "total_arms": 36,
+    "categories": {
+      "utility": 20,
+      "action": 12,
+      "data": 4
+    }
+  },
+  {
+    "app": "test",
+    "desk": "mcp/lib",
+    "total_arms": 7,
+    "categories": {
+      "utility": 6,
+      "action": 1
+    }
+  },
+  {
+    "app": "verb",
+    "desk": "mcp/lib",
+    "total_arms": 13,
+    "categories": {
+      "lifecycle": 5,
+      "action": 1,
+      "subscription": 3,
+      "data": 1,
+      "utility": 3
+    }
+  },
+  {
+    "app": "reg-tester",
+    "desk": "groundwire/app",
+    "total_arms": 11,
+    "categories": {
+      "utility": 1,
+      "lifecycle": 5,
+      "action": 1,
+      "subscription": 3,
+      "data": 1
+    }
+  },
+  {
+    "app": "urb-watcher",
+    "desk": "groundwire/app",
+    "total_arms": 15,
+    "categories": {
+      "lifecycle": 5,
+      "action": 1,
+      "data": 2,
+      "subscription": 3,
+      "utility": 4
+    }
+  },
+  {
+    "app": "bip32",
+    "desk": "groundwire/lib",
+    "total_arms": 31,
+    "categories": {
+      "utility": 30,
+      "action": 1
+    }
+  },
+  {
+    "app": "bip39",
+    "desk": "groundwire/lib",
+    "total_arms": 2,
+    "categories": {
+      "utility": 2
+    }
+  },
+  {
+    "app": "bip69",
+    "desk": "groundwire/lib",
+    "total_arms": 4,
+    "categories": {
+      "utility": 4
+    }
+  },
+  {
+    "app": "bitcoin-utils",
+    "desk": "groundwire/lib",
+    "total_arms": 8,
+    "categories": {
+      "utility": 8
+    }
+  },
+  {
+    "app": "bitcoin",
+    "desk": "groundwire/lib",
+    "total_arms": 6,
+    "categories": {
+      "utility": 6
+    }
+  }
+]

@@ -1,0 +1,192 @@
+{
+  "app_name": "roller",
+  "source_file": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/base/app/roller.hoon",
+  "timestamp": "20260430_181440",
+  "total_arms": 19,
+  "standard_arms": 1,
+  "custom_arms": 18,
+  "arm_profiles": [
+    {
+      "name": "on-peek",
+      "category": "data",
+      "ui_role": "display",
+      "significance": 0.9,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "send-roll",
+      "category": "action",
+      "ui_role": "input",
+      "significance": 0.8,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "get-nonce",
+      "category": "data",
+      "ui_role": "display",
+      "significance": 0.7,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "on-naive-diff",
+      "category": "data",
+      "ui_role": "background",
+      "significance": 0.7,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "lverb",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "canonical",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "predicted-state",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "try-apply",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "on-action",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "on-config",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "cancel-tx",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "refuel-tx",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "take-tx",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "on-timer",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "on-quota-timer",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "quota-exceeded",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "pending-batch",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "on-out-of-sync",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "on-batch-result",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    }
+  ],
+  "quadrant_distribution": {
+    "0": [],
+    "1": [
+      "get-nonce",
+      "on-peek"
+    ],
+    "2": [
+      "send-roll"
+    ],
+    "3": []
+  }
+}

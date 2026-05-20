@@ -1,0 +1,229 @@
+{
+  "app_name": "language-server",
+  "source_file": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/base/app/language-server.hoon",
+  "timestamp": "20260430_181440",
+  "total_arms": 22,
+  "standard_arms": 0,
+  "custom_arms": 22,
+  "arm_profiles": [
+    {
+      "name": "handle-completion",
+      "category": "action",
+      "ui_role": "input",
+      "significance": 0.8,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "make-completion-item",
+      "category": "action",
+      "ui_role": "input",
+      "significance": 0.8,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "handle-exit",
+      "category": "action",
+      "ui_role": "input",
+      "significance": 0.8,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "handle-did-close",
+      "category": "action",
+      "ui_role": "input",
+      "significance": 0.8,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "handle-did-save",
+      "category": "action",
+      "ui_role": "input",
+      "significance": 0.8,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "handle-did-change",
+      "category": "action",
+      "ui_role": "input",
+      "significance": 0.8,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "handle-build",
+      "category": "action",
+      "ui_role": "input",
+      "significance": 0.8,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "handle-did-open",
+      "category": "action",
+      "ui_role": "input",
+      "significance": 0.8,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "handle-hover",
+      "category": "action",
+      "ui_role": "input",
+      "significance": 0.8,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "get-subject",
+      "category": "data",
+      "ui_role": "display",
+      "significance": 0.7,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "get-diagnostics",
+      "category": "data",
+      "ui_role": "display",
+      "significance": 0.7,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "get-parser-diagnostics",
+      "category": "data",
+      "ui_role": "display",
+      "significance": 0.7,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "get-pos",
+      "category": "data",
+      "ui_role": "display",
+      "significance": 0.7,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "json-response",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "give-rpc-notification",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "on-notification",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "on-request",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "give-rpc-response",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "build-file",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "sync-buf",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "to-wall",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "safe-sub",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    }
+  ],
+  "quadrant_distribution": {
+    "0": [],
+    "1": [
+      "get-subject",
+      "get-diagnostics",
+      "get-parser-diagnostics",
+      "get-pos"
+    ],
+    "2": [
+      "handle-completion",
+      "make-completion-item",
+      "handle-exit",
+      "handle-did-close",
+      "handle-did-save",
+      "handle-did-change",
+      "handle-build",
+      "handle-did-open",
+      "handle-hover"
+    ],
+    "3": []
+  }
+}

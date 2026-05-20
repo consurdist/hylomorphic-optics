@@ -1,0 +1,214 @@
+{
+  "app_name": "scooore",
+  "source_file": "/home/stephen/.hermes/workspace-uui/reference-apps/suite/app/scooore.hoon",
+  "timestamp": "20260430_182142",
+  "total_arms": 21,
+  "standard_arms": 10,
+  "custom_arms": 11,
+  "arm_profiles": [
+    {
+      "name": "on-poke",
+      "category": "action",
+      "ui_role": "input",
+      "significance": 1.0,
+      "is_poke": true,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "on-init",
+      "category": "lifecycle",
+      "ui_role": "background",
+      "significance": 0.9,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "on-watch",
+      "category": "subscription",
+      "ui_role": "live",
+      "significance": 0.9,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": true
+    },
+    {
+      "name": "on-peek",
+      "category": "data",
+      "ui_role": "display",
+      "significance": 0.9,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "fetch-author",
+      "category": "data",
+      "ui_role": "display",
+      "significance": 0.7,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "on-load",
+      "category": "lifecycle",
+      "ui_role": "background",
+      "significance": 0.7,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "on-agent",
+      "category": "subscription",
+      "ui_role": "live",
+      "significance": 0.7,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "on-save",
+      "category": "lifecycle",
+      "ui_role": "background",
+      "significance": 0.5,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "on-arvo",
+      "category": "lifecycle",
+      "ui_role": "background",
+      "significance": 0.4,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "on-leave",
+      "category": "subscription",
+      "ui_role": "live",
+      "significance": 0.3,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "on-fail",
+      "category": "lifecycle",
+      "ui_role": "background",
+      "significance": 0.3,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "peel",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "abet",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "emit",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "peer",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "peer-channels",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "init",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "count-all",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "hear",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "hear-many",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "kick",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    }
+  ],
+  "quadrant_distribution": {
+    "0": [],
+    "1": [
+      "fetch-author",
+      "on-peek"
+    ],
+    "2": [
+      "on-poke"
+    ],
+    "3": [
+      "on-agent",
+      "on-watch",
+      "on-leave"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "app_name": "cliff",
+  "source_file": "/home/stephen/.hermes/workspace-uui/reference-apps/suite/app/cliff.hoon",
+  "timestamp": "20260430_182142",
+  "total_arms": 1,
+  "standard_arms": 0,
+  "custom_arms": 1,
+  "arm_profiles": [
+    {
+      "name": "work",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    }
+  ],
+  "quadrant_distribution": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": []
+  }
+}

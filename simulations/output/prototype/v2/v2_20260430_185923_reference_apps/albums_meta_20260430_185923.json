@@ -1,0 +1,166 @@
+{
+  "app_name": "albums",
+  "source_file": "/home/stephen/.hermes/workspace-uui/reference-apps/albums/desk/app/albums.hoon",
+  "timestamp": "20260430_185923",
+  "version": "v2",
+  "total_arms": 12,
+  "mark_profiles_used": 9,
+  "arm_profiles": [
+    {
+      "name": "on-poke",
+      "category": "action",
+      "ui_role": "input",
+      "significance": 1.0,
+      "visual_form": "buttons",
+      "form_confidence": 0.3,
+      "poke_mark": "albums-action",
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "on-init",
+      "category": "lifecycle",
+      "ui_role": "background",
+      "significance": 0.9,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "on-peek",
+      "category": "data",
+      "ui_role": "display",
+      "significance": 0.9,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": "%list ~",
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "on-watch",
+      "category": "subscription",
+      "ui_role": "live",
+      "significance": 0.8,
+      "visual_form": "feed",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "on-load",
+      "category": "lifecycle",
+      "ui_role": "background",
+      "significance": 0.7,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "on-agent",
+      "category": "subscription",
+      "ui_role": "live",
+      "significance": 0.7,
+      "visual_form": "feed",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "on-save",
+      "category": "lifecycle",
+      "ui_role": "background",
+      "significance": 0.5,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "on-arvo",
+      "category": "lifecycle",
+      "ui_role": "background",
+      "significance": 0.4,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "on-leave",
+      "category": "subscription",
+      "ui_role": "live",
+      "significance": 0.3,
+      "visual_form": "feed",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "on-fail",
+      "category": "lifecycle",
+      "ui_role": "background",
+      "significance": 0.3,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "comment-on",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "image-on",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    }
+  ]
+}

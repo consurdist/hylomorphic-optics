@@ -1,0 +1,6 @@
+{
+  "version": "v1",
+  "description": "v1 prototype: mcp-server only",
+  "source_script": "simulations/examples/hoon_ui_prototype.py",
+  "research_phase": "Phase 0.4 \u2014 Prototype v1 (initial test)"
+}

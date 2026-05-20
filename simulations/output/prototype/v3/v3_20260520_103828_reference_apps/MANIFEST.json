@@ -1,0 +1,32 @@
+{
+  "version": "v3",
+  "run_timestamp": "20260520_103828",
+  "description": "v3 prototype: 10 reference apps with all A1-A3 fixes (mark type extraction, chess board, per-arm library)",
+  "source_script": "simulations/examples/hoon_ui_prototype_v2.py",
+  "research_phase": "Phase 0.5 \u2014 Stream A4 (full run)",
+  "files": [
+    "Board_layout_20260520_103828.png",
+    "albums_layout_20260520_103828.png",
+    "astrolabe_layout_20260520_103828.png",
+    "blog_layout_20260520_103828.png",
+    "chess_layout_20260520_103828.png",
+    "fund_layout_20260520_103828.png",
+    "gora_layout_20260520_103828.png",
+    "hits_layout_20260520_103828.png",
+    "radio_layout_20260520_103828.png",
+    "suite_layout_20260520_103828.png"
+  ],
+  "metadata_files": [
+    "Board_meta_20260520_103828.json",
+    "albums_meta_20260520_103828.json",
+    "astrolabe_meta_20260520_103828.json",
+    "blog_meta_20260520_103828.json",
+    "chess_meta_20260520_103828.json",
+    "fund_meta_20260520_103828.json",
+    "gora_meta_20260520_103828.json",
+    "hits_meta_20260520_103828.json",
+    "radio_meta_20260520_103828.json",
+    "suite_meta_20260520_103828.json",
+    "summary_v3.json"
+  ]
+}

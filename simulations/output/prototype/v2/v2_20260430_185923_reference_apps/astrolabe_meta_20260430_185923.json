@@ -1,0 +1,465 @@
+{
+  "app_name": "astrolabe",
+  "source_file": "/home/stephen/.hermes/workspace-uui/reference-apps/astrolabe/desk/app/astrolabe.hoon",
+  "timestamp": "20260430_185923",
+  "version": "v2",
+  "total_arms": 35,
+  "mark_profiles_used": 3,
+  "arm_profiles": [
+    {
+      "name": "on-poke",
+      "category": "action",
+      "ui_role": "input",
+      "significance": 1.0,
+      "visual_form": "buttons",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "on-init",
+      "category": "lifecycle",
+      "ui_role": "background",
+      "significance": 0.9,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "on-peek",
+      "category": "data",
+      "ui_role": "display",
+      "significance": 0.9,
+      "visual_form": "card",
+      "form_confidence": 0.6,
+      "poke_mark": null,
+      "peek_path": "%nop ~",
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "ug-handler-card",
+      "category": "rendering",
+      "ui_role": "display",
+      "significance": 0.9,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "on-watch",
+      "category": "subscription",
+      "ui_role": "live",
+      "significance": 0.8,
+      "visual_form": "feed",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "put-in-fropoints",
+      "category": "action",
+      "ui_role": "input",
+      "significance": 0.8,
+      "visual_form": "buttons",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "put-in-spawn-mip",
+      "category": "action",
+      "ui_role": "input",
+      "significance": 0.8,
+      "visual_form": "buttons",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "run-spawned-points",
+      "category": "action",
+      "ui_role": "input",
+      "significance": 0.8,
+      "visual_form": "buttons",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "on-load",
+      "category": "lifecycle",
+      "ui_role": "background",
+      "significance": 0.7,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "on-agent",
+      "category": "subscription",
+      "ui_role": "live",
+      "significance": 0.7,
+      "visual_form": "feed",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "get-nas",
+      "category": "data",
+      "ui_role": "display",
+      "significance": 0.7,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "on-naive-state",
+      "category": "data",
+      "ui_role": "background",
+      "significance": 0.7,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "on-naive-diff",
+      "category": "data",
+      "ui_role": "background",
+      "significance": 0.7,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "is-spawn-tx",
+      "category": "data",
+      "ui_role": "background",
+      "significance": 0.7,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "get-unpoint-term",
+      "category": "data",
+      "ui_role": "display",
+      "significance": 0.7,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "get-unpoint",
+      "category": "data",
+      "ui_role": "display",
+      "significance": 0.7,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "get-point",
+      "category": "data",
+      "ui_role": "display",
+      "significance": 0.7,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "get-npoint-from-nas",
+      "category": "data",
+      "ui_role": "display",
+      "significance": 0.7,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "get-spawned-points",
+      "category": "data",
+      "ui_role": "display",
+      "significance": 0.7,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "probable-dominion",
+      "category": "data",
+      "ui_role": "background",
+      "significance": 0.7,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "get-chart-data",
+      "category": "data",
+      "ui_role": "display",
+      "significance": 0.7,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "read-doc",
+      "category": "data",
+      "ui_role": "display",
+      "significance": 0.7,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "search-opoints-patp",
+      "category": "navigation",
+      "ui_role": "navigation",
+      "significance": 0.6,
+      "visual_form": "nav",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "search-opoints-sigil",
+      "category": "navigation",
+      "ui_role": "navigation",
+      "significance": 0.6,
+      "visual_form": "nav",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "search-opoints",
+      "category": "navigation",
+      "ui_role": "navigation",
+      "significance": 0.6,
+      "visual_form": "nav",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "on-save",
+      "category": "lifecycle",
+      "ui_role": "background",
+      "significance": 0.5,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "on-arvo",
+      "category": "lifecycle",
+      "ui_role": "background",
+      "significance": 0.4,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "on-leave",
+      "category": "subscription",
+      "ui_role": "live",
+      "significance": 0.3,
+      "visual_form": "feed",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "on-fail",
+      "category": "lifecycle",
+      "ui_role": "background",
+      "significance": 0.3,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "scrio",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "az-events-card",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "spa-count",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "sponsor-chain",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "groups-link-patch-card",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "talk-link-patch-card",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    }
+  ]
+}

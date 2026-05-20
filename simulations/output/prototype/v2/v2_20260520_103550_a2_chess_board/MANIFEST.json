@@ -1,0 +1,13 @@
+{
+  "version": "v2",
+  "run_timestamp": "20260520_103550",
+  "description": "Phase 0.5 A2: chess board rendering test (8x8 grid)",
+  "source_script": "simulations/examples/hoon_ui_prototype_v2.py",
+  "research_phase": "Phase 0.5 \u2014 Stream A2",
+  "files": [
+    "chess_board_layout_20260520_103550.png"
+  ],
+  "metadata_files": [
+    "chess_board_meta_20260520_103550.json"
+  ]
+}

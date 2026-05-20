@@ -1,0 +1,114 @@
+{
+  "app_name": "default-agent",
+  "source_file": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/lib/default-agent.hoon",
+  "timestamp": "20260430_181411",
+  "total_arms": 10,
+  "standard_arms": 10,
+  "custom_arms": 0,
+  "arm_profiles": [
+    {
+      "name": "on-poke",
+      "category": "action",
+      "ui_role": "input",
+      "significance": 1.0,
+      "is_poke": true,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "on-peek",
+      "category": "data",
+      "ui_role": "display",
+      "significance": 1.0,
+      "is_poke": false,
+      "is_peek": true,
+      "is_watch": false
+    },
+    {
+      "name": "on-init",
+      "category": "lifecycle",
+      "ui_role": "background",
+      "significance": 0.9,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "on-watch",
+      "category": "subscription",
+      "ui_role": "live",
+      "significance": 0.9,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": true
+    },
+    {
+      "name": "on-load",
+      "category": "lifecycle",
+      "ui_role": "background",
+      "significance": 0.7,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "on-agent",
+      "category": "subscription",
+      "ui_role": "live",
+      "significance": 0.7,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "on-save",
+      "category": "lifecycle",
+      "ui_role": "background",
+      "significance": 0.5,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "on-arvo",
+      "category": "lifecycle",
+      "ui_role": "background",
+      "significance": 0.4,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "on-leave",
+      "category": "subscription",
+      "ui_role": "live",
+      "significance": 0.3,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "on-fail",
+      "category": "lifecycle",
+      "ui_role": "background",
+      "significance": 0.3,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    }
+  ],
+  "quadrant_distribution": {
+    "0": [],
+    "1": [
+      "on-peek"
+    ],
+    "2": [
+      "on-poke"
+    ],
+    "3": [
+      "on-watch",
+      "on-leave",
+      "on-agent"
+    ]
+  }
+}

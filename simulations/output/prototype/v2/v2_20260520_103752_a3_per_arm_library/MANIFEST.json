@@ -1,0 +1,13 @@
+{
+  "version": "v2",
+  "run_timestamp": "20260520_103752",
+  "description": "Phase 0.5 A3: per-arm library detection test on rumors",
+  "source_script": "simulations/examples/hoon_ui_prototype_v2.py",
+  "research_phase": "Phase 0.5 \u2014 Stream A3",
+  "files": [
+    "rumors_a3_layout_20260520_103752.png"
+  ],
+  "metadata_files": [
+    "rumors_a3_meta_20260520_103752.json"
+  ]
+}

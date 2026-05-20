@@ -1,0 +1,159 @@
+{
+  "app_name": "rumors_a3",
+  "source_file": "/home/stephen/.hermes/workspace-uui/reference-apps/suite/app/rumors.hoon",
+  "timestamp": "20260520_103752",
+  "version": "v2",
+  "total_arms": 11,
+  "mark_profiles_used": 3,
+  "arm_profiles": [
+    {
+      "name": "on-poke",
+      "category": "action",
+      "ui_role": "input",
+      "significance": 1.0,
+      "visual_form": "form",
+      "form_confidence": 0.9,
+      "poke_mark": "handle-http-request",
+      "peek_path": null,
+      "library_signals": {
+        "rudder": "web_form",
+        "gossip": "social_feed",
+        "eyre": "web_ui",
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "on-init",
+      "category": "lifecycle",
+      "ui_role": "background",
+      "significance": 0.9,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "on-peek",
+      "category": "data",
+      "ui_role": "display",
+      "significance": 0.9,
+      "visual_form": "feed",
+      "form_confidence": 0.8,
+      "poke_mark": null,
+      "peek_path": "%rumors ~",
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "on-watch",
+      "category": "subscription",
+      "ui_role": "live",
+      "significance": 0.8,
+      "visual_form": "feed",
+      "form_confidence": 0.6,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "gossip": "social_feed",
+        "gossip-sub": "peer_feed",
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "on-load",
+      "category": "lifecycle",
+      "ui_role": "background",
+      "significance": 0.7,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "on-agent",
+      "category": "subscription",
+      "ui_role": "live",
+      "significance": 0.7,
+      "visual_form": "feed",
+      "form_confidence": 0.4,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "gossip": "social_feed",
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "on-save",
+      "category": "lifecycle",
+      "ui_role": "background",
+      "significance": 0.5,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "on-arvo",
+      "category": "lifecycle",
+      "ui_role": "background",
+      "significance": 0.4,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "on-leave",
+      "category": "subscription",
+      "ui_role": "live",
+      "significance": 0.3,
+      "visual_form": "feed",
+      "form_confidence": 0.4,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "on-fail",
+      "category": "lifecycle",
+      "ui_role": "background",
+      "significance": 0.3,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "default-agent": "boilerplate"
+      }
+    },
+    {
+      "name": "update-widget",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "card",
+      "form_confidence": 0.3,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "profile-widget": "widget"
+      }
+    }
+  ]
+}

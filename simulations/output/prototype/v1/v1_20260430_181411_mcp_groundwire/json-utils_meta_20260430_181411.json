@@ -1,0 +1,34 @@
+{
+  "app_name": "json-utils",
+  "source_file": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/lib/json-utils.hoon",
+  "timestamp": "20260430_181411",
+  "total_arms": 2,
+  "standard_arms": 0,
+  "custom_arms": 2,
+  "arm_profiles": [
+    {
+      "name": "glow",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    },
+    {
+      "name": "jo",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    }
+  ],
+  "quadrant_distribution": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": []
+  }
+}

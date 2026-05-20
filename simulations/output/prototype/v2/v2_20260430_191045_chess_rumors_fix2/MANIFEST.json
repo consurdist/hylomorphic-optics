@@ -1,0 +1,15 @@
+{
+  "version": "v2",
+  "run_timestamp": "20260430_191045",
+  "description": "v2 prototype: chess+rumors rerun with scry priority fix",
+  "source_script": "simulations/examples/hoon_ui_prototype_v2.py",
+  "research_phase": "Phase 0.4 \u2014 Prototype v2 (fixes)",
+  "files": [
+    "chess_layout_20260430_191045.png",
+    "rumors_layout_20260430_191045.png"
+  ],
+  "metadata_files": [
+    "chess_meta_20260430_191045.json",
+    "rumors_meta_20260430_191045.json"
+  ]
+}

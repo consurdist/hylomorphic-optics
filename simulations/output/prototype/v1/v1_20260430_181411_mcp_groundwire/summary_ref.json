@@ -1,0 +1,106 @@
+{
+  "astrolabe": {
+    "arms": 35,
+    "categories": {
+      "lifecycle": 5,
+      "action": 4,
+      "subscription": 3,
+      "data": 13,
+      "utility": 6,
+      "navigation": 3,
+      "rendering": 1
+    },
+    "context_arms": 0
+  },
+  "blog": {
+    "arms": 10,
+    "categories": {
+      "lifecycle": 5,
+      "action": 1,
+      "data": 1,
+      "subscription": 3
+    },
+    "context_arms": 0
+  },
+  "chess": {
+    "arms": 18,
+    "categories": {
+      "utility": 6,
+      "lifecycle": 5,
+      "action": 3,
+      "subscription": 3,
+      "data": 1
+    },
+    "context_arms": 0
+  },
+  "gora": {
+    "arms": 16,
+    "categories": {
+      "lifecycle": 5,
+      "action": 1,
+      "subscription": 3,
+      "data": 1,
+      "utility": 6
+    },
+    "context_arms": 0
+  },
+  "Board": {
+    "arms": 10,
+    "categories": {
+      "lifecycle": 5,
+      "action": 1,
+      "data": 1,
+      "subscription": 3
+    },
+    "context_arms": 0
+  },
+  "albums": {
+    "arms": 12,
+    "categories": {
+      "utility": 2,
+      "lifecycle": 5,
+      "action": 1,
+      "subscription": 3,
+      "data": 1
+    },
+    "context_arms": 0
+  },
+  "fund": {
+    "arms": 24,
+    "categories": {
+      "utility": 24
+    },
+    "context_arms": 0
+  },
+  "hits": {
+    "arms": 10,
+    "categories": {
+      "lifecycle": 5,
+      "action": 1,
+      "subscription": 3,
+      "data": 1
+    },
+    "context_arms": 0
+  },
+  "radio": {
+    "arms": 19,
+    "categories": {
+      "lifecycle": 5,
+      "data": 2,
+      "subscription": 3,
+      "action": 1,
+      "utility": 8
+    },
+    "context_arms": 33
+  },
+  "suite": {
+    "arms": 10,
+    "categories": {
+      "lifecycle": 5,
+      "action": 1,
+      "subscription": 3,
+      "data": 1
+    },
+    "context_arms": 274
+  }
+}

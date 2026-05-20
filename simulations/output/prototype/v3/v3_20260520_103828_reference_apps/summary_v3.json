@@ -1,0 +1,137 @@
+[
+  {
+    "app": "astrolabe",
+    "total_arms": 35,
+    "forms": [
+      "feed",
+      "table",
+      "buttons",
+      "card",
+      "nav"
+    ],
+    "marks": [],
+    "scry": [
+      "%nop ~"
+    ]
+  },
+  {
+    "app": "blog",
+    "total_arms": 10,
+    "forms": [
+      "card",
+      "feed",
+      "buttons"
+    ],
+    "marks": [
+      "blog-action"
+    ],
+    "scry": [
+      "%md ^"
+    ]
+  },
+  {
+    "app": "chess",
+    "total_arms": 18,
+    "forms": [
+      "card",
+      "feed",
+      "board",
+      "buttons"
+    ],
+    "marks": [
+      "chess-agent-action"
+    ],
+    "scry": [
+      "%game @ta ~"
+    ]
+  },
+  {
+    "app": "gora",
+    "total_arms": 16,
+    "forms": [
+      "card",
+      "feed",
+      "form"
+    ],
+    "marks": [
+      "handle-http-request"
+    ],
+    "scry": [
+      "%slam ~"
+    ]
+  },
+  {
+    "app": "Board",
+    "total_arms": 10,
+    "forms": [
+      "card",
+      "feed",
+      "form"
+    ],
+    "marks": [
+      "handle-http-request"
+    ],
+    "scry": []
+  },
+  {
+    "app": "albums",
+    "total_arms": 12,
+    "forms": [
+      "card",
+      "feed",
+      "buttons"
+    ],
+    "marks": [
+      "albums-action"
+    ],
+    "scry": [
+      "%list ~"
+    ]
+  },
+  {
+    "app": "fund",
+    "total_arms": 24,
+    "forms": [
+      "card"
+    ],
+    "marks": [],
+    "scry": []
+  },
+  {
+    "app": "hits",
+    "total_arms": 10,
+    "forms": [
+      "card",
+      "feed",
+      "buttons"
+    ],
+    "marks": [],
+    "scry": []
+  },
+  {
+    "app": "radio",
+    "total_arms": 19,
+    "forms": [
+      "card",
+      "feed",
+      "buttons"
+    ],
+    "marks": [
+      "radio-action"
+    ],
+    "scry": []
+  },
+  {
+    "app": "suite",
+    "total_arms": 10,
+    "forms": [
+      "card",
+      "feed",
+      "form"
+    ],
+    "marks": [
+      "handle-http-request"
+    ],
+    "scry": []
+  }
+]

@@ -1,0 +1,205 @@
+[
+  {
+    "app": "acme",
+    "total_arms": 32,
+    "categories": {
+      "utility": 32
+    }
+  },
+  {
+    "app": "aqua",
+    "total_arms": 24,
+    "categories": {
+      "utility": 21,
+      "data": 2,
+      "action": 1
+    }
+  },
+  {
+    "app": "azimuth",
+    "total_arms": 8,
+    "categories": {
+      "utility": 6,
+      "action": 2
+    }
+  },
+  {
+    "app": "azimuth-tracker",
+    "total_arms": 15,
+    "categories": {
+      "utility": 5,
+      "lifecycle": 5,
+      "action": 1,
+      "subscription": 3,
+      "data": 1
+    }
+  },
+  {
+    "app": "claz",
+    "total_arms": 20,
+    "categories": {
+      "utility": 20
+    }
+  },
+  {
+    "app": "dbug",
+    "total_arms": 12,
+    "categories": {
+      "utility": 8,
+      "action": 2,
+      "data": 2
+    }
+  },
+  {
+    "app": "dns-collector",
+    "total_arms": 11,
+    "categories": {
+      "utility": 1,
+      "lifecycle": 5,
+      "action": 1,
+      "subscription": 3,
+      "data": 1
+    }
+  },
+  {
+    "app": "dojo",
+    "total_arms": 16,
+    "categories": {
+      "utility": 6,
+      "lifecycle": 5,
+      "action": 1,
+      "subscription": 3,
+      "data": 1
+    }
+  },
+  {
+    "app": "eth-sender",
+    "total_arms": 16,
+    "categories": {
+      "utility": 12,
+      "data": 3,
+      "action": 1
+    }
+  },
+  {
+    "app": "eth-watcher",
+    "total_arms": 10,
+    "categories": {
+      "lifecycle": 5,
+      "action": 1,
+      "subscription": 3,
+      "data": 1
+    }
+  },
+  {
+    "app": "herm",
+    "total_arms": 10,
+    "categories": {
+      "lifecycle": 5,
+      "subscription": 3,
+      "action": 1,
+      "data": 1
+    }
+  },
+  {
+    "app": "hood",
+    "total_arms": 10,
+    "categories": {
+      "lifecycle": 5,
+      "subscription": 3,
+      "data": 1,
+      "action": 1
+    }
+  },
+  {
+    "app": "language-server",
+    "total_arms": 22,
+    "categories": {
+      "utility": 9,
+      "data": 4,
+      "action": 9
+    }
+  },
+  {
+    "app": "lens",
+    "total_arms": 12,
+    "categories": {
+      "utility": 2,
+      "lifecycle": 5,
+      "action": 1,
+      "subscription": 3,
+      "data": 1
+    }
+  },
+  {
+    "app": "ping",
+    "total_arms": 11,
+    "categories": {
+      "utility": 1,
+      "lifecycle": 5,
+      "action": 1,
+      "data": 1,
+      "subscription": 3
+    }
+  },
+  {
+    "app": "roller",
+    "total_arms": 19,
+    "categories": {
+      "utility": 15,
+      "data": 3,
+      "action": 1
+    }
+  },
+  {
+    "app": "shoe",
+    "total_arms": 16,
+    "categories": {
+      "lifecycle": 5,
+      "action": 1,
+      "subscription": 3,
+      "data": 1,
+      "utility": 6
+    }
+  },
+  {
+    "app": "spider",
+    "total_arms": 31,
+    "categories": {
+      "utility": 23,
+      "action": 6,
+      "subscription": 2
+    }
+  },
+  {
+    "app": "test",
+    "total_arms": 10,
+    "categories": {
+      "lifecycle": 5,
+      "action": 1,
+      "subscription": 3,
+      "data": 1
+    }
+  },
+  {
+    "app": "time",
+    "total_arms": 10,
+    "categories": {
+      "lifecycle": 5,
+      "action": 1,
+      "subscription": 3,
+      "data": 1
+    }
+  },
+  {
+    "app": "verb-logger",
+    "total_arms": 14,
+    "categories": {
+      "utility": 4,
+      "lifecycle": 5,
+      "action": 1,
+      "subscription": 3,
+      "data": 1
+    }
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "app": "mcp-server",
+    "image_path": "/home/stephen/.hermes/workspace-uui/uui/simulations/output/prototype_20260430_181236/mcp-server_layout_20260430_181236.png",
+    "meta_path": "/home/stephen/.hermes/workspace-uui/uui/simulations/output/prototype_20260430_181236/mcp-server_meta_20260430_181236.json",
+    "total_arms": 13,
+    "categories": {
+      "utility": 2,
+      "action": 2,
+      "subscription": 3,
+      "lifecycle": 5,
+      "data": 1
+    }
+  }
+]

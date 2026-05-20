@@ -1,0 +1,25 @@
+{
+  "app_name": "dbug",
+  "source_file": "/home/stephen/.local/share/groundwire-alpha/hopweb-nossep-macsum-dasted--noslug-tolnum-nomlec-daplyd/mcp/lib/dbug.hoon",
+  "timestamp": "20260430_181411",
+  "total_arms": 1,
+  "standard_arms": 0,
+  "custom_arms": 1,
+  "arm_profiles": [
+    {
+      "name": "agent",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "is_poke": false,
+      "is_peek": false,
+      "is_watch": false
+    }
+  ],
+  "quadrant_distribution": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": []
+  }
+}

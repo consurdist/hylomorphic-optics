@@ -1,0 +1,31 @@
+{
+  "version": "v2",
+  "run_timestamp": "20260430_185923",
+  "description": "v2 prototype: 10 reference apps (initial run)",
+  "source_script": "simulations/examples/hoon_ui_prototype_v2.py",
+  "research_phase": "Phase 0.4 \u2014 Prototype v2",
+  "files": [
+    "Board_layout_20260430_185923.png",
+    "albums_layout_20260430_185923.png",
+    "astrolabe_layout_20260430_185923.png",
+    "blog_layout_20260430_185923.png",
+    "chess_layout_20260430_185923.png",
+    "fund_layout_20260430_185923.png",
+    "gora_layout_20260430_185923.png",
+    "hits_layout_20260430_185923.png",
+    "radio_layout_20260430_185923.png",
+    "suite_layout_20260430_185923.png"
+  ],
+  "metadata_files": [
+    "Board_meta_20260430_185923.json",
+    "albums_meta_20260430_185923.json",
+    "astrolabe_meta_20260430_185923.json",
+    "blog_meta_20260430_185923.json",
+    "chess_meta_20260430_185923.json",
+    "fund_meta_20260430_185923.json",
+    "gora_meta_20260430_185923.json",
+    "hits_meta_20260430_185923.json",
+    "radio_meta_20260430_185923.json",
+    "suite_meta_20260430_185923.json"
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "app_name": "fund",
+  "source_file": "/home/stephen/.hermes/workspace-uui/reference-apps/fund/src/app/fund.hoon",
+  "timestamp": "20260430_185923",
+  "version": "v2",
+  "total_arms": 24,
+  "mark_profiles_used": 0,
+  "arm_profiles": [
+    {
+      "name": "abet",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "form",
+      "form_confidence": 0.6,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "rudder": "web_form",
+        "default-agent": "boilerplate",
+        "eyre": "web_ui"
+      }
+    },
+    {
+      "name": "cor",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "form",
+      "form_confidence": 0.6,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "rudder": "web_form",
+        "default-agent": "boilerplate",
+        "eyre": "web_ui"
+      }
+    },
+    {
+      "name": "emit",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "form",
+      "form_confidence": 0.6,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "rudder": "web_form",
+        "default-agent": "boilerplate",
+        "eyre": "web_ui"
+      }
+    },
+    {
+      "name": "emil",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "form",
+      "form_confidence": 0.6,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "rudder": "web_form",
+        "default-agent": "boilerplate",
+        "eyre": "web_ui"
+      }
+    },
+    {
+      "name": "give",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "form",
+      "form_confidence": 0.6,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "rudder": "web_form",
+        "default-agent": "boilerplate",
+        "eyre": "web_ui"
+      }
+    },
+    {
+      "name": "proj-pull",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "form",
+      "form_confidence": 0.6,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "rudder": "web_form",
+        "default-agent": "boilerplate",
+        "eyre": "web_ui"
+      }
+    },
+    {
+      "name": "proj-push",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "form",
+      "form_confidence": 0.6,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "rudder": "web_form",
+        "default-agent": "boilerplate",
+        "eyre": "web_ui"
+      }
+    },
+    {
+      "name": "meta-pull",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "form",
+      "form_confidence": 0.6,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "rudder": "web_form",
+        "default-agent": "boilerplate",
+        "eyre": "web_ui"
+      }
+    },
+    {
+      "name": "meta-push",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "form",
+      "form_confidence": 0.6,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "rudder": "web_form",
+        "default-agent": "boilerplate",
+        "eyre": "web_ui"
+      }
+    },
+    {
+      "name": "prof-pull",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "form",
+      "form_confidence": 0.6,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "rudder": "web_form",
+        "default-agent": "boilerplate",
+        "eyre": "web_ui"
+      }
+    },
+    {
+      "name": "prof-push",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "form",
+      "form_confidence": 0.6,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "rudder": "web_form",
+        "default-agent": "boilerplate",
+        "eyre": "web_ui"
+      }
+    },
+    {
+      "name": "init",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "form",
+      "form_confidence": 0.6,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "rudder": "web_form",
+        "default-agent": "boilerplate",
+        "eyre": "web_ui"
+      }
+    },
+    {
+      "name": "load",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "form",
+      "form_confidence": 0.6,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "rudder": "web_form",
+        "default-agent": "boilerplate",
+        "eyre": "web_ui"
+      }
+    },
+    {
+      "name": "poke",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "form",
+      "form_confidence": 0.6,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "rudder": "web_form",
+        "default-agent": "boilerplate",
+        "eyre": "web_ui"
+      }
+    },
+    {
+      "name": "watch",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "form",
+      "form_confidence": 0.6,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "rudder": "web_form",
+        "default-agent": "boilerplate",
+        "eyre": "web_ui"
+      }
+    },
+    {
+      "name": "peek",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "form",
+      "form_confidence": 0.6,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "rudder": "web_form",
+        "default-agent": "boilerplate",
+        "eyre": "web_ui"
+      }
+    },
+    {
+      "name": "agent",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "form",
+      "form_confidence": 0.6,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "rudder": "web_form",
+        "default-agent": "boilerplate",
+        "eyre": "web_ui"
+      }
+    },
+    {
+      "name": "arvo",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "form",
+      "form_confidence": 0.6,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "rudder": "web_form",
+        "default-agent": "boilerplate",
+        "eyre": "web_ui"
+      }
+    },
+    {
+      "name": "open",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "form",
+      "form_confidence": 0.6,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "rudder": "web_form",
+        "default-agent": "boilerplate",
+        "eyre": "web_ui"
+      }
+    },
+    {
+      "name": "action",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "form",
+      "form_confidence": 0.6,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "rudder": "web_form",
+        "default-agent": "boilerplate",
+        "eyre": "web_ui"
+      }
+    },
+    {
+      "name": "audit",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "form",
+      "form_confidence": 0.6,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "rudder": "web_form",
+        "default-agent": "boilerplate",
+        "eyre": "web_ui"
+      }
+    },
+    {
+      "name": "pj-core",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "form",
+      "form_confidence": 0.6,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "rudder": "web_form",
+        "default-agent": "boilerplate",
+        "eyre": "web_ui"
+      }
+    },
+    {
+      "name": "me-core",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "form",
+      "form_confidence": 0.6,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "rudder": "web_form",
+        "default-agent": "boilerplate",
+        "eyre": "web_ui"
+      }
+    },
+    {
+      "name": "pf-core",
+      "category": "utility",
+      "ui_role": "background",
+      "significance": 0.2,
+      "visual_form": "form",
+      "form_confidence": 0.6,
+      "poke_mark": null,
+      "peek_path": null,
+      "library_signals": {
+        "rudder": "web_form",
+        "default-agent": "boilerplate",
+        "eyre": "web_ui"
+      }
+    }
+  ]
+}
