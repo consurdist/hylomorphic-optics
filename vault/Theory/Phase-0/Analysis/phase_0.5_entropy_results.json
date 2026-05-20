@@ -1,0 +1,186 @@
+{
+  "flaskbb": {
+    "token_entropy": 6.1636,
+    "char_entropy": 4.6311,
+    "keyword_entropy": 2.1746,
+    "compression_ratio": 0.3319,
+    "files": 130,
+    "language": "python"
+  },
+  "glances": {
+    "token_entropy": 6.8274,
+    "char_entropy": 4.5921,
+    "keyword_entropy": 2.7758,
+    "compression_ratio": 0.3323,
+    "files": 184,
+    "language": "python"
+  },
+  "grist-core": {
+    "token_entropy": 6.7812,
+    "char_entropy": 4.7398,
+    "keyword_entropy": 2.4279,
+    "compression_ratio": 0.3162,
+    "files": 148,
+    "language": "python"
+  },
+  "jupyterlab": {
+    "token_entropy": 6.4258,
+    "char_entropy": 4.6929,
+    "keyword_entropy": 2.3506,
+    "compression_ratio": 0.4102,
+    "files": 72,
+    "language": "python"
+  },
+  "localstack": {
+    "token_entropy": 6.2643,
+    "char_entropy": 4.6238,
+    "keyword_entropy": 2.3343,
+    "compression_ratio": 0.3099,
+    "files": 1488,
+    "language": "python"
+  },
+  "notebook": {
+    "token_entropy": 6.5631,
+    "char_entropy": 4.773,
+    "keyword_entropy": 2.3498,
+    "compression_ratio": 0.3647,
+    "files": 6,
+    "language": "python"
+  },
+  "odoo": {
+    "token_entropy": 6.2388,
+    "char_entropy": 4.5576,
+    "keyword_entropy": 2.4095,
+    "compression_ratio": 0.3677,
+    "files": 6428,
+    "language": "python"
+  },
+  "redash": {
+    "token_entropy": 6.1818,
+    "char_entropy": 4.6064,
+    "keyword_entropy": 2.4241,
+    "compression_ratio": 0.3154,
+    "files": 280,
+    "language": "python"
+  },
+  "spyder": {
+    "token_entropy": 6.4959,
+    "char_entropy": 4.5676,
+    "keyword_entropy": 2.4519,
+    "compression_ratio": 0.3547,
+    "files": 903,
+    "language": "python"
+  },
+  "twine": {
+    "token_entropy": 7.1458,
+    "char_entropy": 4.716,
+    "keyword_entropy": 2.5333,
+    "compression_ratio": 0.3405,
+    "files": 33,
+    "language": "python"
+  },
+  "zulip": {
+    "token_entropy": 6.0155,
+    "char_entropy": 4.6044,
+    "keyword_entropy": 2.0804,
+    "compression_ratio": 0.389,
+    "files": 1842,
+    "language": "python"
+  },
+  "affine": {
+    "token_entropy": 5.7165,
+    "char_entropy": 4.7821,
+    "keyword_entropy": 2.1139,
+    "compression_ratio": 0.3652,
+    "files": 5781,
+    "language": "javascript"
+  },
+  "cal.com": {
+    "token_entropy": 5.7617,
+    "char_entropy": 4.8248,
+    "keyword_entropy": 2.2321,
+    "compression_ratio": 0.3698,
+    "files": 4285,
+    "language": "javascript"
+  },
+  "caprover": {
+    "token_entropy": 5.7186,
+    "char_entropy": 4.3764,
+    "keyword_entropy": 2.3334,
+    "compression_ratio": 0.3173,
+    "files": 107,
+    "language": "javascript"
+  },
+  "filestash": {
+    "token_entropy": 6.3743,
+    "char_entropy": 4.7977,
+    "keyword_entropy": 2.5214,
+    "compression_ratio": 0.3566,
+    "files": 493,
+    "language": "javascript"
+  },
+  "hoppscotch": {
+    "token_entropy": 5.8934,
+    "char_entropy": 4.7387,
+    "keyword_entropy": 2.2168,
+    "compression_ratio": 0.3376,
+    "files": 991,
+    "language": "javascript"
+  },
+  "kanboard": {
+    "token_entropy": 6.1312,
+    "char_entropy": 4.8828,
+    "keyword_entropy": 2.0154,
+    "compression_ratio": 0.4307,
+    "files": 132,
+    "language": "javascript"
+  },
+  "nocodb": {
+    "token_entropy": 5.7546,
+    "char_entropy": 4.7715,
+    "keyword_entropy": 2.3632,
+    "compression_ratio": 0.3539,
+    "files": 1746,
+    "language": "javascript"
+  },
+  "nodebb": {
+    "token_entropy": 5.8321,
+    "char_entropy": 5.0191,
+    "keyword_entropy": 2.2851,
+    "compression_ratio": 0.3803,
+    "files": 881,
+    "language": "javascript"
+  },
+  "rocket.chat": {
+    "token_entropy": 5.4719,
+    "char_entropy": 5.0054,
+    "keyword_entropy": 2.0884,
+    "compression_ratio": 0.3959,
+    "files": 7306,
+    "language": "javascript"
+  },
+  "spacedrive": {
+    "token_entropy": 6.3375,
+    "char_entropy": 4.9901,
+    "keyword_entropy": 2.4062,
+    "compression_ratio": 0.3801,
+    "files": 385,
+    "language": "javascript"
+  },
+  "todomvc": {
+    "token_entropy": 5.806,
+    "char_entropy": 4.7977,
+    "keyword_entropy": 2.0247,
+    "compression_ratio": 0.4268,
+    "files": 412,
+    "language": "javascript"
+  },
+  "trilium": {
+    "token_entropy": 6.1584,
+    "char_entropy": 4.6487,
+    "keyword_entropy": 2.4541,
+    "compression_ratio": 0.3476,
+    "files": 1163,
+    "language": "javascript"
+  }
+}
