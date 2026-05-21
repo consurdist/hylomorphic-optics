@@ -1,4 +1,4 @@
-# Hylomorphic Optics
+# Hylomorphic Optics + Computational Kinetics
 
 **A mathematical framework for generating user interfaces from code structure, without markup.**
 
@@ -25,13 +25,15 @@ Structural analysis predicts the UI container — layout, hierarchy, density. Se
 - **Stage 2:** Semantic signals → content type
 - **Combined:** Recognizable UI elements
 
+Validated empirically: combining structural + semantic signals achieves r=0.90 for JavaScript UI prediction (vs r=0.64 structural alone).
+
 ### The prototype works
 
-A Hoon UI generator produces LCARS-inspired layouts from source code, purely imperative — no hand-coded layouts. The v2 prototype detects:
+A Hoon UI generator produces LCARS-inspired layouts from source code, purely imperative — no Sail templates, no CSS, no hand-coded layouts. The v3 prototype:
 
-- **Mark types:** blog-action → buttons, chess-agent-action → buttons, handle-http-request → form
+- **Mark types:** chess-board → 8×8 grid with pieces, blog-action → buttons, handle-http-request → form
 - **Scry paths:** /x/rumors → feed, /x/game → board, /x/posts → feed
-- **Library signals:** rudder → web form, gossip → social feed
+- **Per-arm library detection:** rudder in on-poke → form, gossip in on-watch → feed
 - **10 visual forms:** input, feed, form, table, buttons, card, board, chart, toggle, nav
 
 ## What's Here
@@ -40,17 +42,19 @@ A Hoon UI generator produces LCARS-inspired layouts from source code, purely imp
 
 ```
 simulations/examples/
-├── structural_analyzer.py         # Phase A: cross-language structural analysis
-├── predictive_analysis.py         # Phase B: UI prediction + logistic regression
-├── fingerprint_analysis.py        # Phase C: 2D code fingerprint per repo
-├── hoon_ast_parser.py             # Phase 0.3: Hoon AST analysis
-├── nock_analyzer.py               # Phase 0.3: Nock opcode profiling
-├── mark_analyzer.py               # Prototype v2: mark detection + analysis
-├── scry_path_analyzer.py          # Prototype v2: scry path interpretation
-├── hoon_ui_prototype.py           # Prototype v1: basic quadrant layout
-├── hoon_ui_prototype_v2.py        # Prototype v2: mark-aware rendering
-├── interface_comparison.py        # Phase 0.1: optical interface comparison
-└── ray_tracing_demo.py            # Phase 0.1: information ray propagation
+├── structural_analyzer.py         # Cross-language structural analysis
+├── predictive_analysis.py         # UI prediction + logistic regression
+├── fingerprint_analysis.py        # 2D code fingerprint per repo
+├── hoon_ast_parser.py             # Hoon AST analysis
+├── nock_analyzer.py               # Nock opcode profiling
+├── mark_analyzer.py               # Mark detection + basic classification
+├── mark_type_extractor.py         # Deep mar/sur type extraction
+├── scry_path_analyzer.py          # Scry paths + per-arm library detection
+├── linguistic_analyzer.py         # Identifier tokenization + classification
+├── hoon_ui_prototype.py           # v1: basic quadrant layout
+├── hoon_ui_prototype_v2.py        # v2/v3: mark-aware rendering + board
+├── interface_comparison.py        # Optical interface comparison
+└── ray_tracing_demo.py            # Information ray propagation
 ```
 
 ### Working Simulation Engine
@@ -68,7 +72,10 @@ simulations/
 │   └── digital_optics_marimo.py       # Interactive reactive notebook
 ├── examples/                          # All analysis scripts (above)
 ├── output/
-│   └── prototype_v2_YYYYMMDD_HHMMSS/  # Generated UI layouts
+│   └── prototype/                     # Organized output (v1, v2, v3)
+│       ├── v1/                        # Phase 0.4 prototype v1
+│       ├── v2/                        # Phase 0.4-0.5 prototype v2
+│       └── v3/                        # Phase 0.5 Stream A (all fixes)
 └── tests/
     └── test_digital_optics.py         # Test suite (12/12 passing)
 ```
@@ -96,10 +103,17 @@ Formal mathematical definitions in `vault/Theory/`:
 - Within-language prediction: Python r=0.81, JavaScript r=0.64
 - No third structural dimension found
 
-**Prototype comparison (v1 vs v2):** 3 Urbit apps compared against actual UIs:
-- Astrolabe: 7/4 (spatial/form) — search → nav, actions → buttons
-- Blog: 5/3 — mark detection (blog-action), scry paths (%md)
-- Rumors: 6/4 — rudder library detected, feed form from scry path
+**Semantic inference (Phase 0.5):**
+- Compositional architecture validated: structural + semantic r=0.90 for JS
+- TypeScript type patterns: strongest single semantic signal (r=0.71)
+- Chess board generated from code structure alone (8×8 grid with pieces)
+- MITNEA empirically calibrated across all streams
+
+**Entropy analysis (Phase 0.5):**
+- No universal entropy signal exists
+- Python UI apps: low entropy, high compression (repetitive framework patterns)
+- JavaScript UI apps: moderate entropy (diverse hooks/events)
+- Hoon: lowest entropy, highest compression (structural uniformity)
 
 ## Limitations
 
@@ -107,13 +121,13 @@ Formal mathematical definitions in `vault/Theory/`:
 
 2. **Structure doesn't predict semantics.** Organizational and computational dimensions describe HOW code is arranged and WHAT it computes, not WHAT ROLE it plays. UI presence is a functional property, not a structural one.
 
-3. **Visual form scores are low (4/10).** The prototype correctly assigns elements to quadrants and selects appropriate form types, but the rendered forms are schematic — rectangles with different colors, not recognizable UI elements.
+3. **Prototype scores vary by app.** Chess board: 6/6 (spatial/form). Rumors: 6/4. Blog: 5/3. Astrolabe: 7/4. Sail-driven apps (blog) are the hardest case.
 
-4. **Sail templates excluded.** Hoon's Sail is markup (HTML in Hoon syntax). Detecting it would violate the core thesis. Apps driven primarily by Sail (like blog) are the hardest case for the prototype.
+4. **Sail templates excluded.** Hoon's Sail is markup (HTML in Hoon syntax). Detecting it would violate the core thesis.
 
 5. **Rust is the exception.** Rust UI code (iced, egui) is structurally similar to non-UI code. The 2D fingerprint doesn't predict UI in Rust.
 
-6. **MITNEA boundary undefined.** We know annotation is needed where inference fails, but haven't empirically calibrated the threshold.
+6. **MITNEA boundary is language-dependent.** Structural inference covers form type (domain-independent). Specific rendering requires domain knowledge (language-specific). The boundary varies by language and framework.
 
 ## Project Phases
 
@@ -122,9 +136,9 @@ Formal mathematical definitions in `vault/Theory/`:
 | 0.1 | **Complete** | Optical metaphor formalized, simulation framework |
 | 0.2 | **Complete** | LCARS principles extracted, 474 HD images analyzed |
 | 0.3 | **Complete** | Hoon AST + Nock analysis, orthogonality discovered |
-| 0.4 | **Complete** | Orthogonality universal, 2D fingerprint predictive, prototype v1+v2 |
-| 0.5 | **Planned** | Semantic inference — 3 streams + entropy phase |
-| 1 | **Future** | Applied implementation — imperative UI generation |
+| 0.4 | **Complete** | Orthogonality universal, 2D fingerprint predictive |
+| 0.5 | **Complete** | Semantic inference validated, compositional r=0.90 |
+| 1 | **Next** | Applied implementation — imperative UI generation (Hoon) |
 
 ## Key Documents
 
@@ -182,13 +196,15 @@ python tests/test_digital_optics.py
 
 ## Target Environment
 
-Urbit (Hoon/Nock) — chosen for its mathematical purity and first-principles computing model. Nock's simplicity (12 opcodes) makes it an ideal substrate for testing whether significance can be inferred from primitive computational structures. Hoon's mark system and scry paths provide structurally explicit semantic signals that other languages lack.
+Urbit (Hoon/Nock) — chosen for its mathematical purity and first-principles computing model. Nock's simplicity (12 opcodes) makes it an ideal substrate for testing whether significance can be inferred from primitive computational structures. Hoon's mark system and scry paths provide structurally explicit semantic signals that other languages lack — marks define data types, scry paths define API surface, both are structural elements carrying semantic meaning.
 
-The principles generalize: the structural dimensions (optics + kinetics) are universal. The semantic inference approaches (linguistic, API surface, type analysis) extend to Python, JavaScript, and Rust.
+The principles generalize: the structural dimensions (optics + kinetics) are universal. The semantic inference approaches (linguistic, API surface, type analysis) extend to Python, JavaScript, and Rust, but require language-specific modules.
 
 ## Status
 
-Phase 0 foundational research — **complete through 0.4**. Two universal structural dimensions confirmed empirically. Prototype v2 generates differentiated UI layouts from Hoon source code using mark-aware rendering. Phase 0.5 (semantic inference) is planned. The theoretical foundation is sound; the remaining work is extending semantic inference and building the applied implementation.
+Phase 0 foundational research — **complete**. All five sub-phases delivered. Two universal structural dimensions confirmed. Compositional architecture validated (r=0.90). MITNEA empirically calibrated. Prototype v3 generates recognizable chess boards, forms, and button sets from Hoon source code.
+
+Next: Phase 1 — applied implementation targeting Hoon/Urbit. See `vault/Theory/Phase-0/Phase-1-Plan.md`.
 
 ---
 
