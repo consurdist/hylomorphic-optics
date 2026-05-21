@@ -129,52 +129,102 @@ All outputs in `simulations/output/`:
 - `vault/Theory/Phase-0/Analysis/Complexity/` — complexity metrics
 - `vault/Theory/Phase-0/Analysis/Quadrants/` — quadrant metrics
 
-## Phase 0.3: Hoon AST & Nock Analysis — PLANNED
+## Phase 0.3: Hoon AST & Nock Analysis — COMPLETE
 
-### Goals
+### What Was Built
+- Hoon AST parser (595 lines) — parses 1,270 files across 14 codebases
+- Nock opcode analyzer (332 lines) — heuristic + rule-based profiling
+- Proof of concept v1 (imperative) and v2 (semi-hand-coded)
 
-- Parse Hoon code to extract implicit significance hierarchy
-- Analyze Nock (12 opcodes) for primordial data structure significance
-- Develop structure-to-style mapping algorithms
-- Test with actual Urbit application code
+### Key Findings
+- **Orthogonality discovered:** AST refractive index and Nock opcode profiles are uncorrelated (r = -0.049)
+- **Nock has 12 opcodes** (not 7 as initially stated)
+- **Refractive index aligns with LCARS:** median Hoon n = 1.443 (between LCARS text 1.33 and text+icons 1.50)
+- **Standard Gall agent arms** appear in 156 files — universal structural atoms of Urbit apps
+- **Nock heuristic correction:** compose dominance finding was an artifact; literal is the most common opcode (~30%)
 
-### Why Nock
-
-Nock's simplicity (12 opcodes, no syntactic sugar) makes it an ideal substrate for testing whether significance can be inferred from the most primitive computational structures. If the optical metaphor works at the Nock level, it should generalize.
-
-## Revised Assessment
-
-### Strengths
-
-1. **The math works.** Snell's Law, Lensmaker's Equation, and aberration analysis are correctly implemented and produce reproducible results.
-
-2. **The framework is extensible.** New media types, boundary shapes, and information types can be added without changing core logic.
-
-3. **Quantitative metrics exist.** The framework produces numbers, not just visualizations. These numbers can be compared, tracked, and eventually validated.
-
-### Limitations
-
-1. **No empirical grounding.** The refractive indices are chosen values, not measured ones. The framework can analyze interfaces but can't yet predict user behavior.
-
-2. **Static analysis only.** No modeling of dynamic behavior, state transitions, or real-time adaptation.
-
-3. **~~Boundary detection issues~~ — FIXED.** Ray tracing now produces reliable crossing statistics (21 total vs previous 719). Verified by vision model.
-
-4. **~~Missing `trace_ray_through_medium`~~ — FIXED.** Implemented as gradient-index ray tracing. Clarity scores now differentiate between designs.
-
-### What This Means for the Project
-
-Phase 0.1 successfully establishes that the optical metaphor is computationally viable. The math is sound, the implementation is testable, and the results are reproducible. The limitations are in scope and validation, not in the core theory.
-
-The path forward:
-1. ~~Complete Phase 0.2 with better source data~~ — Done (474 HD images analyzed)
-2. Move to Phase 0.3 (Hoon/Nock analysis)
-3. Address the known issues when building the applied phase
-4. Empirical validation belongs in the applied phase, not the research phase
+### Deliverables
+- `simulations/examples/hoon_ast_parser.py`
+- `simulations/examples/nock_analyzer.py`
+- AST and Nock analysis reports in `vault/Theory/Phase-0/`
 
 ---
 
-**Revised by:** Hermes (2026-04-20, updated 2026-04-24)
-**Methodology:** Independent review, execution of all scripts, verification of outputs, vision model verification, semantic analysis via vision AI
-**Test suite:** 12/12 passing
-**Reproducibility:** All results reproduced from source scripts
+## Phase 0.4: Orthogonal Structural Dimensions — COMPLETE
+
+### What Was Built
+- `structural_analyzer.py` — cross-language structural analysis (Python, JS, Rust)
+- `predictive_analysis.py` — UI prediction via logistic regression
+- `fingerprint_analysis.py` — repo-level 2D code fingerprint
+
+### Sub-phases
+- **A: Universality** — orthogonality confirmed across 44,648 files, 4 languages (r < 0.05)
+- **B: Predictive value** — cross-language prediction fails (R² < 0.03), direction conflict (Python/JS positive, Rust negative)
+- **C: 2D fingerprint** — within-language prediction succeeds (Python r=0.81, JS r=0.64)
+- **D: Third dimension** — 6 candidates tested, none found
+
+### Key Findings
+- **Nesting depth is computational** (r=0.52 with branching), not organizational
+- **File size is a major confound** (r>0.9) — must use density measures (per line)
+- **Each language occupies distinct 2D region** — cross-language analysis washes out signal
+- **Organizational diversity (std) is a candidate third dimension** for Python (partial r=0.44)
+
+### Deliverables
+- 8 reports in `vault/Theory/Phase-0/` (universality, predictive, fingerprint, third dimension, cogitations, prototype v1/v2)
+- 36 repos in corpus (12 Python, 12 JS, 12 Rust)
+- Fallback Research Options document (8 approaches catalogued)
+
+---
+
+## Phase 0.5: Semantic Inference — COMPLETE
+
+### What Was Built
+- `mark_type_extractor.py` — deep mar/sur file parsing
+- `linguistic_analyzer.py` — identifier tokenization and classification
+- `hoon_ui_prototype_v2.py` — mark-aware rendering (10 visual forms)
+- `scry_path_analyzer.py` — scry path interpretation + per-arm library detection
+
+### Sub-phases
+- **Stream A: Hoon Deep Dive** — mark type extraction (24 types), chess board rendering (8×8 grid), per-arm library detection, full v3 run
+- **Stream B: Cross-Language** — linguistic (JS r=0.63), Python API surface (r=0.32), TypeScript types (r=0.71), compositional test (r=0.90)
+- **Entropy Phase** — information-theoretic analysis; language-dependent, not universal
+- **Stream C: Synthesis** — three-layer framework formalized, Phase 1 plan
+
+### Key Findings
+- **Compositional architecture validated** — structural + semantic beats either alone (r=0.90 for JS)
+- **TypeScript types are the strongest semantic signal** (r=0.71)
+- **Python linguistic analysis fails** (r=-0.04) — naming conventions don't carry UI signals
+- **Entropy is language-dependent** — Python UI apps have low entropy, JS UI apps have high entropy
+- **MITNEA empirically calibrated** — structural inference covers form type, domain knowledge covers specific rendering
+- **Chess board generated from code structure** — the litmus test passed
+
+### Deliverables
+- 6 reports in `vault/Theory/Phase-0/` (MITNEA calibration, Hoon deep dive, linguistic, entropy, synthesis, Phase 1 plan)
+- 2 comparison directories (v2, v3) with actual vs generated UI screenshots
+- Prototype output organized in `simulations/output/prototype/` (101 layouts, 10 manifests)
+
+---
+
+## Phase 0 Summary
+
+| Phase | Status | Key Result |
+|-------|--------|------------|
+| 0.1 | **Complete** | Optical metaphor formalized, simulation framework |
+| 0.2 | **Complete** | LCARS principles extracted, 474 HD images analyzed |
+| 0.3 | **Complete** | Hoon AST + Nock analysis, orthogonality discovered |
+| 0.4 | **Complete** | Orthogonality universal, 2D fingerprint predictive |
+| 0.5 | **Complete** | Semantic inference validated, compositional r=0.90 |
+
+## Phase 0 → Phase 1
+
+Phase 0 foundational research is **complete**. The theory has:
+- Two universal structural dimensions (optics + kinetics)
+- Language-specific semantic layers (marks, types, names, API surface)
+- Compositional architecture (structure constrains, semantics selects)
+- Empirically calibrated MITNEA boundary
+
+**Next:** Phase 1 — applied implementation targeting Hoon/Urbit. See `Phase-1-Plan.md`.
+
+---
+
+**Last updated:** 2026-05-20

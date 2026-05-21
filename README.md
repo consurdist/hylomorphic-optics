@@ -128,22 +128,33 @@ Formal mathematical definitions in `vault/Theory/`:
 
 ## Key Documents
 
+Start here:
+- `vault/Theory/Phase-0/Phase-0-Synthesis.md` — **state of the theory**
+- `vault/Theory/Phase-0/Phase-1-Plan.md` — **decision point and path forward**
+
 Foundational theory:
 - `vault/Theory/Toward a New Theory of Digital Optics.md` — foundational paper
 - `vault/Theory/Phase-0/Digital Optics Dictionary.md` — mathematical definitions
-- `vault/Theory/Phase-0/Phase-0.4-Cogitations-Structure-Semantics-Gap.md` — the structure-to-semantics gap analysis
 
 Current status:
-- `vault/Theory/Phase-0/Phase-0-Progress-Report.md` — phase status
-- `vault/Theory/Phase-0/Phase-0.4-Summary.md` — Phase 0.4 complete summary
-- `vault/Theory/Phase-0/Phase-0.5-Semantic-Inference-Plan.md` — next phase plan
+- `vault/Theory/Phase-0/Phase-0-Progress-Report.md` — all phases summarized
+- `vault/Theory/Phase-0/Phase-0.5-MITNEA-Calibration.md` — annotation boundary
+
+Research reports:
+- `vault/Theory/Phase-0/Phase-0.4-Universality-Report.md` — orthogonality across 4 languages
+- `vault/Theory/Phase-0/Phase-0.4-Code-Fingerprint-Report.md` — 2D fingerprint
+- `vault/Theory/Phase-0/Phase-0.5-Hoon-Deep-Dive-Report.md` — mark types, chess board
+- `vault/Theory/Phase-0/Phase-0.5-Linguistic-Report.md` — cross-language semantic inference
+- `vault/Theory/Phase-0/Phase-0.5-Entropy-Report.md` — information-theoretic analysis
 
 Prototype comparisons:
 - `vault/Theory/Phase-0/Prototype-v2-Comparison/comparison_v2.md` — v2 vs actual UIs
+- `vault/Theory/Phase-0/Prototype-v3-Comparison/comparison_v3.md` — v3 vs actual UIs
 
 Critical analysis:
 - `vault/Theory/Agent-Critical-Analysis.md` — tensions and refinements
-- `vault/Theory/Fallback-Research-Options-Semantic-Inference.md` — 8 approaches catalogued
+- `vault/Theory/Phase-0/Fallback-Research-Options-Semantic-Inference.md` — 8 approaches catalogued
+- `vault/Theory/Phase-0/Phase-0.4-Cogitations-Structure-Semantics-Gap.md` — deep thinking
 
 ## Getting Started
 
